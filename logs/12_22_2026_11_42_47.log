@@ -1,0 +1,61 @@
+[2026-12-22 11:42:47,814] 160 faiss.loader -INFO -Loading faiss with AVX2 support.
+[2026-12-22 11:42:47,817] 166 faiss.loader -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+[2026-12-22 11:42:47,818] 186 faiss.loader -INFO -Loading faiss.
+[2026-12-22 11:42:48,531] 189 faiss.loader -INFO -Successfully loaded faiss.
+[2026-12-22 11:43:22,442] 45 ask_pdf -INFO -rm.pdf: 127 chunks, embeddings=TF-IDF
+[2026-12-22 11:43:25,396] 51 ask_pdf -WARNING -scann skipped: No module named 'scann'
+[2026-12-22 11:43:56,991] 71 ask_pdf -INFO -HNSW (faiss)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      2 |  0.4184 | a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . .  |
+| what is rnn |      2 |      2 |  0.4025 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |
+| what is rnn |      3 |      2 |  0.4004 | . . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LS |
+[2026-12-22 11:43:57,009] 71 ask_pdf -INFO -IVF (nlist=3, nprobe=1)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      2 |  0.4184 | a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . .  |
+| what is rnn |      2 |      2 |  0.4004 | . . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LS |
+| what is rnn |      3 |      2 |  0.3877 | . . . . . . . . . . . . . . . . . . . 8Q5. What is BPTT? . . . . . . . |
+[2026-12-22 11:43:57,019] 71 ask_pdf -INFO -DiskANN (Vamana fallback, in RAM)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      2 |  0.4184 | a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . .  |
+| what is rnn |      2 |      2 |  0.4025 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |
+| what is rnn |      3 |      2 |  0.4004 | . . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LS |
+[2026-12-22 11:43:57,024] 76 ask_pdf -INFO -SUMMARY
+| index                             |   latency_ms |   recall@3 |
+|:----------------------------------|-------------:|-----------:|
+| HNSW (faiss)                      |        4.399 |      1     |
+| IVF (nlist=3, nprobe=1)           |        2.78  |      0.667 |
+| DiskANN (Vamana fallback, in RAM) |        5.183 |      1     |
+[2026-12-22 11:43:57,025] 79 ask_pdf -INFO -Q: what is rnn
+Sabse relevant hissa (page 2):
+a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7Q4. What is weight sharing in an RNN? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8Q5. What is BPTT? . . . . . . .
+[2026-12-22 11:44:25,786] 71 ask_pdf -INFO -HNSW (faiss)
+| query          |   rank |   page |   score | chunk                                                                  |
+|:---------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is an RNN |      1 |      2 |  0.5212 | . . . . . . . . . . . . . . . . 23Q21. What is an LSTM? . . . . . . .  |
+| what is an RNN |      2 |      2 |  0.4485 | . . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LS |
+| what is an RNN |      3 |      2 |  0.4475 | a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . .  |
+[2026-12-22 11:44:25,790] 71 ask_pdf -INFO -IVF (nlist=3, nprobe=1)
+| query          |   rank |   page |   score | chunk                                                                  |
+|:---------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is an RNN |      1 |      2 |  0.5212 | . . . . . . . . . . . . . . . . 23Q21. What is an LSTM? . . . . . . .  |
+| what is an RNN |      2 |      2 |  0.4485 | . . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LS |
+| what is an RNN |      3 |      2 |  0.4475 | a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . .  |
+[2026-12-22 11:44:25,794] 71 ask_pdf -INFO -DiskANN (Vamana fallback, in RAM)
+| query          |   rank |   page |   score | chunk                                                                  |
+|:---------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is an RNN |      1 |      2 |  0.5212 | . . . . . . . . . . . . . . . . 23Q21. What is an LSTM? . . . . . . .  |
+| what is an RNN |      2 |      2 |  0.4485 | . . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LS |
+| what is an RNN |      3 |      2 |  0.4475 | a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . .  |
+[2026-12-22 11:44:25,797] 76 ask_pdf -INFO -SUMMARY
+| index                             |   latency_ms |   recall@3 |
+|:----------------------------------|-------------:|-----------:|
+| HNSW (faiss)                      |        0.199 |          1 |
+| IVF (nlist=3, nprobe=1)           |        0.093 |          1 |
+| DiskANN (Vamana fallback, in RAM) |        1.995 |          1 |
+[2026-12-22 11:44:25,799] 79 ask_pdf -INFO -Q: what is an RNN
+Sabse relevant hissa (page 2):
+. . . . . . . . . . . . . . . . 23Q21. What is an LSTM? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24Q22. Why do we need an LSTM when we already have an RNN? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LSTM? . . . . .

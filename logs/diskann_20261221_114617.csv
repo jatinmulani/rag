@@ -1,0 +1,4 @@
+query,rank,page,score,chunk
+what is rnn,1,2,0.4184,a recurrent connection? . . . . . . . . . . . . . . . . . . . . . . . 
+what is rnn,2,2,0.4025,. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+what is rnn,3,2,0.4004,. . . . . . . . . . . . . . . . 25Q23. What is the cell state in an LS

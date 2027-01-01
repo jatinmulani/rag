@@ -1,0 +1,72 @@
+[2026-12-25 11:34:29,011] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:30,086] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:31,042] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:31,708] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:32,409] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:32,969] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:33,751] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:34,934] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:35,598] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:36,238] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:37,015] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:34:37,016] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:34:45,219] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:45,964] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:34:45,964] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:34:52,853] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:34:53,223] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:34:53,223] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:34:59,969] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:00,298] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:00,299] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:35:07,184] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:07,965] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:07,966] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:35:14,883] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:15,769] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:15,769] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:35:22,615] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:22,967] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:23,069] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:35:30,950] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:31,354] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:31,355] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:35:38,144] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:40,507] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:40,509] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:35:47,363] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:47,704] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:48,221] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:35:54,799] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:35:55,133] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:35:55,133] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:01,828] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:02,167] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:02,168] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:09,859] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:10,298] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:10,299] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:20,388] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:20,661] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:20,662] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:27,464] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:27,777] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:27,777] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:34,521] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:34,883] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:34,884] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:41,969] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:44,090] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:44,090] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:50,769] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:51,622] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:51,622] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:36:58,290] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:36:58,582] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:36:58,583] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:37:06,274] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:37:06,584] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:37:06,941] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-25 11:37:13,810] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-25 11:37:16,540] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-25 11:37:16,541] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)

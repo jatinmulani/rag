@@ -1,0 +1,4 @@
+query,rank,page,score,chunk
+what is lstm,1,31,0.1764,LSTM (forget gate 0.9): 0.9^50 = 0.005. Is liye LSTM 50 step purani ch
+what is lstm,2,32,0.176,RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl
+what is lstm,3,34,0.1693,RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl

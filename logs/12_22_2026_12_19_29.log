@@ -1,0 +1,5 @@
+[2026-12-22 12:19:31,680] 73 mcp_agent -WARNING -server rag_indexes skipped: Connection closed
+[2026-12-22 12:19:33,850] 73 mcp_agent -WARNING -server rag_advanced skipped: Connection closed
+[2026-12-22 12:19:35,843] 73 mcp_agent -WARNING -server rag_logs skipped: Connection closed
+[2026-12-22 12:19:35,852] 74 mcp_agent -INFO -Connected servers/tools
+

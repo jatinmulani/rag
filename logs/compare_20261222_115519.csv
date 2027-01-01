@@ -1,0 +1,4 @@
+method,top3_pages,latency_ms,correct_page_rank,query
+Baseline (dense HNSW),"[15, 32, 32]",0.98,-,what is rnn
+HyDE,"[15, 15, 7]",5.08,-,what is rnn
+Hybrid (BM25+dense+rerank),"[15, 32, 32]",2.68,-,what is rnn

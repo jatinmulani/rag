@@ -1,0 +1,19 @@
+I built four kinds of RAG on the same PDF and compared them using my own logs:
+
+1) Vector RAG (HNSW, IVF, DiskANN-style, ScaNN)
+2) HyDE and Hybrid (BM25 + dense + reranker)
+3) GraphRAG (entities and relations)
+4) Vectorless RAG (PageIndex-style section tree)
+
+What the logs show (1 questions, 1 answers):
+- Fastest search step as logged: Vectorless (PageIndex-style) (1756.2 ms). Slowest: Vectorless (PageIndex-style) (1756 ms).
+- Best MRR: Baseline (dense) and Hybrid (BM25+dense+rerank) (tied) (1.0) on up to 1 labeled questions. Small sample, so not a verdict.
+
+Every question, answer, page and method goes into one table, which is what made this comparison possible.
+
+Stack: Python, FAISS, Groq (gpt-oss-20b), MCP.
+Code: [add your GitHub link]
+
+Which retrieval style do you trust in production?
+
+#RAG #GenAI #LLM #GraphRAG #VectorSearch #AIEngineering

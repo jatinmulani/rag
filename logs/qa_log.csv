@@ -1,0 +1,7 @@
+﻿timestamp,run_id,script,pdf,question,method,answer_type,answer,pages,latency_ms
+2026-12-25 11:43:29,20261225_114213,pageindex_rag,rm.pdf,what is BPTT?,PageIndex (vectorless),
+LLM,"BPTT (Backpropagation Through Time) is the training algorithm for recurrent neural 
+networks (RNNs). It works by unrolling the network over the \(T\) time steps, computing the 
+total loss during the forward pass, and then propagating gradients backwards through every 
+time step using the chain rule. Because the weights are shared across time steps, the 
+gradients from all steps are summed before the weights are updated. (Page 8)",8,1756.2

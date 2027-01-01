@@ -1,0 +1,59 @@
+[2026-12-21 11:41:52,977] 153 rag -INFO -HNSW (faiss) | TF-IDF
+| query                       |   rank |   chunk_id |   score |   latency_ms | chunk                                                                  |
+|:----------------------------|-------:|-----------:|--------:|-------------:|:-----------------------------------------------------------------------|
+| What is RAG?                |      1 |          0 |  0.2151 |        1.253 | RAG retrieves relevant documents and gives them to a language model as |
+| What is RAG?                |      2 |          2 |  0.2112 |        1.253 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| What is RAG?                |      3 |          4 |  0      |        1.253 | DiskANN keeps a Vamana graph on SSD to search very large datasets with |
+| Which index works from SSD? |      1 |          4 |  0.2157 |        0.067 | DiskANN keeps a Vamana graph on SSD to search very large datasets with |
+| Which index works from SSD? |      2 |          2 |  0.1608 |        0.067 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| Which index works from SSD? |      3 |          1 |  0.1547 |        0.067 | A vector index finds the nearest embeddings quickly without scanning e |
+| How does IVF search?        |      1 |          7 |  0.3043 |        0.021 | Recall measures how many true nearest neighbours an approximate search |
+| How does IVF search?        |      2 |          3 |  0.1832 |        0.021 | IVF clusters vectors into lists and searches only the closest lists.   |
+| How does IVF search?        |      3 |          5 |  0.117  |        0.021 | ScaNN uses partitioning and anisotropic quantization for fast search.  |
+| What does recall measure?   |      1 |          7 |  0.266  |        0.015 | Recall measures how many true nearest neighbours an approximate search |
+| What does recall measure?   |      2 |          2 |  0.2503 |        0.015 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| What does recall measure?   |      3 |          4 |  0      |        0.015 | DiskANN keeps a Vamana graph on SSD to search very large datasets with |
+[2026-12-21 11:41:52,991] 153 rag -INFO -IVF (nlist=1, nprobe=1) | TF-IDF
+| query                       |   rank |   chunk_id |   score |   latency_ms | chunk                                                                  |
+|:----------------------------|-------:|-----------:|--------:|-------------:|:-----------------------------------------------------------------------|
+| What is RAG?                |      1 |          0 |  0.2151 |        0.111 | RAG retrieves relevant documents and gives them to a language model as |
+| What is RAG?                |      2 |          2 |  0.2112 |        0.111 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| What is RAG?                |      3 |          1 |  0      |        0.111 | A vector index finds the nearest embeddings quickly without scanning e |
+| Which index works from SSD? |      1 |          4 |  0.2157 |        0.036 | DiskANN keeps a Vamana graph on SSD to search very large datasets with |
+| Which index works from SSD? |      2 |          2 |  0.1608 |        0.036 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| Which index works from SSD? |      3 |          1 |  0.1547 |        0.036 | A vector index finds the nearest embeddings quickly without scanning e |
+| How does IVF search?        |      1 |          7 |  0.3043 |        0.03  | Recall measures how many true nearest neighbours an approximate search |
+| How does IVF search?        |      2 |          3 |  0.1832 |        0.03  | IVF clusters vectors into lists and searches only the closest lists.   |
+| How does IVF search?        |      3 |          5 |  0.117  |        0.03  | ScaNN uses partitioning and anisotropic quantization for fast search.  |
+| What does recall measure?   |      1 |          7 |  0.266  |        0.025 | Recall measures how many true nearest neighbours an approximate search |
+| What does recall measure?   |      2 |          2 |  0.2503 |        0.025 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| What does recall measure?   |      3 |          1 |  0      |        0.025 | A vector index finds the nearest embeddings quickly without scanning e |
+[2026-12-21 11:41:53,021] 153 rag -INFO -DiskANN (Vamana fallback, in RAM) | TF-IDF
+| query                       |   rank |   chunk_id |   score |   latency_ms | chunk                                                                  |
+|:----------------------------|-------:|-----------:|--------:|-------------:|:-----------------------------------------------------------------------|
+| What is RAG?                |      1 |          0 |  0.2151 |        0.477 | RAG retrieves relevant documents and gives them to a language model as |
+| What is RAG?                |      2 |          2 |  0.2112 |        0.477 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| What is RAG?                |      3 |          1 |  0      |        0.477 | A vector index finds the nearest embeddings quickly without scanning e |
+| Which index works from SSD? |      1 |          4 |  0.2157 |        0.288 | DiskANN keeps a Vamana graph on SSD to search very large datasets with |
+| Which index works from SSD? |      2 |          2 |  0.1608 |        0.288 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| Which index works from SSD? |      3 |          1 |  0.1547 |        0.288 | A vector index finds the nearest embeddings quickly without scanning e |
+| How does IVF search?        |      1 |          7 |  0.3043 |        0.645 | Recall measures how many true nearest neighbours an approximate search |
+| How does IVF search?        |      2 |          3 |  0.1832 |        0.645 | IVF clusters vectors into lists and searches only the closest lists.   |
+| How does IVF search?        |      3 |          5 |  0.117  |        0.645 | ScaNN uses partitioning and anisotropic quantization for fast search.  |
+| What does recall measure?   |      1 |          7 |  0.266  |        0.423 | Recall measures how many true nearest neighbours an approximate search |
+| What does recall measure?   |      2 |          2 |  0.2503 |        0.423 | HNSW is a multi-layer graph index with high recall and higher memory u |
+| What does recall measure?   |      3 |          0 |  0      |        0.423 | RAG retrieves relevant documents and gives them to a language model as |
+[2026-12-21 11:41:53,024] 140 rag -ERROR -scann skipped
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Desktop\rag indexes\rag_indexes.py", line 137, in main
+    t = time.perf_counter(); label, search = builder(x)
+                                             ^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Desktop\rag indexes\rag_indexes.py", line 114, in scann_index
+    import scann
+ModuleNotFoundError: No module named 'scann'
+[2026-12-21 11:41:53,032] 159 rag -INFO -SUMMARY
+| index                             |   build_ms |   avg_latency_ms |   recall@3 |
+|:----------------------------------|-----------:|-----------------:|-----------:|
+| HNSW (faiss)                      |      28.48 |            0.339 |          1 |
+| IVF (nlist=1, nprobe=1)           |       4.48 |            0.051 |          1 |
+| DiskANN (Vamana fallback, in RAM) |      14.86 |            0.458 |          1 |

@@ -1,0 +1,4 @@
+query,rank,page,score,chunk,method
+what is rnn,1,15,0.7824,5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph,HyDE
+what is rnn,2,15,0.3532,se input-output ka pattern alag hota hai. Ek image se caption (one-to-,HyDE
+what is rnn,3,7,0.2967,"ka sentence ho ya 500 ka, parameters 40 hi rehte hain. 3) Agar har ste",HyDE

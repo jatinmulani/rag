@@ -1,0 +1,27 @@
+[2026-12-22 12:10:22,489] INFO -compare -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=LLM-written passage
+[2026-12-22 12:10:34,176] INFO -compare -Answer [Baseline (dense HNSW)]:
+RNN (Recurrent Neural Network) ek simple loop hai; isme ek hidden state (hₜ) hoti hai jo sequentially time steps par update hoti hai. (Page 32)
+[2026-12-22 12:10:40,987] INFO -compare -Q: what is rnn (sahi page: unknown)
+| method                     | top3_pages   |   latency_ms | correct_page_rank   |
+|:---------------------------|:-------------|-------------:|:--------------------|
+| Baseline (dense HNSW)      | [15, 32, 32] |         5.18 | -                   |
+| HyDE                       | [4, 9, 24]   |      2864.64 | -                   |
+| Hybrid (BM25+dense+rerank) | [15, 32, 32] |        26.6  | -                   |
+HyDE vs Hybrid overlap: 0/3 chunks
+[2026-12-22 12:12:55,920] INFO -compare -Label saved for 'what is rnn': page 15
+[2026-12-22 12:13:02,421] INFO -compare -Answer [Baseline (dense HNSW)]:
+RNN ek simple loop hai; yeh ek hidden state (hₜ) rakhta hai aur har time step par ek tanh update karta hai. (Page 32)
+[2026-12-22 12:13:06,289] INFO -compare -Q: what is rnn (sahi page: unknown)
+| method                     | top3_pages   |   latency_ms | correct_page_rank   |
+|:---------------------------|:-------------|-------------:|:--------------------|
+| Baseline (dense HNSW)      | [15, 32, 32] |        13.16 | -                   |
+| HyDE                       | [4, 6, 9]    |      1154.05 | -                   |
+| Hybrid (BM25+dense+rerank) | [15, 32, 32] |        13.97 | -                   |
+HyDE vs Hybrid overlap: 0/3 chunks
+[2026-12-22 12:23:24,823] INFO -compare -LEADERBOARD
+| method                     |   labeled_queries |   hit@3 |   MRR |
+|:---------------------------|------------------:|--------:|------:|
+| Baseline (dense HNSW)      |                 1 |       1 |     1 |
+| Hybrid (BM25+dense+rerank) |                 1 |       1 |     1 |
+| HyDE                       |                 1 |       0 |     0 |
+Winner: Tie (sirf 1 labeled queries par, chhota sample hai)

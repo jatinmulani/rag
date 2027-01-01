@@ -1,0 +1,221 @@
+entity,type,mentions,degree,chunks,pages
+RNN,NEURAL NETWORK,60,90,60,"[1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+step,TIME,56,72,56,"[4, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+example,ILLUSTRATION,55,90,55,"[5, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Diagram,CONTENT,46,79,46,"[1, 5, 7, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+gradient,GRADIENT,40,76,40,"[8, 10, 11, 13, 14, 16, 17, 19, 20, 21, 22, 23, 24, 31, 36]"
+memory,CONCEPT,40,74,40,"[4, 5, 6, 9, 10, 11, 12, 16, 17, 18, 19, 22, 23, 24, 25, 26, 30, 32, 36]"
+tanh,ACTIVATIONFUNCTION,40,64,40,"[6, 9, 10, 12, 14, 18, 20, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33]"
+Hidden State,STATE,39,89,39,"[4, 5, 6, 7, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32, 35]"
+Hinglish Explanation,CONTENT,37,75,37,"[1, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+hain,TERM,33,72,33,"[11, 12, 14, 16, 17, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35]"
+input,DATA,30,72,30,"[4, 9, 12, 14, 15, 18, 22, 23, 25, 27, 29, 30, 32, 34]"
+steps,CONCEPT,30,58,30,"[7, 10, 13, 16, 17, 19, 20, 21, 22, 23, 24, 31, 32, 36]"
+long,TERM,28,74,28,"[13, 14, 16, 17, 19, 21, 22, 24, 25, 26, 31, 32, 35, 36]"
+interview definition,TERM,27,71,27,"[12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+gate,TERM,27,60,27,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]"
+cell state,TERM,27,57,27,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+nahi,TERM,26,67,26,"[11, 13, 14, 16, 17, 18, 19, 22, 23, 28, 32, 33, 36]"
+Interview Handbook,DOCUMENT,26,65,26,"[1, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+English Definition,CONTENT,26,63,26,"[1, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+LSTM,NEURAL NETWORK,25,65,25,"[1, 6, 7, 8, 9, 10, 11, 23, 24, 25, 29, 30, 31, 32, 34, 35, 36]"
+Diagram Page,PHRASE,25,63,25,"[12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+lstm interview,TERM,25,62,25,"[12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+hota,TERM,24,65,24,"[11, 13, 14, 15, 16, 19, 22, 23, 27, 28, 29, 30, 31, 32, 33]"
+output,TERM,23,67,23,"[12, 15, 18, 21, 23, 28, 29, 30, 32, 34]"
+Weights,PARAMETER,23,50,23,"[4, 7, 8, 12, 13, 14, 16, 18, 19, 20, 21, 30, 34]"
+isliye,TERM,20,65,20,"[11, 14, 16, 17, 21, 22, 24, 31, 32, 33, 34]"
+forget,TERM,20,56,20,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 34]"
+sirf,TERM,20,47,20,"[13, 14, 15, 16, 17, 18, 21, 22, 24, 28, 29, 31, 32]"
+sigmoid,TERM,20,44,20,"[23, 25, 26, 27, 28, 29, 30, 33]"
+information,TERM,18,61,18,"[18, 19, 21, 22, 23, 24, 25, 26, 27, 32, 33, 36]"
+gradients,DATA,18,57,18,"[8, 14, 16, 17, 19, 20, 22, 24, 25, 31, 36]"
+vanishing,TERM,18,42,18,"[11, 13, 14, 17, 19, 20, 22, 23, 31]"
+simple,TERM,18,33,18,"[14, 23, 24, 29, 30, 31, 32, 34, 36]"
+model,CONCEPT,17,64,17,"[7, 10, 11, 13, 16, 17, 19, 22, 23, 26, 34, 36]"
+gates,TERM,17,53,17,"[23, 24, 25, 29, 30, 31, 32, 33, 34]"
+word,TOKEN,17,43,17,"[4, 9, 15, 17, 18, 21, 23, 27, 35, 36]"
+karta,TERM,16,61,16,"[13, 14, 17, 18, 21, 22, 23, 26, 27, 28, 32, 36]"
+jaata,TERM,16,59,16,"[13, 14, 16, 17, 21, 22, 24, 27, 36]"
+parameters,CONCEPT,16,52,16,"[7, 11, 19, 32, 34, 36]"
+time,TERM,16,24,16,"[13, 16, 19, 22, 23, 24, 28, 30, 32, 35, 36]"
+factor,CONCEPT,14,58,14,"[10, 13, 14, 19, 20, 21, 22, 24, 31]"
+naya,TERM,14,50,14,"[12, 22, 23, 25, 26, 27, 29, 33]"
+yaad,TERM,14,30,14,"[12, 19, 22, 24, 25, 26, 28, 29, 34]"
+update,TERM,14,23,14,"[12, 13, 14, 16, 21, 29, 32]"
+alag,TERM,13,57,13,"[15, 16, 18, 23, 30, 32, 34]"
+bahut,TERM,13,55,13,"[13, 14, 15, 16, 21, 25, 28, 36]"
+size,TERM,13,36,13,"[11, 17, 19, 22, 34]"
+purani,TERM,12,55,12,"[12, 22, 24, 25, 26, 31]"
+sakta,TERM,12,47,12,"[11, 14, 17, 23, 28, 31, 33, 36]"
+peeche,TERM,12,43,12,"[13, 14, 16, 21, 24, 31]"
+term,TERM,12,39,12,"[17, 19, 20, 25, 26, 31, 32]"
+zyada,TERM,12,35,12,"[11, 19, 21, 26, 33, 35, 36]"
+words,CONCEPT,12,32,12,"[5, 10, 13, 17, 19, 21, 22, 35, 36]"
+training,PROCESS,12,30,12,"[11, 14, 17, 20, 22, 32, 36]"
+dono,TERM,11,48,11,"[16, 19, 20, 24, 27, 32, 33]"
+BPTT,ALGORITHM,11,41,11,"[8, 10, 13, 14, 16, 22, 24]"
+sequence,ENTITY,11,32,11,"[5, 7, 15, 16, 18, 21, 25, 30, 35]"
+bada,TERM,10,56,10,"[11, 14, 19, 27, 34]"
+liye,TERM,10,56,10,"[17, 19, 30, 31, 32, 36]"
+network,CONCEPT,10,49,10,"[4, 8, 10, 18, 19, 26, 31]"
+FOLLOW,ACRONYM,8,56,8,"[18, 19, 20, 21, 22, 26, 31]"
+agar,TERM,8,46,8,"[16, 19, 26, 28, 32, 33]"
+inputs,TERM,8,42,8,"[12, 15, 17, 22]"
+numbers,TERM,8,39,8,"[20, 22, 25, 27, 28, 30, 32]"
+whh,ENTITY,8,9,8,"[4, 6, 7, 8, 9, 11]"
+length,TERM,7,54,7,"[14, 15, 16, 18, 22, 35]"
+cell,TERM,7,44,7,"[15, 32, 33, 34, 36]"
+hidden,TERM,6,35,6,"[11, 19, 21, 30, 34]"
+wxh,ENTITY,4,6,4,"[4, 6, 7, 9]"
+ENGLISH,ACRONYM,3,31,3,"[14, 15, 32]"
+NLP,ACRONYM,3,24,3,"[35, 36]"
+SECTION,ACRONYM,3,14,3,"[12, 18, 23]"
+ANN,MODEL,3,8,3,[5]
+h1,HIDDENSTATE,3,4,3,"[5, 8, 9]"
+time step,TEMPORALUNIT,3,3,3,"[6, 7, 9]"
+Google Translate,PHRASE,2,24,2,[35]
+GPU,ACRONYM,2,23,2,[36]
+PDF,SOURCE,2,15,2,"[1, 12]"
+prediction,OUTPUT,2,4,2,[4]
+weight sharing,TECHNIQUE,2,4,2,"[5, 7]"
+h2,HIDDENSTATE,2,4,2,"[5, 9]"
+recurrent connection,CONNECTION,2,4,2,[6]
+notebook,CONCEPT,2,3,2,"[7, 9]"
+hidden size,CONCEPT,2,3,2,"[7, 9]"
+dL/dWhh,GRADIENTSUM,2,3,2,[8]
+Whh_new,WEIGHT,2,3,2,[8]
+vector,DATATYPE,2,3,2,[9]
+sentence,TEXT,2,2,2,"[4, 7]"
+time steps,CONCEPT,2,2,2,"[4, 8]"
+feedforward network,MODEL,2,2,2,"[5, 6]"
+x,ENTITY,2,2,2,"[5, 6]"
+x_t,ENTITY,2,2,2,"[5, 6]"
+y_t,ENTITY,2,2,2,"[5, 6]"
+forward pass,PROCESS,2,2,2,[8]
+neural network,ENTITY,2,1,2,"[1, 4]"
+order,CONCEPT,2,1,2,[5]
+Q9,ACRONYM,1,14,1,[12]
+Q10,ACRONYM,1,14,1,[13]
+Q12,ACRONYM,1,14,1,[14]
+Q13,ACRONYM,1,14,1,[15]
+NN,ACRONYM,1,14,1,[15]
+Rahul Delhi,PHRASE,1,14,1,[15]
+Q16,ACRONYM,1,14,1,[18]
+Q18,ACRONYM,1,14,1,[20]
+Q19,ACRONYM,1,14,1,[21]
+Q20,ACRONYM,1,14,1,[22]
+Long Short,PHRASE,1,14,1,[23]
+Q29,ACRONYM,1,14,1,[31]
+Q31,ACRONYM,1,14,1,[32]
+page,TERM,1,14,1,[32]
+interview,TERM,1,14,1,[34]
+Q34,ACRONYM,1,14,1,[35]
+NER,ACRONYM,1,14,1,[35]
+POS,ACRONYM,1,14,1,[35]
+explanation,TERM,1,14,1,[36]
+Wxh Whh,PHRASE,1,11,1,[18]
+Whh Factor,PHRASE,1,8,1,[20]
+Sequential Data,DATA,1,4,1,[4]
+RNN A,NEURALNETWORK,1,4,1,[5]
+hidden units,COMPONENT,1,4,1,[11]
+Worked Example,CONTENT,1,3,1,[1]
+h(t-1),HIDDENSTATE,1,3,1,[6]
+h(t),HIDDENSTATE,1,3,1,[6]
+h3,HIDDEN STATE,1,3,1,[9]
+word order,FEATURE,1,2,1,[5]
+meaning,CONCEPT,1,2,1,[5]
+z,ENTITY,1,2,1,[6]
+loop,ENTITY,1,2,1,[6]
+h_t,HIDDENSTATE,1,2,1,[6]
+"weight matrices (Wxh, Whh, Why)",PARAMETER,1,2,1,[7]
+parameter count,METRIC,1,2,1,[7]
+assembly line worker,ANALOGY,1,2,1,[7]
+time_steps,PARAMETER,1,2,1,[8]
+forward,ENTITY,1,2,1,[8]
+Loss L_t,METRIC,1,2,1,[8]
+Backward through time,PROCESS,1,2,1,[8]
+factors,NUMERIC VALUES,1,2,1,[10]
+vanishing gradients,ENTITY,1,2,1,[11]
+questions,ENTITY,1,1,1,[1]
+Text,DATA,1,1,1,[4]
+Speech,DATA,1,1,1,[4]
+Time Series,DATA,1,1,1,[4]
+h0,CONCEPT,1,1,1,[4]
+variable-length input,INPUT,1,1,1,[5]
+Dog,ENTITY,1,1,1,[5]
+Man,ENTITY,1,1,1,[5]
+input length,CONCEPT,1,1,1,[5]
+variable length,ENTITY,1,1,1,[5]
+a and b,ENTITY,1,1,1,[5]
+hiddenlayer,ENTITY,1,1,1,[5]
+y,ENTITY,1,1,1,[5]
+h_(t-1),ENTITY,1,1,1,[5]
+weight matrix Whh,PARAMETER,1,1,1,[6]
+hidden layer,LAYER,1,1,1,[6]
+previous time step,ENTITY,1,1,1,[6]
+current time step,ENTITY,1,1,1,[6]
+bh,BIAS,1,1,1,[6]
+h_t-1,ENTITY,1,1,1,[6]
+h_t+1,ENTITY,1,1,1,[6]
+biases,PARAMETER,1,1,1,[7]
+pattern,CONCEPT,1,1,1,[7]
+vocabulary,CONCEPT,1,1,1,[7]
+loss,METRIC,1,1,1,[8]
+network over time steps,ENTITY,1,1,1,[8]
+learning_rate,HYPERPARAMETER,1,1,1,[8]
+L1,LOSS,1,1,1,[8]
+backward,ENTITY,1,1,1,[8]
+l,ENTITY,1,1,1,[8]
+Total loss L,METRIC,1,1,1,[8]
+Learning rate lr,PARAMETER,1,1,1,[8]
+chain rule,ENTITY,1,1,1,[8]
+same weight,ENTITY,1,1,1,[8]
+update rule,ENTITY,1,1,1,[8]
+hyperparameter,PARAMETER,1,1,1,[9]
+previous hidden state,ENTITY,1,1,1,[9]
+hidden state size,ENTITY,1,1,1,[9]
+x1,INPUT,1,1,1,[9]
+x2,INPUT,1,1,1,[9]
+x3,INPUT,1,1,1,[9]
+long-term dependencies,CONCEPT,1,1,1,[10]
+(1 - h^2) x whh,ENTITY,1,1,1,[10]
+1,ENTITY,1,1,1,[10]
+product,ENTITY,1,1,1,[10]
+factor < 1,ENTITY,1,1,1,[10]
+early inputs,ENTITY,1,1,1,[10]
+new input,ENTITY,1,1,1,[10]
+old information,ENTITY,1,1,1,[10]
+hidden state overwritten,ENTITY,1,1,1,[10]
+example sentence,TEXT SAMPLE,1,1,1,[10]
+topic,CONCEPT,1,1,1,[10]
+recent words,ENTITY,1,1,1,[10]
+result,ENTITY,1,1,1,[10]
+Delhi,LOCATION,1,1,1,[10]
+zero,ENTITY,1,1,1,[10]
+connection,ENTITY,1,1,1,[10]
+gradient reaching,ENTITY,1,1,1,[10]
+hidden state vector,REPRESENTATION,1,1,1,[11]
+overfitting,RISK,1,1,1,[11]
+training slow,ENTITY,1,1,1,[11]
+long-term memory,ENTITY,1,1,1,[11]
+RNN B,NEURALNETWORK,1,0,1,[5]
+Q11,ACRONYM,1,0,1,[14]
+Q14,ACRONYM,1,0,1,[16]
+Q15,ACRONYM,1,0,1,[17]
+UPS,ACRONYM,1,0,1,[18]
+Q17,ACRONYM,1,0,1,[19]
+Q21,ACRONYM,1,0,1,[23]
+Term Memory,PHRASE,1,0,1,[23]
+Q22,ACRONYM,1,0,1,[24]
+Q23,ACRONYM,1,0,1,[25]
+Q24,ACRONYM,1,0,1,[26]
+Q25,ACRONYM,1,0,1,[27]
+Q26,ACRONYM,1,0,1,[28]
+Q27,ACRONYM,1,0,1,[29]
+Q28,ACRONYM,1,0,1,[30]
+Q30,ACRONYM,1,0,1,[32]
+state,TERM,1,0,1,[32]
+Q32,ACRONYM,1,0,1,[33]
+Q33,ACRONYM,1,0,1,[34]
+Q35,ACRONYM,1,0,1,[36]

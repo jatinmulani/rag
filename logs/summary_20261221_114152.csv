@@ -1,0 +1,4 @@
+index,build_ms,avg_latency_ms,recall@3
+HNSW (faiss),28.48,0.339,1.0
+"IVF (nlist=1, nprobe=1)",4.48,0.051,1.0
+"DiskANN (Vamana fallback, in RAM)",14.86,0.458,1.0

@@ -1,0 +1,21 @@
+[2026-12-22 12:10:22,488] INFO -hyde -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=LLM-written passage
+[2026-12-22 12:10:37,159] INFO -hyde -Pseudo-passage for 'what is rnn':
+A recurrent neural network (RNN) is a class of artificial neural networks designed to process sequential data by maintaining a hidden state that captures information from previous time steps. At each step, the network updates this hidden state using the current input and the previous state, allowing it to model temporal dependencies. RNNs are commonly applied to tasks such as language modeling, sp
+[2026-12-22 12:10:37,268] INFO -hyde -HyDE
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      4 |  0.4141 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      2 |      9 |  0.2051 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      3 |     24 |  0.1951 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:10:39,665] INFO -hyde -Answer [HyDE]:
+RNN ek aisa neural network hai jo order wale data (words, awaaz, stock price) ke liye bana hota hai. Isme har time step par current input ke saath pehle ka hidden state mil kar ek naya hidden state (aur optional output) banaya jata hai, aur same weights har step par reuse hote hain, isliye network ko past ka memory milta hai aur ye sequences of any length handle kar sakta hai. (Page 4)
+[2026-12-22 12:13:03,570] INFO -hyde -Pseudo-passage for 'what is rnn':
+A recurrent neural network (RNN) is a class of artificial neural networks designed to process sequential data by maintaining a hidden state that captures information from previous time steps. At each step, the network receives an input vector and updates its hidden state using a nonlinear transformation that incorporates both the new input and the previous hidden state. This recurrent connection a
+[2026-12-22 12:13:03,582] INFO -hyde -HyDE
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      4 |  0.3732 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      2 |      6 |  0.2167 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      3 |      9 |  0.2122 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:13:05,047] INFO -hyde -Answer [HyDE]:
+RNN ek aisa neural network hai jo order wale data (words, awaaz, stock price) ke liye bana hota hai. Isme har time step par current input ke saath pehle ke step ka hidden state bhi liya jata hai aur ek naya hidden state (aur optional output) generate hota hai. Ye weights har step par reuse hote hain, isliye network ko past ka memory milta hai aur ye kisi bhi length ki sequences handle kar sakta hai. (Page 4)

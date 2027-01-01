@@ -1,0 +1,7 @@
+query,rank,page,score,chunk,method
+what is rnn,1,15,0.0328,5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph,Hybrid (BM25+dense+rerank)
+what is rnn,2,32,0.0323,ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee,Hybrid (BM25+dense+rerank)
+what is rnn,3,32,0.0315,RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl,Hybrid (BM25+dense+rerank)
+what is rnn,1,15,0.0328,5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph,Hybrid (BM25+dense+rerank)
+what is rnn,2,32,0.0323,ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee,Hybrid (BM25+dense+rerank)
+what is rnn,3,32,0.0315,RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl,Hybrid (BM25+dense+rerank)

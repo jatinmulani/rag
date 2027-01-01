@@ -1,0 +1,17 @@
+[2026-12-22 12:10:22,489] INFO -hybrid -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=LLM-written passage
+[2026-12-22 12:10:39,712] INFO -hybrid -Hybrid (BM25+dense+rerank)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.0328 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |     32 |  0.0323 | ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee |
+| what is rnn |      3 |     32 |  0.0315 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:10:40,977] INFO -hybrid -Answer [Hybrid (BM25+dense+rerank)]:
+RNN (Recurrent Neural Network) ek simple loop hai; isme ek hidden state (h_t) hoti hai jo sequentially time steps par update hoti hai. (Page 32)
+[2026-12-22 12:13:05,077] INFO -hybrid -Hybrid (BM25+dense+rerank)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.0328 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |     32 |  0.0323 | ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee |
+| what is rnn |      3 |     32 |  0.0315 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:13:06,279] INFO -hybrid -Answer [Hybrid (BM25+dense+rerank)]:
+RNN (Recurrent Neural Network) ek simple loop hai; isme ek hidden state (hₜ) hoti hai jo sequentially time steps par update hoti hai. (Page 32)

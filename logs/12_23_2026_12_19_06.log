@@ -1,0 +1,157 @@
+[2026-12-23 12:19:35,765] 223 sentence_transformers.base.model -INFO -No device provided, using cpu
+[2026-12-23 12:19:36,411] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+[2026-12-23 12:19:36,453] 1252 sentence_transformers.base.model -INFO -Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+[2026-12-23 12:19:38,473] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-12-23 12:19:38,794] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[2026-12-23 12:19:39,276] 1085 httpx2 -INFO -HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+[2026-12-23 12:19:53,344] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:19:54,794] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:19:55,568] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:19:56,531] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:19:57,546] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:19:58,495] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:19:59,602] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:01,032] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:01,940] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:02,953] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:03,250] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:03,251] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:20:10,301] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:10,777] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:10,777] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:20:17,980] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:18,330] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:18,331] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:20:25,357] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:26,105] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:26,106] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:20:33,192] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:33,557] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:33,557] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:20:40,533] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:40,861] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:40,862] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:20:47,696] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:48,282] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:48,283] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:20:55,308] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:20:56,039] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:20:56,040] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:03,251] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:04,194] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:04,195] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:11,076] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:11,392] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:11,393] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:18,449] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:19,323] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:19,323] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:26,317] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:27,106] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:27,108] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:34,074] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:34,418] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:34,420] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:41,612] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:41,938] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:41,940] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:50,102] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:51,095] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:51,095] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:21:58,211] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:21:58,720] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:21:58,722] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:22:05,928] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:22:06,233] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:22:06,234] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:22:13,406] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:22:13,747] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:22:13,747] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:22:20,849] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:22:22,584] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:22:22,585] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:22:29,678] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:22:29,981] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-12-23 12:22:29,982] 1667 openai._base_client -INFO -Retrying request in 6.000000 seconds (retry 1 of 2)
+[2026-12-23 12:22:37,966] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-23 12:22:38,373] 185 graphrag -INFO -rm.pdf | 108 chunks | embeddings=MiniLM
+GRAPH BUILT in 169.5s: 270 entities, 2113 relations | extraction: LLM for 30/30 chunks + heuristic for the rest
+[2026-12-23 12:22:38,419] 187 graphrag -INFO -TOP 15 ENTITIES (full list in the .log file / CSV)
+| entity               | type           |   mentions |   degree |   chunks | pages                                                                                                                             |
+|:---------------------|:---------------|-----------:|---------:|---------:|:----------------------------------------------------------------------------------------------------------------------------------|
+| RNN                  | NEURAL NETWORK |         60 |       94 |       60 | [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| step                 | TIME           |         51 |       71 |       51 | [4, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]                                   |
+| Example              | CONTENT        |         50 |       86 |       50 | [1, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]                                   |
+| Diagram              | CONTENT        |         41 |       79 |       41 | [1, 7, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]                        |
+| Hidden State         | STATE          |         39 |       86 |       39 | [4, 5, 6, 7, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32, 35]                                               |
+| tanh                 | ACTIVATION     |         39 |       65 |       39 | [6, 9, 10, 12, 14, 18, 20, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33]                                                            |
+| gradient             | CONCEPT        |         38 |       75 |       38 | [10, 13, 14, 16, 17, 19, 20, 21, 22, 23, 24, 31, 36]                                                                              |
+| Memory               | PROPERTY       |         37 |       71 |       37 | [4, 5, 6, 9, 12, 16, 17, 18, 19, 22, 23, 24, 25, 26, 30, 32, 36]                                                                  |
+| Hinglish Explanation | CONTENT        |         35 |       73 |       35 | [1, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]                                   |
+| Input                | DATA           |         31 |       71 |       31 | [4, 9, 12, 14, 15, 18, 22, 23, 25, 27, 29, 30, 32, 34]                                                                            |
+| hain                 | TERM           |         30 |       69 |       30 | [14, 16, 17, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35]                                                              |
+| steps                | CONCEPT        |         30 |       60 |       30 | [7, 10, 12, 13, 16, 17, 19, 20, 21, 22, 23, 24, 31, 32, 36]                                                                       |
+| long                 | TERM           |         27 |       73 |       27 | [14, 16, 17, 19, 21, 22, 24, 25, 26, 31, 32, 35, 36]                                                                              |
+| gate                 | TERM           |         27 |       60 |       27 | [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]                                                                                  |
+| cell state           | TERM           |         27 |       57 |       27 | [23, 24, 25, 26, 27, 28, 29, 30, 31, 32]                                                                                          |
+
+TOP 15 RELATIONS
+| source               | relation   | target               |   weight | pages                                                                                        |
+|:---------------------|:-----------|:---------------------|---------:|:---------------------------------------------------------------------------------------------|
+| Hinglish Explanation | co-occurs  | Example              |       34 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Example              | co-occurs  | hain                 |       26 | [14, 16, 17, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35]                         |
+| English Definition   | co-occurs  | Diagram Page         |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Example              | co-occurs  | Diagram Page         |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Hinglish Explanation | co-occurs  | interview definition |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Example              | co-occurs  | interview definition |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Diagram Page         | co-occurs  | interview definition |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| English Definition   | co-occurs  | interview definition |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| English Definition   | co-occurs  | Example              |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| English Definition   | co-occurs  | Hinglish Explanation |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Interview Handbook   | co-occurs  | Diagram Page         |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Hinglish Explanation | co-occurs  | Diagram Page         |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Interview Handbook   | co-occurs  | Example              |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Interview Handbook   | co-occurs  | English Definition   |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+| Interview Handbook   | co-occurs  | interview definition |       23 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] |
+[2026-12-23 12:22:41,880] 195 graphrag -INFO -Graph image saved: logs/graphrag_20261223_121906.png
+[2026-12-23 12:23:19,730] 211 graphrag -INFO -Q: Why do we need an LSTM when we already have an RNN | graph search 8.68 ms | seed entities: ['rnn', 'lstm', 'rnn a', 'why']
+
+ENTITY RESULTS (every entity used: seeds + neighbors)
+| entity               | type           | role     |   entity_score |   chunks | pages                                                                                                                             | best_chunk                                              |
+|:---------------------|:---------------|:---------|---------------:|---------:|:----------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------|
+| RNN                  | NEURAL NETWORK | seed     |          1     |       60 | [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36] | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| LSTM                 | NEURAL NETWORK | seed     |          1     |       25 | [1, 7, 8, 10, 11, 12, 13, 23, 24, 25, 29, 30, 31, 32, 34, 35, 36]                                                                 | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| Why                  | WEIGHTMATRIX   | seed     |          1     |        2 | [12]                                                                                                                              | p12: RNN + LSTM Interview Handbook - English definition |
+| RNN A                | NEURALNETWORK  | seed     |          0.8   |        1 | [5]                                                                                                                               | p5: 1) ANN agar values ka sum ya average le, to dono k  |
+| Diagram              | CONTENT        | neighbor |          0.25  |       41 | [1, 7, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]                        | p29: Phir cell state update hota hai: purana x forget + |
+| Hidden State         | STATE          | neighbor |          0.25  |       39 | [4, 5, 6, 7, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32, 35]                                               | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| h_t                  | HIDDENSTATE    | neighbor |          0.25  |        3 | [6, 12]                                                                                                                           | p12: RNN + LSTM Interview Handbook - English definition |
+| Memory               | PROPERTY       | neighbor |          0.2   |       37 | [4, 5, 6, 9, 12, 16, 17, 18, 19, 22, 23, 24, 25, 26, 30, 32, 36]                                                                  | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| input x              | INPUT          | neighbor |          0.2   |        1 | [5]                                                                                                                               | p5: 1) ANN agar values ka sum ya average le, to dono k  |
+| hidden layer         | LAYER          | neighbor |          0.2   |        2 | [5, 6]                                                                                                                            | p6: RNN + LSTM Interview Handbook - English definition  |
+| output y             | OUTPUT         | neighbor |          0.2   |        1 | [5]                                                                                                                               | p5: 1) ANN agar values ka sum ya average le, to dono k  |
+| cell state           | TERM           | neighbor |          0.196 |       27 | [23, 24, 25, 26, 27, 28, 29, 30, 31, 32]                                                                                          | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| gates                | TERM           | neighbor |          0.196 |       17 | [23, 24, 25, 29, 30, 31, 32, 33, 34]                                                                                              | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| Example              | CONTENT        | neighbor |          0.183 |       50 | [1, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]                                   | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| Input                | DATA           | neighbor |          0.15  |       31 | [4, 9, 12, 14, 15, 18, 22, 23, 25, 27, 29, 30, 32, 34]                                                                            | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| gate                 | TERM           | neighbor |          0.143 |       27 | [23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]                                                                                  | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| long                 | TERM           | neighbor |          0.133 |       27 | [14, 16, 17, 19, 21, 22, 24, 25, 26, 31, 32, 35, 36]                                                                              | p32: ~10 steps; LSTM ~100 steps tak behtar (practical r |
+| gradient             | CONCEPT        | neighbor |          0.125 |       38 | [10, 13, 14, 16, 17, 19, 20, 21, 22, 23, 24, 31, 36]                                                                              | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| hain                 | TERM           | neighbor |          0.125 |       30 | [14, 16, 17, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35]                                                              | p23: Schmidhuber in 1997 to fix the vanishing gradient  |
+| forget               | TERM           | neighbor |          0.125 |       20 | [23, 24, 25, 26, 27, 28, 29, 30, 31, 34]                                                                                          | p29: Phir cell state update hota hai: purana x forget + |
+| interview definition | TERM           | neighbor |          0.1   |       25 | [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]                                      | p32: ~10 steps; LSTM ~100 steps tak behtar (practical r |
+| nahi                 | TERM           | neighbor |          0.1   |       23 | [13, 14, 16, 17, 18, 19, 22, 23, 28, 32, 33, 36]                                                                                  | p23: all afternoon, ___ hungry.' Sahi word 'are' hai, k |
+
+GRAPHRAG TOP-3
+|   rank |   page |   score |   graph_score | chunk                                                        |
+|-------:|-------:|--------:|--------------:|:-------------------------------------------------------------|
+|      1 |     32 |  3.7048 |         3.476 | ~10 steps; LSTM ~100 steps tak behtar (practical rule of thu |
+|      2 |     23 |  3.6965 |         3.569 | Schmidhuber in 1997 to fix the vanishing gradient problem of |
+|      3 |     24 |  3.6253 |         3.427 | context matters, such as in long sentences, speech and long  |
+
+BASELINE (dense) TOP-3
+|   rank |   page |   score | chunk                                                        |
+|-------:|-------:|--------:|:-------------------------------------------------------------|
+|      1 |     24 |  0.6431 | RNN + LSTM Interview Handbook - English definition | Hinglis |
+|      2 |     23 |  0.6188 | RNN + LSTM Interview Handbook - English definition | Hinglis |
+|      3 |     32 |  0.5705 | RNN + LSTM Interview Handbook - English definition | Hinglis |

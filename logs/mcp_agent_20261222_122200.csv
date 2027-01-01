@@ -1,0 +1,2 @@
+step,server,tool,args,ok,ms,result_chars,query
+1,rag_indexes,search_index,"{""query"": ""RNN""}",True,47815,2238,what is rnn?

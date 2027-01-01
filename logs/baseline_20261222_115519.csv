@@ -1,0 +1,4 @@
+query,rank,page,score,chunk,method
+what is rnn,1,15,0.2242,5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph,Baseline (dense HNSW)
+what is rnn,2,32,0.1547,ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee,Baseline (dense HNSW)
+what is rnn,3,32,0.148,RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl,Baseline (dense HNSW)

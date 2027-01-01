@@ -1,0 +1,73 @@
+[2026-12-22 12:10:22,488] 125 hyde -INFO -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=LLM-written passage
+[2026-12-22 12:10:22,489] 125 hybrid -INFO -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=LLM-written passage
+[2026-12-22 12:10:22,489] 125 compare -INFO -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=LLM-written passage
+[2026-12-22 12:10:33,808] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:10:34,176] 186 compare -INFO -Answer [Baseline (dense HNSW)]:
+RNN (Recurrent Neural Network) ek simple loop hai; isme ek hidden state (h\u209c) hoti hai jo sequentially time steps par update hoti hai. (Page\u202f32)
+[2026-12-22 12:10:37,157] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:10:37,159] 142 hyde -INFO -Pseudo-passage for 'what is rnn':
+A recurrent neural network (RNN) is a class of artificial neural networks designed to process sequential data by maintaining a hidden state that captures information from previous time steps. At each step, the network updates this hidden state using the current input and the previous state, allowing it to model temporal dependencies. RNNs are commonly applied to tasks such as language modeling, sp
+[2026-12-22 12:10:37,268] 180 hyde -INFO -HyDE
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      4 |  0.4141 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      2 |      9 |  0.2051 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      3 |     24 |  0.1951 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:10:39,234] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:10:39,665] 186 hyde -INFO -Answer [HyDE]:
+RNN ek aisa neural network hai jo order wale data (words, awaaz, stock price) ke liye bana hota hai. Isme har time step par current input ke saath pehle ka hidden state mil kar ek naya hidden state (aur optional output) banaya jata hai, aur same weights har step par reuse hote hain, isliye network ko past ka memory milta hai aur ye sequences of any length handle kar sakta hai. (Page\u202f4)
+[2026-12-22 12:10:39,712] 180 hybrid -INFO -Hybrid (BM25+dense+rerank)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.0328 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |     32 |  0.0323 | ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee |
+| what is rnn |      3 |     32 |  0.0315 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:10:40,975] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:10:40,977] 186 hybrid -INFO -Answer [Hybrid (BM25+dense+rerank)]:
+RNN (Recurrent Neural Network) ek simple loop hai; isme ek hidden state (h_t) hoti hai jo sequentially time steps par update hoti hai. (Page\u202f32)
+[2026-12-22 12:10:40,987] 195 compare -INFO -Q: what is rnn (sahi page: unknown)
+| method                     | top3_pages   |   latency_ms | correct_page_rank   |
+|:---------------------------|:-------------|-------------:|:--------------------|
+| Baseline (dense HNSW)      | [15, 32, 32] |         5.18 | -                   |
+| HyDE                       | [4, 9, 24]   |      2864.64 | -                   |
+| Hybrid (BM25+dense+rerank) | [15, 32, 32] |        26.6  | -                   |
+HyDE vs Hybrid overlap: 0/3 chunks
+[2026-12-22 12:12:55,920] 213 compare -INFO -Label saved for 'what is rnn': page 15
+[2026-12-22 12:13:02,418] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:13:02,421] 186 compare -INFO -Answer [Baseline (dense HNSW)]:
+RNN ek simple loop hai; yeh ek hidden state (h\u209c) rakhta hai aur har time step par ek tanh update karta hai. (Page\u202f32)
+[2026-12-22 12:13:03,476] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:13:03,570] 142 hyde -INFO -Pseudo-passage for 'what is rnn':
+A recurrent neural network (RNN) is a class of artificial neural networks designed to process sequential data by maintaining a hidden state that captures information from previous time steps. At each step, the network receives an input vector and updates its hidden state using a nonlinear transformation that incorporates both the new input and the previous hidden state. This recurrent connection a
+[2026-12-22 12:13:03,582] 180 hyde -INFO -HyDE
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      4 |  0.3732 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      2 |      6 |  0.2167 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      3 |      9 |  0.2122 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:13:05,046] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:13:05,047] 186 hyde -INFO -Answer [HyDE]:
+RNN ek aisa neural network hai jo order wale data (words, awaaz, stock price) ke liye bana hota hai. Isme har time step par current input ke saath pehle ke step ka hidden state bhi liya jata hai aur ek naya hidden state (aur optional output) generate hota hai. Ye weights har step par reuse hote hain, isliye network ko past ka memory milta hai aur ye kisi bhi length ki sequences handle kar sakta hai. (Page\u202f4)
+[2026-12-22 12:13:05,077] 180 hybrid -INFO -Hybrid (BM25+dense+rerank)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.0328 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |     32 |  0.0323 | ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee |
+| what is rnn |      3 |     32 |  0.0315 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 12:13:06,278] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-12-22 12:13:06,279] 186 hybrid -INFO -Answer [Hybrid (BM25+dense+rerank)]:
+RNN (Recurrent Neural Network) ek simple loop hai; isme ek hidden state (h\u209c) hoti hai jo sequentially time steps par update hoti hai. (Page\u202f32)
+[2026-12-22 12:13:06,289] 195 compare -INFO -Q: what is rnn (sahi page: unknown)
+| method                     | top3_pages   |   latency_ms | correct_page_rank   |
+|:---------------------------|:-------------|-------------:|:--------------------|
+| Baseline (dense HNSW)      | [15, 32, 32] |        13.16 | -                   |
+| HyDE                       | [4, 6, 9]    |      1154.05 | -                   |
+| Hybrid (BM25+dense+rerank) | [15, 32, 32] |        13.97 | -                   |
+HyDE vs Hybrid overlap: 0/3 chunks
+[2026-12-22 12:23:24,823] 228 compare -INFO -LEADERBOARD
+| method                     |   labeled_queries |   hit@3 |   MRR |
+|:---------------------------|------------------:|--------:|------:|
+| Baseline (dense HNSW)      |                 1 |       1 |     1 |
+| Hybrid (BM25+dense+rerank) |                 1 |       1 |     1 |
+| HyDE                       |                 1 |       0 |     0 |
+Winner: Tie (sirf 1 labeled queries par, chhota sample hai)

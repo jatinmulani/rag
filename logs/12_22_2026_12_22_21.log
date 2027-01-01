@@ -1,0 +1,5 @@
+[2026-12-22 12:22:22,894] 160 faiss.loader -INFO -Loading faiss with AVX2 support.
+[2026-12-22 12:22:22,895] 166 faiss.loader -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+[2026-12-22 12:22:22,895] 186 faiss.loader -INFO -Loading faiss.
+[2026-12-22 12:22:22,941] 189 faiss.loader -INFO -Successfully loaded faiss.

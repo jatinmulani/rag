@@ -1,0 +1,2 @@
+id,title,pages,query,mode,reasoning
+6,Q5. What is BPTT?,8-8,what is BPTT?,LLM tree reasoning,"The question asks for the definition of BPTT, which is covered in node 6."

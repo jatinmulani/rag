@@ -1,0 +1,21 @@
+[2026-12-22 12:15:59,462] WARNING -mcp_agent -server rag_indexes skipped: Connection closed
+[2026-12-22 12:15:59,593] WARNING -mcp_agent -server rag_advanced skipped: Connection closed
+[2026-12-22 12:15:59,723] WARNING -mcp_agent -server rag_logs skipped: Connection closed
+[2026-12-22 12:16:27,050] INFO -mcp_agent -Connected servers/tools
+| server     | tool                      | description                                                            |
+|:-----------|:--------------------------|:-----------------------------------------------------------------------|
+| filesystem | read_file                 | Read the complete contents of a file as UTF-8 text. DEPRECATED: Use re |
+| filesystem | read_text_file            | Read the complete contents of a file from the file system as text. Alw |
+| filesystem | read_media_file           | Read a file and return its bytes as a base64-encoded content block wit |
+| filesystem | read_multiple_files       | Read the contents of multiple files simultaneously. This is more effic |
+| filesystem | append_file               | Append text to the end of a file, creating the file if it does not exi |
+| filesystem | list_directory            | List the files and directories directly inside a path, each marked [FI |
+| filesystem | list_directory_with_sizes | List the files and directories directly inside a path with each file's |
+| filesystem | directory_tree            | Get a recursive tree view of files and directories as a JSON structure |
+| filesystem | copy_file                 | Copy a file to a new location, without reading its content into the co |
+| filesystem | delete_file               | Permanently delete one file; there is no trash and no undo. The user i |
+| filesystem | delete_directory          | Permanently delete one empty directory. A directory that holds anythin |
+| filesystem | search_files              | Find files and directories by NAME, not by content: this tool never re |
+| filesystem | get_file_info             | Retrieve detailed metadata about a file or directory. Returns comprehe |
+| filesystem | list_allowed_directories  | Returns the list of directories that this server is allowed to access. |
+| fetch      | fetch                     | Fetches a URL from the internet and optionally extracts its contents a |

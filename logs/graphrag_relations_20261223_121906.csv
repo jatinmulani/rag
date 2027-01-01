@@ -1,0 +1,2114 @@
+source,relation,target,weight,pages
+Hinglish Explanation,co-occurs,Example,34,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Example,co-occurs,hain,26,"[14, 16, 17, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35]"
+English Definition,co-occurs,Diagram Page,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Example,co-occurs,Diagram Page,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Hinglish Explanation,co-occurs,interview definition,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Example,co-occurs,interview definition,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Diagram Page,co-occurs,interview definition,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+English Definition,co-occurs,interview definition,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+English Definition,co-occurs,Example,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+English Definition,co-occurs,Hinglish Explanation,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Interview Handbook,co-occurs,Diagram Page,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Hinglish Explanation,co-occurs,Diagram Page,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Interview Handbook,co-occurs,Example,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Interview Handbook,co-occurs,English Definition,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Interview Handbook,co-occurs,interview definition,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Interview Handbook,co-occurs,Hinglish Explanation,23,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]"
+Example,co-occurs,Hidden State,22,"[14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32, 35]"
+Example,co-occurs,gradient,20,"[14, 16, 17, 19, 20, 21, 22, 23, 24, 31, 36]"
+Example,co-occurs,lstm interview,20,"[15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36]"
+Diagram Page,co-occurs,lstm interview,20,"[15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36]"
+interview definition,co-occurs,lstm interview,20,"[15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36]"
+Interview Handbook,co-occurs,lstm interview,20,"[15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36]"
+English Definition,co-occurs,lstm interview,20,"[15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36]"
+Hinglish Explanation,co-occurs,lstm interview,20,"[15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36]"
+Example,co-occurs,gate,20,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]"
+Example,co-occurs,cell state,19,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+cell state,co-occurs,gate,19,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+Example,co-occurs,Input,19,"[14, 15, 18, 22, 23, 25, 27, 29, 30, 32, 34]"
+Example,co-occurs,hota,18,"[14, 15, 16, 19, 23, 27, 28, 29, 30, 31, 33]"
+Hinglish Explanation,co-occurs,hain,17,"[14, 16, 20, 22, 23, 24, 25, 27, 28, 29, 30, 32, 33, 34, 35]"
+Hinglish Explanation,co-occurs,Hidden State,17,"[14, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32]"
+forget,co-occurs,gate,16,"[23, 24, 25, 26, 27, 28, 29, 30, 31]"
+Example,co-occurs,Memory,16,"[16, 17, 18, 19, 22, 23, 24, 25, 26, 30, 32, 36]"
+Example,co-occurs,isliye,16,"[14, 16, 17, 21, 22, 24, 31, 32, 33, 34]"
+Example,co-occurs,long,16,"[14, 16, 17, 19, 21, 24, 25, 31, 32, 35, 36]"
+gradient,co-occurs,long,16,"[14, 16, 17, 19, 21, 22, 24, 31, 36]"
+Diagram,co-occurs,step,16,"[15, 16, 20, 21, 22, 24, 26, 27, 28, 30, 31, 32, 33, 35]"
+Diagram,co-occurs,gradient,15,"[13, 14, 16, 17, 20, 21, 22, 24, 31, 36]"
+cell state,co-occurs,forget,15,"[23, 24, 25, 26, 29, 30, 31]"
+Hidden State,co-occurs; computed from,Input,15,"[9, 14, 15, 18, 22, 23, 29, 30, 32]"
+RNN,co-occurs; shows,Diagram,15,"[7, 14, 15, 17, 18, 23, 24, 29, 31, 32, 34]"
+Hinglish Explanation,co-occurs,Input,15,"[14, 15, 18, 22, 23, 25, 27, 29, 30, 32, 34]"
+Hinglish Explanation,co-occurs,gate,15,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]"
+Hinglish Explanation,co-occurs,cell state,15,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+Diagram,co-occurs,tanh,14,"[14, 18, 20, 25, 26, 27, 28, 29, 30, 32, 33]"
+LSTM,co-occurs,Diagram,14,"[23, 24, 29, 30, 31, 32, 34, 35, 36]"
+Example,co-occurs,Diagram,14,"[14, 15, 17, 21, 26, 27, 28, 29, 31, 32, 33, 34, 35, 36]"
+Hinglish Explanation,co-occurs,gradient,14,"[14, 16, 17, 19, 20, 21, 22, 23, 24, 31]"
+hain,co-occurs,gate,14,"[23, 24, 26, 27, 28, 29, 30, 33, 34]"
+RNN,co-occurs; has; is a vector of; produces; stores summary of; takes; uses,Hidden State,14,"[4, 5, 9, 14, 15, 18, 21, 29, 32]"
+Hidden State,co-occurs,interview definition,14,"[14, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32]"
+Example,co-occurs,nahi,13,"[14, 17, 18, 19, 22, 28, 32, 33, 36]"
+Hidden State,affects; co-occurs,gradient,13,"[10, 14, 16, 17, 19, 21, 22, 23, 24]"
+Input,co-occurs,cell state,13,"[23, 25, 27, 29, 30, 32]"
+Example,co-occurs,karta,13,"[14, 17, 18, 21, 22, 26, 27, 28, 32, 36]"
+Example,co-occurs,forget,13,"[23, 24, 25, 26, 29, 30, 31, 34]"
+hain,co-occurs,cell state,13,"[23, 24, 25, 26, 27, 28, 29, 30, 32]"
+Diagram,co-occurs,sigmoid,13,"[23, 25, 26, 27, 28, 29, 30, 33]"
+Diagram,co-occurs,gate,13,"[23, 24, 26, 27, 28, 29, 31, 33]"
+Hidden State,acts as; co-occurs; contains,Memory,13,"[4, 9, 16, 17, 18, 19, 22, 23, 32]"
+cell state,co-occurs,gates,13,"[23, 24, 25, 29, 30, 32]"
+interview definition,co-occurs,long,12,"[14, 16, 17, 19, 21, 24, 25, 31, 32, 35, 36]"
+Hinglish Explanation,co-occurs,long,12,"[14, 16, 17, 19, 21, 24, 25, 31, 32, 35, 36]"
+Diagram,co-occurs,hain,12,"[14, 16, 17, 26, 27, 28, 30, 32, 33, 35]"
+gradient,co-occurs; multiplied by,factor,12,"[10, 13, 14, 19, 20, 21, 22, 24, 31]"
+Diagram,co-occurs,long,12,"[14, 17, 19, 21, 24, 25, 26, 32, 36]"
+Diagram,co-occurs,cell state,12,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+Example,co-occurs,step,12,"[14, 18, 19, 20, 21, 26, 27, 28, 30, 33, 35]"
+Memory,co-occurs,long,12,"[17, 19, 22, 24, 25, 26, 32, 36]"
+gradient,co-occurs,jaata,12,"[14, 16, 17, 21, 22, 24, 36]"
+Diagram,co-occurs,nahi,12,"[13, 14, 16, 17, 23, 28, 33, 36]"
+Input,co-occurs,gate,12,"[23, 25, 27, 29, 30, 32, 34]"
+Interview Handbook,co-occurs,Hidden State,12,"[16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32]"
+Hinglish Explanation,co-occurs,isliye,12,"[14, 16, 17, 22, 24, 31, 32, 33, 34]"
+Hidden State,co-occurs,Diagram Page,12,"[16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32]"
+hain,co-occurs,isliye,12,"[14, 16, 17, 22, 24, 32, 33, 34]"
+English Definition,co-occurs,Hidden State,12,"[16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32]"
+Example,co-occurs,bahut,12,"[14, 15, 16, 21, 25, 28, 36]"
+Input,co-occurs,hain,11,"[14, 22, 23, 25, 27, 29, 30, 34]"
+gate,co-occurs,sigmoid,11,"[23, 26, 27, 28, 29, 30, 33]"
+step,co-occurs,hain,11,"[14, 16, 20, 26, 27, 28, 30, 33, 35]"
+step,co-occurs,gradient,11,"[16, 19, 20, 21, 22, 24, 31]"
+Hinglish Explanation,co-occurs,Memory,11,"[17, 18, 19, 22, 23, 24, 25, 26, 32, 36]"
+step,co-occurs,tanh,11,"[14, 18, 20, 26, 27, 30, 32, 33]"
+Input,co-occurs,output,11,"[15, 18, 23, 29, 30, 32, 34]"
+Memory,co-occurs,gradient,11,"[16, 17, 19, 22, 23, 24]"
+Example,co-occurs,alag,11,"[15, 16, 18, 23, 30, 32, 34]"
+LSTM,co-occurs,cell state,11,"[23, 24, 25, 29, 30, 31, 32]"
+hota,co-occurs,gate,11,"[23, 27, 28, 29, 30, 31, 33]"
+Memory,co-occurs,information,11,"[19, 22, 23, 25, 26, 32, 36]"
+Example,co-occurs,information,11,"[19, 22, 23, 24, 25, 26, 27, 33, 36]"
+Hidden State,co-occurs,long,11,"[14, 16, 17, 19, 21, 22, 24, 32]"
+Example,co-occurs,gates,11,"[23, 24, 25, 29, 30, 32, 33, 34]"
+steps,co-occurs; decays over,gradient,11,"[13, 16, 19, 20, 21, 22, 31]"
+interview definition,co-occurs,cell state,11,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+Memory,co-occurs,cell state,11,"[23, 24, 25, 26, 30, 32]"
+RNN,co-occurs,Example,11,"[14, 15, 17, 18, 20, 21, 29, 32, 34, 35]"
+Hidden State,co-occurs,cell state,11,"[23, 24, 28, 29, 30, 32]"
+LSTM,co-occurs,gates,11,"[23, 24, 25, 29, 31, 32]"
+Diagram,co-occurs,hota,10,"[14, 15, 22, 27, 28, 29, 31, 32, 33]"
+forget,co-occurs,gates,10,"[23, 24, 25, 29, 30, 31, 34]"
+Diagram,co-occurs,Memory,10,"[17, 22, 24, 25, 26, 32]"
+Diagram,co-occurs,forget,10,"[23, 24, 25, 26, 27, 28, 29, 31]"
+Example,co-occurs,naya,10,"[22, 23, 25, 26, 27, 29, 33]"
+Hidden State,co-occurs,hain,10,"[14, 16, 22, 23, 28, 29, 30, 32, 35]"
+hain,co-occurs,hota,10,"[14, 16, 23, 27, 28, 29, 30, 33]"
+gradients,co-occurs,gradient,10,"[14, 16, 17, 19, 20, 24, 31, 36]"
+Diagram,co-occurs,output,10,"[15, 18, 21, 23, 28, 29, 30, 32]"
+English Definition,co-occurs,long,10,"[16, 17, 19, 21, 24, 25, 31, 32, 35, 36]"
+Example,co-occurs,jaata,10,"[14, 16, 17, 21, 24, 27, 36]"
+Memory,co-occurs,hain,10,"[16, 17, 22, 23, 24, 25, 26, 30, 32]"
+tanh,co-occurs,sigmoid,10,"[25, 26, 27, 28, 29, 30, 33]"
+Hidden State,co-occurs; produced by,output,10,"[12, 15, 18, 23, 28, 29, 32]"
+gradient,co-occurs,interview definition,10,"[14, 16, 17, 19, 20, 21, 23, 24, 31]"
+gradients,co-occurs,long,10,"[14, 16, 17, 19, 24, 25, 36]"
+gradient,co-occurs,hota,10,"[14, 16, 19, 22, 23, 31]"
+gradient,co-occurs,hain,10,"[14, 16, 17, 20, 22, 23, 24]"
+Interview Handbook,co-occurs,cell state,10,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+English Definition,co-occurs,cell state,10,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+Interview Handbook,co-occurs,long,10,"[16, 17, 19, 21, 24, 25, 31, 32, 35, 36]"
+Input,co-occurs,forget,10,"[23, 25, 27, 29, 30, 34]"
+Hidden State,co-occurs,lstm interview,10,"[17, 18, 19, 21, 22, 23, 24, 28, 29, 30]"
+Example,co-occurs,output,10,"[15, 18, 23, 28, 29, 30, 32, 34]"
+Example,co-occurs,gradients,10,"[14, 16, 17, 19, 22, 24, 25, 36]"
+Example,co-occurs,dono,10,"[16, 19, 20, 24, 27, 32, 33]"
+Diagram Page,co-occurs,cell state,10,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]"
+Hinglish Explanation,co-occurs,hota,10,"[14, 15, 16, 19, 23, 29, 31, 33]"
+output,co-occurs,cell state,10,"[23, 28, 29, 30, 32]"
+LSTM,co-occurs,Example,10,"[23, 24, 25, 29, 31, 32, 34, 35, 36]"
+nahi,co-occurs,karta,10,"[14, 17, 18, 22, 23, 28, 32, 36]"
+Hinglish Explanation,co-occurs,information,10,"[19, 22, 23, 24, 25, 26, 27, 33, 36]"
+Hinglish Explanation,co-occurs,forget,10,"[23, 24, 25, 26, 29, 30, 31, 34]"
+long,co-occurs,cell state,10,"[24, 25, 26, 31, 32]"
+Diagram Page,co-occurs,long,10,"[16, 17, 19, 21, 24, 25, 31, 32, 35, 36]"
+Hinglish Explanation,co-occurs,gradients,10,"[14, 16, 17, 19, 22, 24, 25, 36]"
+RNN,co-occurs; is a type of,LSTM,9,"[1, 23, 24, 29, 31, 32, 34]"
+cell state,co-occurs,sigmoid,9,"[23, 25, 26, 27, 28, 29, 30]"
+gradient,co-occurs,isliye,9,"[16, 17, 21, 22, 24, 31]"
+Diagram,co-occurs,jaata,9,"[14, 16, 17, 21, 22, 27, 36]"
+gradient,co-occurs,Diagram Page,9,"[14, 16, 17, 19, 20, 21, 23, 24, 31]"
+gradient,co-occurs,nahi,9,"[13, 14, 16, 17, 19, 22, 36]"
+Diagram Page,co-occurs,hain,9,"[14, 16, 27, 28, 29, 30, 32, 34, 35]"
+Memory,co-occurs; updated by,Input,9,"[12, 18, 22, 23, 25, 30, 32]"
+information,co-occurs,cell state,9,"[23, 24, 25, 26, 27, 32]"
+hota,co-occurs,cell state,9,"[23, 27, 28, 29, 30, 31, 32]"
+information,co-occurs,gate,9,"[23, 24, 25, 26, 27, 33]"
+lstm interview,co-occurs,gate,9,"[24, 25, 26, 27, 28, 29, 30, 31, 33]"
+lstm interview,co-occurs,cell state,9,"[23, 24, 25, 26, 27, 28, 29, 30, 31]"
+nahi,co-occurs,hain,9,"[14, 16, 17, 22, 28, 33]"
+Hinglish Explanation,co-occurs,gates,9,"[23, 24, 25, 29, 30, 32, 33, 34]"
+interview definition,co-occurs,information,9,"[19, 22, 24, 25, 26, 27, 32, 33, 36]"
+Diagram Page,co-occurs,gate,9,"[24, 25, 26, 27, 28, 29, 30, 31, 33]"
+hain,co-occurs,interview definition,9,"[14, 16, 27, 28, 29, 30, 32, 34, 35]"
+Input,co-occurs,alag,9,"[15, 18, 23, 30, 34]"
+Input,co-occurs,hota,9,"[15, 22, 23, 27, 29, 30]"
+Input,co-occurs,interview definition,9,"[15, 18, 23, 25, 27, 29, 30, 32, 34]"
+Interview Handbook,co-occurs,hain,9,"[14, 16, 27, 28, 29, 30, 32, 34, 35]"
+Interview Handbook,co-occurs,gradient,9,"[14, 16, 17, 19, 20, 21, 23, 24, 31]"
+English Definition,co-occurs,gradient,9,"[14, 16, 17, 19, 20, 21, 23, 24, 31]"
+hain,co-occurs,alag,9,"[16, 23, 30, 32, 34]"
+hain,co-occurs,dono,9,"[16, 20, 24, 27, 32, 33]"
+English Definition,co-occurs,hain,9,"[14, 16, 27, 28, 29, 30, 32, 34, 35]"
+English Definition,co-occurs,gate,9,"[24, 25, 26, 27, 28, 29, 30, 31, 33]"
+interview definition,co-occurs,gate,9,"[24, 25, 26, 27, 28, 29, 30, 31, 33]"
+Input,co-occurs,gates,9,"[23, 25, 29, 30, 32, 34]"
+gates,co-occurs,gate,9,"[23, 24, 29, 30, 31, 33]"
+Interview Handbook,co-occurs,gate,9,"[24, 25, 26, 27, 28, 29, 30, 31, 33]"
+RNN,co-occurs; takes,Input,9,"[4, 14, 15, 18, 23, 29, 32, 34]"
+gradients,co-occurs,interview definition,9,"[14, 16, 17, 19, 22, 24, 25, 36]"
+forget,co-occurs,sigmoid,8,"[23, 25, 26, 27, 28, 29, 30]"
+RNN,co-occurs,long,8,"[14, 17, 21, 24, 32, 35]"
+Diagram,co-occurs,gates,8,"[23, 24, 29, 31, 32]"
+Input,co-occurs,information,8,"[18, 22, 23, 25, 27, 32]"
+Example,co-occurs,model,8,"[16, 17, 19, 22, 34, 36]"
+step,co-occurs,steps,8,"[16, 19, 20, 21, 31]"
+hain,co-occurs,forget,8,"[24, 25, 26, 29, 30, 34]"
+hain,co-occurs,sigmoid,8,"[26, 27, 28, 30, 33]"
+hain,co-occurs,gates,8,"[23, 24, 25, 29, 30, 32, 34]"
+naya,co-occurs,gate,8,"[23, 26, 27, 29, 33]"
+Hidden State,co-occurs,isliye,8,"[14, 16, 17, 21, 22, 32]"
+Example,co-occurs,liye,8,"[17, 19, 31, 32, 36]"
+Hidden State,co-occurs,hota,8,"[15, 16, 19, 23, 29, 32]"
+LSTM,co-occurs,gate,8,"[23, 24, 29, 31, 34]"
+Input,co-occurs,lstm interview,8,"[15, 18, 23, 25, 27, 29, 30, 34]"
+Interview Handbook,co-occurs,information,8,"[19, 22, 24, 25, 26, 27, 33, 36]"
+long,co-occurs,isliye,8,"[14, 16, 17, 21, 24, 32]"
+Diagram,co-occurs,Hidden State,8,"[14, 15, 18, 21, 29, 32, 35]"
+step,co-occurs,gate,8,"[24, 26, 27, 28, 30, 31, 33]"
+Diagram Page,co-occurs,information,8,"[19, 22, 24, 25, 26, 27, 33, 36]"
+Memory,co-occurs; updates each,step,8,"[4, 18, 22, 24, 26, 30, 32]"
+lstm interview,co-occurs,information,8,"[19, 22, 24, 25, 26, 27, 33, 36]"
+lstm interview,co-occurs,long,8,"[17, 19, 21, 24, 25, 31, 35, 36]"
+hain,co-occurs,long,8,"[14, 16, 17, 24, 26, 32, 35]"
+long,co-occurs,information,8,"[19, 21, 22, 24, 25, 26, 32, 36]"
+output,co-occurs,gate,8,"[23, 28, 29, 30, 32, 34]"
+Hidden State,co-occurs,gates,8,"[23, 29, 30, 32]"
+Interview Handbook,co-occurs,Input,8,"[15, 18, 23, 25, 27, 29, 30, 34]"
+Memory,co-occurs,forget,8,"[24, 25, 26, 30]"
+English Definition,co-occurs,information,8,"[19, 22, 24, 25, 26, 27, 33, 36]"
+English Definition,co-occurs,gradients,8,"[14, 16, 17, 19, 22, 24, 25, 36]"
+tanh,co-occurs,hain,8,"[14, 20, 26, 27, 30, 33]"
+Input,co-occurs,Diagram Page,8,"[15, 18, 23, 25, 27, 29, 30, 34]"
+English Definition,co-occurs,Input,8,"[15, 18, 23, 25, 27, 29, 30, 34]"
+Interview Handbook,co-occurs,gradients,8,"[14, 16, 17, 19, 22, 24, 25, 36]"
+Example,co-occurs,factor,8,"[14, 19, 20, 21, 24, 31]"
+Memory,co-occurs,gate,8,"[23, 24, 26, 30, 32]"
+gradients,co-occurs,Diagram Page,8,"[14, 16, 17, 19, 22, 24, 25, 36]"
+Diagram,co-occurs,karta,8,"[14, 17, 21, 23, 26, 28, 36]"
+Hinglish Explanation,co-occurs,nahi,8,"[14, 18, 22, 28, 32, 33, 36]"
+Diagram,co-occurs,Input,8,"[15, 18, 22, 23, 27, 29, 32]"
+tanh,co-occurs,cell state,7,"[25, 26, 27, 29, 30, 32]"
+interview definition,co-occurs,hota,7,"[14, 15, 16, 19, 29, 31, 33]"
+English Definition,co-occurs,hota,7,"[14, 15, 16, 19, 29, 31, 33]"
+gradient,co-occurs,gate,7,"[23, 24, 31]"
+RNN,co-occurs,gradient,7,"[14, 17, 20, 21, 24, 31]"
+tanh,co-occurs,gate,7,"[26, 27, 28, 30, 33]"
+naya,co-occurs,cell state,7,"[23, 25, 26, 27, 29]"
+gradient,co-occurs,lstm interview,7,"[17, 19, 20, 21, 23, 24, 31]"
+gradient,co-occurs,karta,7,"[14, 17, 21, 22, 36]"
+sirf,co-occurs,karta,7,"[14, 17, 18, 21, 28, 32]"
+Hidden State,co-occurs,nahi,7,"[14, 18, 22, 28, 32]"
+Diagram,co-occurs,isliye,7,"[17, 21, 31, 32, 33]"
+Interview Handbook,co-occurs,forget,7,"[23, 25, 26, 29, 30, 31, 34]"
+model,co-occurs,gradient,7,"[16, 17, 19, 22, 36]"
+model,co-occurs,hain,7,"[16, 17, 22, 26, 34]"
+step,co-occurs,long,7,"[14, 19, 21, 24, 26, 32]"
+Hidden State,co-occurs,gradients,7,"[14, 16, 17, 19, 22, 24]"
+hain,co-occurs,naya,7,"[22, 23, 25, 26, 27, 33]"
+step,co-occurs,output,7,"[18, 21, 28, 30, 32]"
+Hidden State,co-occurs,karta,7,"[14, 18, 21, 22, 28, 32]"
+LSTM,co-occurs,gradient,7,"[23, 24, 31, 36]"
+Hidden State,co-occurs,alag,7,"[15, 16, 18, 23, 30, 32]"
+step,co-occurs,hota,7,"[19, 22, 27, 28, 30, 32, 33]"
+Interview Handbook,co-occurs,hota,7,"[14, 15, 16, 19, 29, 31, 33]"
+Example,co-occurs,tanh,7,"[14, 18, 20, 27, 30, 33]"
+Example,co-occurs,cell,7,"[15, 32, 33, 34, 36]"
+gradient,co-occurs,cell state,7,"[23, 24, 31]"
+lstm interview,co-occurs,forget,7,"[23, 25, 26, 29, 30, 31, 34]"
+karta,co-occurs,gate,7,"[23, 26, 27, 28, 32]"
+Example,co-occurs,sirf,7,"[14, 15, 17, 18, 21, 28, 32]"
+Hidden State,co-occurs,gate,7,"[23, 24, 28, 29, 30, 32]"
+Hidden State,co-occurs,information,7,"[18, 19, 22, 23, 24, 32]"
+English Definition,co-occurs,forget,7,"[23, 25, 26, 29, 30, 31, 34]"
+interview definition,co-occurs,forget,7,"[23, 25, 26, 29, 30, 31, 34]"
+interview definition,co-occurs,gates,7,"[23, 29, 30, 32, 33, 34]"
+Memory,co-occurs,purani,7,"[22, 24, 25, 26]"
+Memory,co-occurs,gates,7,"[23, 24, 25, 32]"
+LSTM,co-occurs,long,7,"[24, 32, 36]"
+LSTM,co-occurs,forget,7,"[23, 24, 25, 29, 31]"
+LSTM,co-occurs,Memory,7,"[23, 24, 25, 32]"
+LSTM,co-occurs,hain,7,"[23, 24, 25, 30, 32, 34, 35]"
+hain,co-occurs,jaata,7,"[14, 16, 17, 24, 27]"
+Hinglish Explanation,co-occurs,naya,7,"[22, 23, 25, 26, 27, 33]"
+Diagram Page,co-occurs,forget,7,"[23, 25, 26, 29, 30, 31, 34]"
+Memory,co-occurs,isliye,7,"[16, 17, 22, 24, 32]"
+step,co-occurs,cell state,7,"[24, 26, 27, 28, 30, 32]"
+step,co-occurs,sigmoid,7,"[26, 27, 28, 30, 33]"
+hain,co-occurs,bahut,7,"[14, 16, 25, 28]"
+Hinglish Explanation,co-occurs,karta,7,"[18, 21, 22, 26, 27, 28, 32]"
+hain,co-occurs,karta,7,"[14, 17, 22, 26, 27, 28]"
+nahi,co-occurs,gate,7,"[23, 28, 32, 33]"
+Memory,co-occurs,model,7,"[16, 17, 19, 22, 26]"
+Hinglish Explanation,co-occurs,alag,7,"[15, 18, 23, 30, 32, 34]"
+Diagram Page,co-occurs,hota,7,"[14, 15, 16, 19, 29, 31, 33]"
+Diagram,co-occurs,FOLLOW,7,"[18, 19, 20, 21, 22, 26, 31]"
+RNN,co-occurs; has; uses,Memory,7,"[4, 17, 24, 32]"
+Diagram,co-occurs,sirf,7,"[14, 15, 17, 21, 28, 29]"
+BPTT,co-occurs,gradient,7,"[13, 14, 16, 22, 24]"
+purani,co-occurs,forget,7,"[24, 25, 26, 31]"
+Diagram,co-occurs,sakta,6,"[14, 17, 23, 31, 33]"
+RNN,co-occurs,output,6,"[15, 18, 23, 29, 32, 34]"
+Hinglish Explanation,co-occurs,bahut,6,"[14, 16, 25, 28, 36]"
+Memory,co-occurs,nahi,6,"[17, 18, 22, 32, 36]"
+nahi,co-occurs,long,6,"[14, 17, 19, 36]"
+nahi,co-occurs,sirf,6,"[14, 17, 18, 28, 32]"
+long,co-occurs,liye,6,"[17, 19, 32, 36]"
+Memory,co-occurs,hota,6,"[16, 19, 22, 23, 30, 32]"
+Diagram Page,co-occurs,gates,6,"[23, 29, 30, 32, 33, 34]"
+Diagram Page,co-occurs,isliye,6,"[16, 17, 22, 32, 33, 34]"
+long,co-occurs,gates,6,"[24, 32]"
+long,co-occurs,gate,6,"[24, 25, 26, 31]"
+Memory,co-occurs,karta,6,"[17, 18, 22, 26, 32]"
+Memory,co-occurs,interview definition,6,"[17, 19, 22, 26, 32, 36]"
+long,co-occurs,forget,6,"[24, 25, 26, 31]"
+model,co-occurs,isliye,6,"[16, 17, 22, 34]"
+Diagram,co-occurs,information,6,"[21, 22, 23, 26, 32]"
+gradient,co-occurs,information,6,"[19, 21, 22, 23, 24]"
+step,co-occurs,factor,6,"[19, 20, 21, 22]"
+LSTM,co-occurs,output,6,"[23, 29, 30, 32, 34]"
+information,co-occurs,naya,6,"[23, 25, 26, 27, 33]"
+Example,co-occurs,agar,6,"[16, 19, 26, 28, 32, 33]"
+gradient,co-occurs,forget,6,"[23, 24, 31]"
+tanh,co-occurs,output,6,"[18, 28, 30, 32]"
+Interview Handbook,co-occurs,isliye,6,"[16, 17, 22, 32, 33, 34]"
+step,co-occurs,nahi,6,"[14, 16, 18, 19, 28, 33]"
+jaata,co-occurs,long,6,"[17, 21, 24, 36]"
+Example,co-occurs,sigmoid,6,"[26, 27, 28, 29, 30, 33]"
+information,co-occurs,forget,6,"[23, 25, 26]"
+Input,co-occurs,tanh,6,"[14, 18, 27, 30]"
+English Definition,co-occurs,isliye,6,"[16, 17, 22, 32, 33, 34]"
+isliye,co-occurs,gate,6,"[24, 31, 33, 34]"
+isliye,co-occurs,dono,6,"[16, 24, 32, 33]"
+LSTM,co-occurs,Input,6,"[23, 25, 29, 32, 34]"
+hota,co-occurs,sigmoid,6,"[27, 28, 29, 30, 33]"
+hota,co-occurs,forget,6,"[27, 29, 30, 31]"
+English Definition,co-occurs,gates,6,"[23, 29, 30, 32, 33, 34]"
+interview definition,co-occurs,isliye,6,"[16, 17, 22, 32, 33, 34]"
+Memory,co-occurs,naya,6,"[22, 23, 25, 26]"
+Input,co-occurs,nahi,6,"[14, 18, 22, 23, 32]"
+tanh,co-occurs,nahi,6,"[14, 18, 28, 33]"
+output,co-occurs,sigmoid,6,"[23, 28, 29, 30]"
+output,co-occurs,hota,6,"[15, 28, 29, 30, 32]"
+output,co-occurs,nahi,6,"[18, 23, 28, 32]"
+Example,co-occurs,bada,6,"[14, 19, 27, 34]"
+karta,co-occurs,cell state,6,"[23, 26, 27, 28, 32]"
+hota,co-occurs,bahut,6,"[14, 15, 16, 28]"
+output,co-occurs,alag,6,"[15, 18, 30, 34]"
+Hinglish Explanation,co-occurs,dono,6,"[20, 24, 27, 32, 33]"
+Hinglish Explanation,co-occurs,output,6,"[15, 18, 23, 28, 32, 34]"
+Hidden State,applied in computation of; co-occurs,tanh,6,"[9, 14, 18, 32]"
+step,co-occurs,agar,6,"[16, 19, 26, 28, 32, 33]"
+RNN,co-occurs,gates,6,"[23, 24, 29, 31, 32]"
+Interview Handbook,co-occurs,gates,6,"[23, 29, 30, 32, 33, 34]"
+hain,co-occurs,lstm interview,6,"[27, 28, 29, 30, 34, 35]"
+Input,co-occurs,naya,6,"[22, 23, 25, 27, 29]"
+gradient,co-occurs,bahut,6,"[14, 16, 21, 36]"
+RNN,co-occurs,Hinglish Explanation,6,"[14, 18, 20, 21, 34, 35]"
+RNN,co-occurs,nahi,6,"[14, 17, 18, 23]"
+gradients,co-occurs,lstm interview,6,"[17, 19, 22, 24, 25, 36]"
+gradients,co-occurs,information,6,"[19, 22, 24, 25, 36]"
+RNN,co-occurs,interview definition,6,"[14, 18, 20, 21, 32, 35]"
+Diagram,co-occurs,liye,6,"[17, 30, 31, 32, 36]"
+Diagram,co-occurs,factor,6,"[13, 14, 21, 22, 31]"
+Diagram,co-occurs,steps,6,"[13, 16, 20, 21, 31]"
+Diagram,co-occurs,purani,6,"[22, 24, 25, 26, 31]"
+Example,co-occurs,numbers,6,"[20, 22, 25, 27, 28, 32]"
+gradient,co-occurs,peeche,6,"[14, 16, 21, 31]"
+Memory,co-occurs,jaata,5,"[16, 17, 22, 24]"
+nahi,co-occurs,liye,5,"[17, 19, 32, 36]"
+Diagram,co-occurs,simple,5,"[14, 24, 29, 32]"
+Diagram,co-occurs,agar,5,"[16, 26, 28, 32, 33]"
+model,co-occurs,nahi,5,"[16, 17, 22, 23, 36]"
+RNN,co-occurs,simple,5,"[14, 24, 29, 32]"
+model,co-occurs,long,5,"[17, 19, 22, 26, 36]"
+purani,co-occurs,gate,5,"[24, 26, 31]"
+Diagram,co-occurs,bada,5,"[14, 27, 34]"
+Diagram,co-occurs,Weights,5,"[13, 18, 19, 21, 30]"
+Diagram,co-occurs,bahut,5,"[14, 15, 21, 28, 36]"
+Diagram,co-occurs,Parameters,5,"[19, 32, 34, 36]"
+bahut,co-occurs,karta,5,"[14, 21, 28, 36]"
+Diagram,co-occurs,gradients,5,"[14, 19, 20, 31, 36]"
+purani,co-occurs,naya,5,"[22, 25, 26]"
+purani,co-occurs,cell state,5,"[24, 25, 26, 31]"
+nahi,co-occurs,sigmoid,5,"[23, 28, 33]"
+Diagram Page,co-occurs,bahut,5,"[14, 16, 25, 28, 36]"
+Hinglish Explanation,co-occurs,tanh,5,"[14, 18, 20, 33]"
+Hinglish Explanation,co-occurs,step,5,"[14, 18, 20, 33]"
+nahi,co-occurs,isliye,5,"[14, 17, 22, 33]"
+nahi,co-occurs,agar,5,"[16, 19, 28, 32, 33]"
+lstm interview,co-occurs,hota,5,"[15, 19, 29, 31, 33]"
+long,co-occurs,term,5,"[19, 25, 26, 32]"
+naya,co-occurs,forget,5,"[25, 26, 29]"
+naya,co-occurs,sigmoid,5,"[25, 26, 27, 29, 33]"
+Memory,co-occurs,inputs,5,"[17, 22]"
+Memory,co-occurs,gradients,5,"[17, 19, 22, 25, 36]"
+Memory,co-occurs,Diagram Page,5,"[17, 19, 22, 26, 36]"
+Memory,co-occurs,lstm interview,5,"[17, 19, 22, 26, 36]"
+RNN,co-occurs,tanh,5,"[14, 18, 20]"
+RNN,co-occurs,step,5,"[14, 15, 20, 24, 31]"
+gradients,co-occurs,bahut,5,"[14, 16, 25, 36]"
+steps,co-occurs,factor,5,"[13, 19, 20, 21]"
+hota,co-occurs,gates,5,"[23, 29, 32, 33]"
+hota,co-occurs,bada,5,"[14, 19, 27]"
+hota,co-occurs,jaata,5,"[14, 16, 22, 27]"
+output,co-occurs,karta,5,"[18, 23, 28, 32]"
+LSTM,co-occurs,step,5,"[24, 30, 31, 32, 35]"
+lstm interview,co-occurs,gates,5,"[23, 29, 30, 33, 34]"
+Hinglish Explanation,co-occurs,model,5,"[19, 22, 34]"
+Hinglish Explanation,co-occurs,factor,5,"[14, 20, 24, 31]"
+hota,co-occurs,length,5,"[14, 15, 16, 22]"
+Memory,co-occurs,alag,5,"[16, 18, 23, 30, 32]"
+step,co-occurs,forget,5,"[24, 26, 30, 31]"
+dono,co-occurs,gate,5,"[24, 27, 33]"
+hain,co-occurs,agar,5,"[16, 26, 28, 33]"
+Input,co-occurs,step,5,"[14, 18, 22, 27, 30]"
+isliye,co-occurs,gates,5,"[24, 32, 33, 34]"
+LSTM,co-occurs,Hidden State,5,"[23, 29, 32, 35]"
+tanh,co-occurs,long,5,"[14, 25, 26, 32]"
+factor,co-occurs,hota,5,"[14, 19, 22, 31]"
+factor,co-occurs,jaata,5,"[14, 21, 22, 24]"
+LSTM,co-occurs,Parameters,5,"[32, 34, 36]"
+LSTM,co-occurs,Hinglish Explanation,5,"[23, 24, 25, 31, 34]"
+Example,co-occurs,peeche,5,"[14, 21, 31]"
+Example,co-occurs,length,5,"[14, 15, 16, 35]"
+isliye,co-occurs,alag,5,"[16, 32, 34]"
+Memory,co-occurs,output,5,"[18, 30, 32]"
+Memory,co-occurs,tanh,5,"[18, 25, 26, 30, 32]"
+Hidden State,co-occurs,step,5,"[14, 18, 21, 32, 35]"
+Hidden State,co-occurs,bahut,5,"[15, 16, 21, 28]"
+jaata,co-occurs,bahut,5,"[14, 16, 21, 36]"
+hota,co-occurs,naya,5,"[23, 27, 29, 33]"
+jaata,co-occurs,karta,5,"[14, 17, 21, 36]"
+English Definition,co-occurs,Memory,5,"[17, 19, 22, 26, 36]"
+output,co-occurs,forget,5,"[23, 28, 29, 30]"
+output,co-occurs,gates,5,"[23, 29, 32]"
+output,co-occurs,hain,5,"[28, 30, 34]"
+nahi,co-occurs,bahut,5,"[14, 28, 36]"
+LSTM,co-occurs,liye,5,"[30, 31, 32, 36]"
+nahi,co-occurs,sakta,5,"[14, 17, 23, 33]"
+hota,co-occurs,alag,5,"[15, 16, 23, 30]"
+hota,co-occurs,isliye,5,"[16, 31, 33]"
+hota,co-occurs,long,5,"[16, 19, 31, 32]"
+hota,co-occurs,agar,5,"[16, 19, 28, 32, 33]"
+hota,co-occurs,dono,5,"[16, 19, 27, 33]"
+hain,co-occurs,numbers,5,"[20, 22, 25, 27, 28]"
+gradient,co-occurs,dono,5,"[16, 19, 20, 24]"
+Example,co-occurs,purani,5,"[22, 25, 26, 31]"
+Hidden State,co-occurs,sirf,5,"[14, 15, 18, 21, 32]"
+Interview Handbook,co-occurs,bahut,5,"[14, 16, 25, 28, 36]"
+step,co-occurs,dono,5,"[16, 19, 20, 27, 33]"
+Example,co-occurs,Parameters,5,"[19, 32, 34, 36]"
+Hidden State,co-occurs,model,5,"[16, 19, 22]"
+jaata,co-occurs,isliye,5,"[16, 17, 21, 24]"
+information,co-occurs,gates,5,"[23, 25, 32, 33]"
+step,co-occurs,FOLLOW,5,"[20, 21, 22, 26, 31]"
+tanh,co-occurs,forget,5,"[25, 26, 27, 28, 30]"
+gradient,co-occurs,gates,5,"[23, 24, 31]"
+tanh,co-occurs,gradient,5,"[14, 20]"
+interview definition,co-occurs,karta,5,"[14, 21, 26, 27, 28]"
+Input,co-occurs,karta,5,"[18, 22, 23, 27, 32]"
+Interview Handbook,co-occurs,Memory,5,"[17, 19, 22, 26, 36]"
+Input,co-occurs,numbers,5,"[22, 25, 27, 32]"
+English Definition,co-occurs,bahut,5,"[14, 16, 25, 28, 36]"
+Input,co-occurs,sigmoid,5,"[23, 27, 29, 30]"
+hain,co-occurs,information,5,"[23, 25, 26, 27]"
+alag,co-occurs,gates,5,"[23, 30, 32, 34]"
+gradient,co-occurs,vanishing,5,"[17, 20, 31]"
+RNN,co-occurs,gate,5,"[23, 24, 29, 31, 34]"
+gradient,co-occurs,purani,5,"[22, 24, 31]"
+gradient,co-occurs,liye,5,"[17, 19, 31, 36]"
+tanh,co-occurs,hota,5,"[27, 30, 32, 33]"
+Diagram,co-occurs,model,5,"[16, 17, 23, 26, 36]"
+interview definition,co-occurs,bahut,5,"[14, 16, 25, 28, 36]"
+Diagram,co-occurs,naya,5,"[25, 26, 27, 29, 33]"
+Parameters,co-occurs,long,5,"[19, 32, 36]"
+model,co-occurs,information,5,"[19, 22, 23, 26]"
+RNN,co-occurs,hain,5,"[14, 17, 32, 34, 35]"
+RNN,co-occurs; uses,Parameters,4,"[7, 32, 34]"
+model,co-occurs,karta,4,"[17, 22, 23, 36]"
+naya,co-occurs,gates,4,"[23, 25, 29, 33]"
+numbers,co-occurs,cell state,4,"[25, 27, 28, 32]"
+RNN,are reused by; co-occurs; uses,Weights,4,"[4, 7, 18]"
+model,co-occurs,jaata,4,"[16, 17, 36]"
+Diagram,co-occurs,cell,4,"[15, 32, 34, 36]"
+Diagram,co-occurs,alag,4,"[15, 16, 18, 32]"
+hain,co-occurs,liye,4,"[17, 30, 32]"
+agar,co-occurs,dono,4,"[16, 19, 33]"
+Interview Handbook,co-occurs,karta,4,"[21, 26, 27, 28]"
+alag,co-occurs,dono,4,"[16, 32]"
+step,co-occurs,karta,4,"[18, 21, 26, 28]"
+step,co-occurs,jaata,4,"[16, 21, 22, 27]"
+step,co-occurs,isliye,4,"[14, 21, 33]"
+bahut,co-occurs,cell state,4,"[25, 28]"
+steps,co-occurs,long,4,"[19, 21, 22]"
+BPTT,co-occurs,hain,4,"[14, 16]"
+Diagram,co-occurs,length,4,"[14, 15, 22, 35]"
+Interview Handbook,co-occurs,alag,4,"[15, 30, 32, 34]"
+step,co-occurs,purani,4,"[22, 24, 26, 31]"
+step,co-occurs,information,4,"[21, 22, 26]"
+simple,co-occurs,cell state,4,"[24, 29, 30, 32]"
+alag,co-occurs,gate,4,"[23, 30, 34]"
+alag,co-occurs,cell state,4,"[23, 30, 32]"
+hain,co-occurs,bada,4,"[14, 27, 34]"
+dono,co-occurs,naya,4,"[27, 33]"
+dono,co-occurs,gates,4,"[24, 32, 33]"
+Input,co-occurs,model,4,"[22, 23, 34]"
+Input,co-occurs,gradient,4,"[22, 23]"
+cell,co-occurs,alag,4,"[15, 32, 34]"
+simple,co-occurs,gates,4,"[24, 29, 32]"
+gradients,co-occurs,isliye,4,"[14, 16, 17, 22]"
+RNN,co-occurs,karta,4,"[14, 17, 21, 23]"
+RNN,co-occurs,cell,4,"[15, 32, 34]"
+RNN,co-occurs,alag,4,"[15, 18, 32, 34]"
+gradients,co-occurs,hain,4,"[14, 16, 25]"
+dono,co-occurs,cell state,4,"[24, 27, 32]"
+agar,co-occurs,gate,4,"[26, 28, 32, 33]"
+Diagram Page,co-occurs,karta,4,"[21, 26, 27, 28]"
+English Definition,co-occurs,alag,4,"[15, 30, 32, 34]"
+gradient,co-occurs,bada,4,"[14, 19]"
+Parameters,co-occurs,cell,4,"[32, 34, 36]"
+gradients,co-occurs,vanishing,4,"[19, 20, 31]"
+Input,co-occurs,length,4,"[15, 18, 22]"
+isliye,co-occurs,liye,4,"[17, 31, 32]"
+interview definition,co-occurs,alag,4,"[15, 30, 32, 34]"
+Input,co-occurs,isliye,4,"[14, 22, 34]"
+Diagram Page,co-occurs,alag,4,"[15, 30, 32, 34]"
+nahi,co-occurs,cell state,4,"[23, 28, 32]"
+English Definition,co-occurs,karta,4,"[21, 26, 27, 28]"
+Memory,co-occurs,sigmoid,4,"[25, 26, 30]"
+Memory,co-occurs,simple,4,"[24, 30, 32]"
+nahi,co-occurs,interview definition,4,"[14, 18, 28, 36]"
+nahi,co-occurs,jaata,4,"[14, 16, 17, 36]"
+LSTM,co-occurs,cell,4,"[32, 34, 36]"
+liye,co-occurs,cell state,4,"[30, 31, 32]"
+nahi,co-occurs,hota,4,"[14, 19, 28, 33]"
+RNN,co-occurs,forget,4,"[23, 24, 29, 31]"
+RNN,co-occurs,cell state,4,"[23, 24, 29, 32]"
+RNN,co-occurs,lstm interview,4,"[18, 20, 21, 35]"
+RNN,co-occurs,Interview Handbook,4,"[18, 20, 21, 35]"
+RNN,co-occurs,English Definition,4,"[18, 20, 21, 35]"
+RNN,co-occurs,Diagram Page,4,"[18, 20, 21, 35]"
+jaata,co-occurs,dono,4,"[16, 24, 27]"
+Hidden State,co-occurs,inputs,4,"[17, 22]"
+Hidden State,co-occurs,jaata,4,"[16, 17, 21]"
+Hidden State,co-occurs,BPTT,4,"[16, 22, 24]"
+Hidden State,co-occurs,length,4,"[15, 16, 18, 35]"
+karta,co-occurs,sakta,4,"[14, 17, 23]"
+Memory,co-occurs,numbers,4,"[22, 25, 32]"
+output,co-occurs,long,4,"[21, 32]"
+output,co-occurs,sirf,4,"[15, 18, 28, 32]"
+output,co-occurs,interview definition,4,"[15, 23, 28, 32]"
+long,co-occurs,dono,4,"[19, 24, 32]"
+Hinglish Explanation,co-occurs,inputs,4,"[15, 17, 22]"
+Hinglish Explanation,co-occurs,jaata,4,"[14, 17, 21, 24]"
+gradient,co-occurs,FOLLOW,4,"[20, 21, 22, 31]"
+gradient,co-occurs,inputs,4,"[17, 22]"
+Example,co-occurs,inputs,4,"[15, 17, 22]"
+0.25,added to,0.7283,4,[6]
+gradient,co-occurs,sirf,4,"[14, 17, 21]"
+gradient,co-occurs,sakta,4,"[14, 17, 31]"
+lstm interview,co-occurs,isliye,4,"[17, 22, 33, 34]"
+Memory,co-occurs,liye,4,"[17, 32, 36]"
+LSTM,co-occurs,simple,4,"[24, 29, 32]"
+LSTM,co-occurs,purani,4,"[24, 25, 31]"
+LSTM,co-occurs,isliye,4,"[24, 31, 32, 34]"
+LSTM,co-occurs,sigmoid,4,"[23, 29, 30]"
+Hinglish Explanation,co-occurs,numbers,4,"[20, 22, 25, 32]"
+hota,co-occurs,information,4,"[19, 22, 23, 33]"
+jaata,co-occurs,peeche,4,"[14, 16, 21]"
+karta,co-occurs,naya,4,"[22, 26, 27]"
+karta,co-occurs,long,4,"[14, 17, 21, 36]"
+Hidden State,co-occurs,forget,4,"[23, 29, 30]"
+lstm interview,co-occurs,karta,4,"[21, 26, 27, 28]"
+Memory,co-occurs,agar,4,"[16, 26, 32]"
+factor,co-occurs,isliye,4,"[21, 24, 31]"
+factor,co-occurs,hain,4,"[14, 20, 24]"
+karta,co-occurs,information,4,"[23, 26, 27]"
+Hinglish Explanation,co-occurs,liye,4,"[31, 32, 36]"
+Hinglish Explanation,co-occurs,purani,4,"[22, 25, 26, 31]"
+tanh,co-occurs,gradients,4,"[14, 20]"
+Weights,co-occurs,tanh,4,"[18, 20, 30]"
+Example,co-occurs,BPTT,4,"[14, 16, 24]"
+LSTM,co-occurs,information,4,"[23, 25, 32]"
+LSTM,co-occurs,hota,4,"[23, 29, 31, 32]"
+tanh,co-occurs,term,4,"[20, 25, 26, 32]"
+information,co-occurs,purani,4,"[22, 25, 26]"
+Weights,co-occurs; contain; remain constant across,steps,4,"[7, 12, 13, 21]"
+RNN,co-occurs,isliye,4,"[14, 17, 32, 34]"
+RNN,co-occurs,sakta,4,"[14, 17, 23, 31]"
+model,co-occurs,alag,4,"[16, 34]"
+step,co-occurs,numbers,4,"[20, 22, 27, 28]"
+Diagram,co-occurs,dono,4,"[16, 27, 32, 33]"
+bahut,co-occurs,long,4,"[16, 25, 36]"
+bahut,co-occurs,sirf,4,"[14, 15, 21, 28]"
+Diagram,co-occurs,term,4,"[19, 25, 26, 32]"
+Diagram,co-occurs,word,4,"[18, 21, 27, 35]"
+Diagram,co-occurs,vanishing,4,"[17, 19, 20, 31]"
+Diagram,co-occurs,peeche,4,"[14, 16, 21, 31]"
+Diagram,co-occurs,size,3,"[17, 19, 22]"
+Diagram,co-occurs,words,3,"[17, 21, 35]"
+Diagram,co-occurs,network,3,"[18, 26, 31]"
+Diagram,co-occurs,yaad,3,"[19, 25, 26]"
+bahut,co-occurs,length,3,"[14, 15, 16]"
+bahut,co-occurs,isliye,3,"[16, 21]"
+sirf,co-occurs,sakta,3,"[14, 17]"
+Diagram,co-occurs,zyada,3,"[19, 26, 35]"
+Diagram,co-occurs,numbers,3,"[22, 27, 28]"
+step,co-occurs,vanishing,3,"[20, 31]"
+inputs,co-occurs,information,3,[22]
+Interview Handbook,co-occurs,inputs,3,"[15, 17, 22]"
+RNN,co-occurs,bada,3,"[14, 34]"
+model,co-occurs,interview definition,3,"[19, 22, 34]"
+model,co-occurs,lstm interview,3,"[19, 22, 34]"
+model,co-occurs,inputs,3,[22]
+model,co-occurs,BPTT,3,"[16, 22]"
+RNN,co-occurs,sirf,3,"[14, 15, 17]"
+numbers,co-occurs,naya,3,"[22, 25, 27]"
+numbers,co-occurs,purani,3,"[22, 25]"
+Diagram,co-occurs,ENGLISH,3,"[14, 15, 32]"
+hota,co-occurs,numbers,3,"[22, 27, 28]"
+Weights,co-occurs,gradient,3,"[13, 20, 21]"
+LSTM,co-occurs,alag,3,"[23, 32, 34]"
+tanh,co-occurs,FOLLOW,3,"[18, 20, 26]"
+tanh,co-occurs,vanishing,3,[20]
+tanh,co-occurs,dono,3,"[20, 27, 33]"
+tanh,co-occurs,naya,3,"[25, 27, 33]"
+karta,co-occurs,agar,3,"[26, 28, 32]"
+length,co-occurs,alag,3,"[15, 16]"
+hota,co-occurs,sirf,3,"[14, 15, 28]"
+hota,co-occurs,cell,3,"[15, 33]"
+Weights,co-occurs,output,3,"[18, 30]"
+Weights,co-occurs,gradients,3,"[19, 20]"
+LSTM,co-occurs,naya,3,"[23, 25, 29]"
+tanh,co-occurs,sirf,3,"[14, 18, 29]"
+tanh,co-occurs,isliye,3,"[14, 33]"
+tanh,co-occurs,alag,3,"[18, 30]"
+factor,co-occurs,nahi,3,"[13, 14, 19]"
+factor,co-occurs,bada,3,"[14, 19]"
+factor,co-occurs,bahut,3,"[14, 21]"
+lstm interview,co-occurs,bahut,3,"[25, 28, 36]"
+lstm interview,co-occurs,naya,3,"[26, 27, 33]"
+Weights,co-occurs,step,3,"[21, 30]"
+hota,co-occurs,peeche,3,"[14, 31]"
+karta,co-occurs,forget,3,"[23, 26]"
+karta,co-occurs,sigmoid,3,"[23, 26, 28]"
+factor,co-occurs,peeche,3,"[14, 21, 31]"
+factor,co-occurs,dono,3,"[19, 20, 24]"
+tanh,co-occurs,bada,3,"[14, 27]"
+factor,co-occurs,long,3,"[19, 21, 24]"
+LSTM,co-occurs,model,3,"[23, 34, 36]"
+Memory,co-occurs,bahut,3,"[16, 25, 36]"
+Memory,co-occurs,dono,3,"[16, 24, 32]"
+gradient,co-occurs,output,3,"[21, 23]"
+FOLLOW,co-occurs,information,3,"[21, 22, 26]"
+Hidden State,co-occurs,naya,3,"[22, 23, 29]"
+jaata,co-occurs,bada,3,"[14, 27]"
+jaata,co-occurs,length,3,"[14, 16, 22]"
+Example,co-occurs,sakta,3,"[14, 17, 33]"
+karta,co-occurs,isliye,3,"[17, 21, 22]"
+karta,co-occurs,liye,3,"[17, 32, 36]"
+karta,co-occurs,numbers,3,"[22, 28, 32]"
+karta,co-occurs,purani,3,"[22, 26]"
+Weights,co-occurs,hidden,3,"[19, 30]"
+sakta,co-occurs,gate,3,"[23, 31, 33]"
+Hinglish Explanation,co-occurs,peeche,3,"[21, 31]"
+LSTM,co-occurs,jaata,3,"[24, 36]"
+LSTM,co-occurs,gradients,3,"[25, 31, 36]"
+training,co-occurs,long,3,"[14, 22, 36]"
+output,co-occurs,cell,3,"[15, 34]"
+Memory,co-occurs,sirf,3,"[17, 18, 32]"
+lstm interview,co-occurs,alag,3,"[15, 30, 34]"
+lstm interview,co-occurs,inputs,3,"[15, 17, 22]"
+gradient,co-occurs,length,3,"[14, 16, 22]"
+gradient,co-occurs,agar,3,"[16, 19]"
+jaata,co-occurs,sirf,3,"[14, 17, 21]"
+Hidden State,co-occurs,network,3,[18]
+Hidden State,co-occurs,word,3,"[18, 35]"
+vanishing,co-occurs,FOLLOW,3,"[19, 20, 31]"
+gradient,co-occurs,alag,3,"[16, 23]"
+gradient,co-occurs,size,3,"[17, 22]"
+gradient,co-occurs,numbers,3,"[20, 22]"
+gradient,co-occurs,training,3,"[20, 22, 36]"
+Hinglish Explanation,co-occurs,cell,3,"[15, 33, 34]"
+Hinglish Explanation,co-occurs,BPTT,3,"[14, 16, 24]"
+output,co-occurs,Diagram Page,3,"[15, 23, 28]"
+output,co-occurs,lstm interview,3,"[15, 23, 28]"
+output,co-occurs,bahut,3,"[15, 28]"
+output,co-occurs,information,3,"[21, 23, 32]"
+Memory,co-occurs,size,3,"[17, 22]"
+long,co-occurs,FOLLOW,3,"[19, 21, 26]"
+output,co-occurs,agar,3,"[28, 32]"
+Example,co-occurs,network,3,"[18, 19, 31]"
+Example,co-occurs,steps,3,"[19, 20, 21]"
+Hidden State,co-occurs,agar,3,"[16, 32]"
+RNN,co-occurs,FOLLOW,3,"[18, 31]"
+output,co-occurs,simple,3,"[29, 30, 32]"
+nahi,co-occurs,bada,3,"[14, 19]"
+term,co-occurs,cell state,3,"[25, 26, 32]"
+liye,co-occurs,gate,3,"[31, 32]"
+liye,co-occurs,gates,3,"[31, 32]"
+LSTM,co-occurs,tanh,3,"[29, 30, 32]"
+English Definition,co-occurs,nahi,3,"[18, 28, 36]"
+English Definition,co-occurs,model,3,"[19, 22, 34]"
+interview definition,co-occurs,naya,3,"[26, 27, 33]"
+interview definition,co-occurs,dono,3,"[27, 32, 33]"
+Memory,co-occurs,term,3,"[25, 26, 32]"
+long,co-occurs,simple,3,"[24, 32]"
+English Definition,co-occurs,naya,3,"[26, 27, 33]"
+English Definition,co-occurs,dono,3,"[27, 32, 33]"
+network,co-occurs,FOLLOW,3,"[18, 26]"
+nahi,co-occurs,dono,3,"[16, 19, 33]"
+nahi,co-occurs,Diagram Page,3,"[18, 28, 36]"
+nahi,co-occurs,lstm interview,3,"[18, 28, 36]"
+nahi,co-occurs,numbers,3,"[22, 28, 32]"
+Diagram Page,co-occurs,jaata,3,"[14, 17, 21]"
+English Definition,co-occurs,output,3,"[15, 23, 28]"
+isliye,co-occurs,naya,3,"[22, 33]"
+isliye,co-occurs,cell state,3,"[24, 31, 32]"
+isliye,co-occurs,forget,3,"[24, 31, 34]"
+Input,co-occurs,gradients,3,"[14, 25]"
+Input,co-occurs,long,3,"[14, 25, 32]"
+Input,co-occurs,cell,3,"[15, 34]"
+Input,co-occurs,inputs,3,"[15, 22]"
+interview definition,co-occurs,inputs,3,"[15, 17, 22]"
+isliye,co-occurs,inputs,3,"[17, 22]"
+isliye,co-occurs,information,3,"[21, 22, 33]"
+interview definition,co-occurs,jaata,3,"[14, 17, 21]"
+Input,co-occurs,bahut,3,"[15, 25]"
+Input,co-occurs,sirf,3,"[15, 18, 32]"
+gradients,co-occurs,FOLLOW,3,"[19, 20, 31]"
+peeche,co-occurs,karta,3,"[14, 21]"
+Hidden State,co-occurs,ENGLISH,3,"[14, 15, 32]"
+Example,co-occurs,simple,3,"[29, 30, 32]"
+sirf,co-occurs,cell state,3,"[28, 29, 32]"
+gradients,co-occurs,cell state,3,"[24, 25]"
+gradients,co-occurs,gate,3,"[24, 25, 31]"
+gradients,co-occurs,forget,3,"[25, 31]"
+Parameters,co-occurs,bada,3,"[19, 34]"
+Parameters,co-occurs,gradient,3,"[19, 36]"
+Parameters,co-occurs,liye,3,"[19, 32, 36]"
+Parameters,co-occurs,gradients,3,"[19, 36]"
+information,co-occurs,sigmoid,3,"[23, 26]"
+Input,co-occurs,FOLLOW,3,"[18, 22]"
+Input,co-occurs,network,3,[18]
+Input,co-occurs,word,3,"[18, 27]"
+English Definition,co-occurs,jaata,3,"[14, 17, 21]"
+English Definition,co-occurs,inputs,3,"[15, 17, 22]"
+Diagram Page,co-occurs,inputs,3,"[15, 17, 22]"
+Diagram Page,co-occurs,naya,3,"[26, 27, 33]"
+agar,co-occurs,sigmoid,3,"[26, 28, 33]"
+agar,co-occurs,cell state,3,"[28, 32]"
+dono,co-occurs,liye,3,"[19, 32]"
+simple,co-occurs,forget,3,"[24, 29, 30]"
+simple,co-occurs,gate,3,"[24, 29, 30]"
+steps,co-occurs,nahi,3,"[13, 16, 19]"
+gradients,co-occurs,hota,3,"[14, 16, 19]"
+RNN,co-occurs,jaata,3,"[14, 17, 21]"
+RNN,co-occurs,liye,3,"[17, 31, 32]"
+RNN,co-occurs,model,3,"[17, 23, 34]"
+RNN,co-occurs,vanishing,3,"[17, 20, 31]"
+RNN,co-occurs,ENGLISH,3,"[14, 15, 32]"
+RNN,co-occurs,gradients,3,"[14, 31]"
+gradients,co-occurs,jaata,3,"[14, 17, 36]"
+gradients,co-occurs,nahi,3,"[14, 36]"
+gradients,co-occurs,training,3,"[14, 20, 36]"
+Interview Handbook,co-occurs,dono,3,"[27, 32, 33]"
+English Definition,co-occurs,BPTT,3,"[14, 16, 24]"
+Input,co-occurs,purani,3,"[22, 25]"
+Diagram Page,co-occurs,dono,3,"[27, 32, 33]"
+step,co-occurs,naya,3,"[26, 27, 33]"
+word,co-occurs,output,3,"[18, 21]"
+word,co-occurs,tanh,3,"[18, 27]"
+Interview Handbook,co-occurs,naya,3,"[26, 27, 33]"
+alag,co-occurs,forget,3,"[30, 34]"
+Input,co-occurs,bada,3,"[27, 34]"
+Input,co-occurs,simple,3,"[29, 30, 32]"
+step,co-occurs,gradients,3,"[14, 20, 31]"
+isliye,co-occurs,cell,3,"[32, 33, 34]"
+step,co-occurs,gates,3,"[24, 31, 32]"
+hain,co-occurs,length,3,"[14, 16, 35]"
+hain,co-occurs,sakta,3,"[14, 17, 33]"
+hain,co-occurs,sirf,3,"[14, 17, 28]"
+Interview Handbook,co-occurs,jaata,3,"[14, 17, 21]"
+Interview Handbook,co-occurs,output,3,"[15, 23, 28]"
+BPTT,co-occurs,Diagram Page,3,"[14, 16, 24]"
+BPTT,co-occurs,gradients,3,"[14, 16, 24]"
+BPTT,co-occurs,hota,3,"[14, 16]"
+BPTT,co-occurs,interview definition,3,"[14, 16, 24]"
+BPTT,co-occurs,jaata,3,"[14, 16]"
+BPTT,co-occurs,long,3,"[16, 22, 24]"
+steps,co-occurs,vanishing,3,"[20, 31]"
+steps,co-occurs,FOLLOW,3,"[20, 21, 31]"
+bada,co-occurs,gate,3,"[27, 34]"
+bahut,co-occurs,gate,3,"[25, 28]"
+bahut,co-occurs,information,3,"[25, 36]"
+steps,co-occurs,BPTT,3,"[13, 16, 22]"
+Interview Handbook,co-occurs,nahi,3,"[18, 28, 36]"
+Interview Handbook,co-occurs,BPTT,3,"[14, 16, 24]"
+step,co-occurs,alag,3,"[16, 18, 30]"
+hain,co-occurs,purani,3,"[22, 25, 26]"
+Interview Handbook,co-occurs,model,3,"[19, 22, 34]"
+step,co-occurs,sirf,3,"[18, 21, 28]"
+step,co-occurs,word,3,"[18, 21, 35]"
+step,co-occurs,liye,3,"[19, 30, 31]"
+step,co-occurs,term,3,"[19, 26, 32]"
+BPTT,co-occurs,bahut,3,"[14, 16]"
+model,co-occurs,gate,3,"[23, 26, 34]"
+model,co-occurs,forget,3,"[23, 26, 34]"
+gates,co-occurs,sigmoid,3,"[23, 29]"
+numbers,co-occurs,gate,3,"[27, 28, 32]"
+purani,co-occurs,gates,3,"[24, 25, 31]"
+model,co-occurs,Diagram Page,3,"[19, 22, 34]"
+RNN,is a; is a type of,neural network,2,"[1, 4]"
+purani,co-occurs,sigmoid,2,"[25, 26]"
+model,co-occurs,liye,2,"[17, 36]"
+NLP,co-occurs,Google Translate,2,[35]
+RNN,shares; uses,weight sharing,2,"[5, 7]"
+bahut,co-occurs,numbers,2,"[25, 28]"
+bahut,co-occurs,GPU,2,[36]
+bahut,co-occurs,liye,2,[36]
+sirf,co-occurs,length,2,"[14, 15]"
+sirf,co-occurs,ENGLISH,2,"[14, 15]"
+Example,co-occurs,Google Translate,2,[35]
+Example,co-occurs,NLP,2,[35]
+Example,co-occurs,time,2,[35]
+Example,co-occurs,GPU,2,[36]
+Example,co-occurs,Weights,2,"[21, 30]"
+Diagram,co-occurs,BPTT,2,"[13, 16]"
+BPTT,co-occurs,isliye,2,[16]
+steps,co-occurs,peeche,2,"[16, 21]"
+steps,co-occurs,liye,2,"[19, 31]"
+steps,co-occurs,gradients,2,"[20, 31]"
+steps,co-occurs,isliye,2,[21]
+hain,co-occurs,simple,2,"[30, 32]"
+hain,co-occurs,hidden,2,"[30, 34]"
+Input,co-occurs,dono,2,[27]
+step,co-occurs; represents,time,2,"[4, 35]"
+isliye,co-occurs,sigmoid,2,[33]
+step,co-occurs,words,2,"[21, 35]"
+step,co-occurs,hidden,2,"[21, 30]"
+step,co-occurs,length,2,"[22, 35]"
+step,co-occurs,simple,2,"[24, 30]"
+hain,co-occurs,peeche,2,"[14, 16]"
+Interview Handbook,co-occurs,factor,2,"[14, 20]"
+Interview Handbook,co-occurs,cell,2,"[15, 33]"
+inputs,co-occurs,size,2,[22]
+step,co-occurs,model,2,"[16, 26]"
+step,co-occurs,peeche,2,"[16, 21]"
+cell,co-occurs,liye,2,"[32, 36]"
+Interview Handbook,co-occurs,liye,2,"[32, 36]"
+cell,co-occurs,dono,2,"[32, 33]"
+cell,co-occurs,gates,2,"[32, 33]"
+Input,co-occurs,jaata,2,"[22, 27]"
+hain,co-occurs,cell,2,"[32, 34]"
+dono,co-occurs,information,2,"[27, 33]"
+dono,co-occurs,sigmoid,2,"[27, 33]"
+size,co-occurs,FOLLOW,2,"[19, 22]"
+size,co-occurs,hidden,2,[19]
+Diagram Page,co-occurs,liye,2,"[32, 36]"
+step,co-occurs,zyada,2,"[26, 35]"
+step,co-occurs,sakta,2,"[31, 33]"
+word,co-occurs,alag,2,[18]
+step,co-occurs,bahut,2,"[21, 28]"
+Interview Handbook,co-occurs,peeche,2,"[21, 31]"
+hain,co-occurs,zyada,2,"[26, 35]"
+hain,co-occurs,Google Translate,2,[35]
+hain,co-occurs,NLP,2,[35]
+interview definition,co-occurs,bada,2,[14]
+interview definition,co-occurs,ENGLISH,2,"[14, 32]"
+Input,co-occurs,ENGLISH,2,"[15, 32]"
+English Definition,co-occurs,cell,2,"[15, 33]"
+Diagram Page,co-occurs,cell,2,"[15, 33]"
+Diagram Page,co-occurs,peeche,2,"[21, 31]"
+word,co-occurs,FOLLOW,2,"[18, 21]"
+word,co-occurs,words,2,"[21, 35]"
+agar,co-occurs,term,2,"[19, 32]"
+agar,co-occurs,naya,2,"[26, 33]"
+agar,co-occurs,numbers,2,"[28, 32]"
+dono,co-occurs,numbers,2,"[20, 27]"
+simple,co-occurs,sigmoid,2,"[29, 30]"
+simple,co-occurs,alag,2,"[30, 32]"
+nahi,co-occurs,alag,2,"[16, 18]"
+English Definition,co-occurs,factor,2,"[14, 20]"
+interview definition,co-occurs,peeche,2,"[21, 31]"
+interview definition,co-occurs,liye,2,"[32, 36]"
+long,co-occurs,sigmoid,2,"[25, 26]"
+English Definition,co-occurs,peeche,2,"[21, 31]"
+network,co-occurs,nahi,2,"[18, 19]"
+nahi,co-occurs,naya,2,"[22, 33]"
+nahi,co-occurs,forget,2,"[23, 28]"
+time,co-occurs,Google Translate,2,[35]
+time,co-occurs,hain,2,[35]
+time,co-occurs,NLP,2,[35]
+nahi,co-occurs,information,2,"[23, 36]"
+nahi,co-occurs,GPU,2,[36]
+isliye,co-occurs,purani,2,"[22, 31]"
+interview definition,co-occurs,cell,2,"[15, 33]"
+network,co-occurs,information,2,"[18, 26]"
+network,co-occurs,factor,2,"[19, 31]"
+network,co-occurs,gradient,2,"[19, 31]"
+network,co-occurs,hota,2,"[19, 31]"
+network,co-occurs,liye,2,"[19, 31]"
+network,co-occurs,long,2,"[19, 26]"
+LSTM,co-occurs,bada,2,[34]
+size,co-occurs,information,2,[22]
+term,co-occurs,FOLLOW,2,"[19, 26]"
+term,co-occurs,yaad,2,"[19, 25]"
+term,co-occurs,forget,2,"[25, 26]"
+term,co-occurs,sigmoid,2,"[25, 26]"
+liye,co-occurs,forget,2,[31]
+liye,co-occurs,purani,2,[31]
+liye,co-occurs,GPU,2,[36]
+nahi,co-occurs,peeche,2,"[14, 16]"
+English Definition,co-occurs,liye,2,"[32, 36]"
+long,co-occurs,alag,2,[32]
+long,co-occurs,cell,2,"[32, 36]"
+long,co-occurs,GPU,2,[36]
+isliye,co-occurs,agar,2,"[16, 33]"
+Memory,co-occurs,yaad,2,"[25, 26]"
+Memory,co-occurs,factor,2,"[22, 24]"
+Memory,co-occurs,FOLLOW,2,"[22, 26]"
+Memory,co-occurs,length,2,"[16, 22]"
+long,co-occurs,hidden,2,"[19, 21]"
+long,co-occurs,size,2,"[19, 22]"
+long,co-occurs,yaad,2,"[19, 25]"
+long,co-occurs,purani,2,"[24, 25]"
+output,co-occurs,numbers,2,"[28, 32]"
+output,co-occurs,liye,2,"[30, 32]"
+network,co-occurs,tanh,2,"[18, 26]"
+factor,co-occurs,gate,2,"[24, 31]"
+lstm interview,co-occurs,cell,2,"[15, 33]"
+Hinglish Explanation,co-occurs,bada,2,"[14, 34]"
+ENGLISH,co-occurs,long,2,"[14, 32]"
+long,co-occurs,inputs,2,"[17, 22]"
+long,co-occurs,agar,2,"[19, 32]"
+Hinglish Explanation,co-occurs,network,2,"[18, 31]"
+output,co-occurs,length,2,[15]
+output,co-occurs,ENGLISH,2,"[15, 32]"
+output,co-occurs,FOLLOW,2,"[18, 21]"
+network,co-occurs,term,2,"[19, 26]"
+network,co-occurs,cell state,2,"[26, 31]"
+network,co-occurs,forget,2,"[26, 31]"
+network,co-occurs,gate,2,"[26, 31]"
+output,co-occurs,isliye,2,"[21, 34]"
+output,co-occurs,hidden,2,"[21, 30]"
+Hinglish Explanation,co-occurs,sirf,2,"[18, 32]"
+lstm interview,co-occurs,jaata,2,"[17, 21]"
+Memory,co-occurs; contributes to,word,2,"[9, 18]"
+Memory,co-occurs,BPTT,2,"[16, 22]"
+lstm interview,co-occurs,peeche,2,"[21, 31]"
+sakta,co-occurs,liye,2,"[17, 31]"
+sakta,co-occurs,forget,2,"[23, 31]"
+sakta,co-occurs,gates,2,"[23, 31]"
+sakta,co-occurs,sigmoid,2,"[23, 33]"
+LSTM,co-occurs,dono,2,"[24, 32]"
+LSTM,co-occurs,factor,2,"[24, 31]"
+LSTM,co-occurs,bahut,2,"[25, 36]"
+factor,co-occurs,information,2,"[21, 22]"
+factor,co-occurs,purani,2,"[22, 31]"
+factor,co-occurs,cell state,2,"[24, 31]"
+factor,co-occurs,forget,2,"[24, 31]"
+Hinglish Explanation,co-occurs,Diagram,2,"[31, 33]"
+Hinglish Explanation,co-occurs,agar,2,"[32, 33]"
+lstm interview,co-occurs,dono,2,"[27, 33]"
+Weights,co-occurs,cell state,2,[30]
+Weights,co-occurs,hain,2,[30]
+Weights,co-occurs,sigmoid,2,[30]
+hota,co-occurs,karta,2,"[14, 28]"
+factor,co-occurs,interview definition,2,"[14, 20]"
+factor,co-occurs,karta,2,"[14, 21]"
+factor,co-occurs,length,2,"[14, 22]"
+factor,co-occurs,sirf,2,"[14, 21]"
+factor,co-occurs,liye,2,"[19, 31]"
+factor,co-occurs,numbers,2,"[20, 22]"
+factor,co-occurs,FOLLOW,2,"[21, 22]"
+LSTM,co-occurs,nahi,2,"[23, 36]"
+LSTM,co-occurs,sakta,2,"[23, 31]"
+length,co-occurs,cell,2,[15]
+length,co-occurs,inputs,2,"[15, 22]"
+length,co-occurs,information,2,"[18, 22]"
+sakta,co-occurs,long,2,"[14, 17]"
+sakta,co-occurs,isliye,2,"[17, 33]"
+hota,co-occurs,sakta,2,"[14, 33]"
+hota,co-occurs,inputs,2,"[15, 22]"
+Weights,co-occurs,Input,2,"[18, 30]"
+LSTM,co-occurs,karta,2,"[23, 36]"
+tanh,co-occurs,interview definition,2,"[14, 20]"
+tanh,co-occurs,karta,2,"[14, 18]"
+tanh,co-occurs,sakta,2,"[14, 33]"
+tanh,co-occurs,training,2,"[14, 20]"
+tanh,co-occurs,jaata,2,"[14, 27]"
+tanh,co-occurs,simple,2,"[14, 30]"
+factor,co-occurs,Diagram Page,2,"[14, 20]"
+Weights,co-occurs,term,2,"[19, 20]"
+Weights,co-occurs,vanishing,2,"[19, 20]"
+hota,co-occurs,liye,2,"[19, 31]"
+hota,co-occurs,term,2,"[19, 32]"
+hota,co-occurs,purani,2,"[22, 31]"
+Weights,co-occurs; contains,network,2,"[4, 18]"
+Weights,co-occurs,factor,2,"[13, 21]"
+Weights,co-occurs,alag,2,"[18, 30]"
+Weights,co-occurs,FOLLOW,2,"[18, 19]"
+information,co-occurs,numbers,2,"[22, 25]"
+RNN,co-occurs,information,2,"[23, 32]"
+RNN,co-occurs,sigmoid,2,"[23, 29]"
+RNN,co-occurs,purani,2,"[24, 31]"
+tanh,co-occurs,factor,2,[20]
+tanh,co-occurs,steps,2,[20]
+tanh,co-occurs,numbers,2,"[20, 27]"
+vanishing,co-occurs,size,2,"[17, 19]"
+vanishing,co-occurs,term,2,"[19, 20]"
+gradient,co-occurs,words,2,"[17, 21]"
+gradient,co-occurs,term,2,"[19, 20]"
+tanh,co-occurs,gates,2,"[29, 32]"
+tanh,co-occurs,agar,2,"[32, 33]"
+gradient,co-occurs,naya,2,"[22, 23]"
+FOLLOW,co-occurs,purani,2,"[22, 31]"
+FOLLOW,co-occurs,forget,2,"[26, 31]"
+FOLLOW,co-occurs,gate,2,"[26, 31]"
+Hidden State,co-occurs,numbers,2,"[22, 32]"
+Hidden State,co-occurs,simple,2,"[29, 32]"
+Hidden State,co-occurs,liye,2,[32]
+hota,co-occurs,simple,2,"[29, 30]"
+Weights,co-occurs,Parameters,2,[19]
+Weights,co-occurs,size,2,[19]
+jaata,co-occurs,liye,2,"[17, 36]"
+jaata,co-occurs,numbers,2,"[22, 27]"
+jaata,co-occurs,cell state,2,"[24, 27]"
+RNN,co-occurs,network,2,[18]
+RNN,co-occurs,steps,2,"[20, 31]"
+0.25,added to,0.1,2,[6]
+Parameters,cause slower; co-occurs,training,2,"[11, 36]"
+jaata,co-occurs,sakta,2,"[14, 17]"
+jaata,co-occurs,agar,2,[16]
+Hidden State,co-occurs,FOLLOW,2,[18]
+Hidden State,co-occurs,Weights,2,"[18, 21]"
+Hidden State,co-occurs,peeche,2,[21]
+Hidden State,co-occurs,steps,2,"[21, 22]"
+Hidden State,co-occurs,training,2,"[14, 22]"
+sirf,co-occurs,numbers,2,"[28, 32]"
+sirf,co-occurs,sigmoid,2,"[28, 29]"
+Parameters,co-occurs,model,2,"[34, 36]"
+Parameters,co-occurs,jaata,2,[36]
+Parameters,co-occurs,dono,2,"[19, 32]"
+Parameters,co-occurs,nahi,2,"[19, 36]"
+Parameters,co-occurs,term,2,[19]
+Parameters,co-occurs,hidden,2,[19]
+Parameters,co-occurs,size,2,[19]
+yaad,co-occurs,zyada,2,"[19, 26]"
+yaad,co-occurs,forget,2,"[25, 26]"
+yaad,co-occurs,naya,2,"[25, 26]"
+yaad,co-occurs,purani,2,"[25, 26]"
+yaad,co-occurs,sigmoid,2,"[25, 26]"
+Example,co-occurs,word,2,"[18, 35]"
+Hidden State,co-occurs,dono,2,"[16, 32]"
+jaata,co-occurs,alag,2,[16]
+jaata,co-occurs,inputs,2,"[17, 22]"
+sirf,co-occurs,long,2,"[14, 17]"
+sirf,co-occurs,alag,2,"[15, 18]"
+sirf,co-occurs,isliye,2,"[17, 21]"
+sirf,co-occurs,liye,2,"[17, 32]"
+sirf,co-occurs,agar,2,"[28, 32]"
+sirf,co-occurs,gate,2,"[28, 32]"
+peeche,co-occurs,isliye,2,"[21, 31]"
+gradients,co-occurs,size,2,[19]
+gradients,co-occurs,term,2,"[19, 20]"
+gradients,co-occurs,gates,2,"[25, 31]"
+gradients,co-occurs,purani,2,"[25, 31]"
+gradients,co-occurs,liye,2,"[31, 36]"
+h2,greater than; updated from,h3,2,[9]
+Parameters,co-occurs,alag,2,"[32, 34]"
+Parameters,co-occurs,hain,2,"[32, 34]"
+Parameters,co-occurs,isliye,2,"[32, 34]"
+gradients,co-occurs,bada,2,[14]
+steps,co-occurs,agar,2,"[16, 19]"
+steps,co-occurs,dono,2,"[16, 19]"
+steps,co-occurs,jaata,2,"[16, 21]"
+steps,co-occurs,model,2,"[16, 22]"
+RNN,co-occurs,hota,2,"[15, 29]"
+gradients,co-occurs,sakta,2,"[14, 31]"
+sequence,co-occurs,information,2,"[18, 21]"
+sequence,co-occurs,long,2,"[21, 35]"
+gradients,co-occurs,inputs,2,"[17, 22]"
+gradients,co-occurs,hidden,2,[19]
+jaata,co-occurs,gate,2,"[24, 27]"
+peeche,co-occurs,bahut,2,"[14, 21]"
+peeche,co-occurs,sirf,2,"[14, 21]"
+peeche,co-occurs,long,2,"[21, 31]"
+Example,co-occurs,zyada,2,"[26, 35]"
+BPTT,co-occurs,agar,2,[16]
+peeche,co-occurs,cell state,2,[31]
+peeche,co-occurs,forget,2,[31]
+peeche,co-occurs,gate,2,[31]
+bada,co-occurs,bahut,2,[14]
+bada,co-occurs,karta,2,[14]
+bada,co-occurs,sakta,2,[14]
+bada,co-occurs,sirf,2,[14]
+bada,co-occurs,long,2,"[14, 19]"
+bada,co-occurs,dono,2,"[19, 27]"
+bada,co-occurs,sigmoid,2,[27]
+Hidden State,stored in; stores,notebook,2,"[7, 9]"
+bahut,co-occurs,forget,2,[25]
+BPTT,co-occurs,alag,2,[16]
+BPTT,co-occurs,dono,2,[16]
+BPTT,co-occurs,information,2,"[22, 24]"
+RNN,initializes; uses,h0,2,[4]
+model,co-occurs,sakta,2,"[17, 23]"
+numbers,co-occurs,sigmoid,2,"[27, 28]"
+model,co-occurs,cell state,2,"[23, 26]"
+model,co-occurs,gates,2,"[23, 34]"
+model,co-occurs,output,2,"[23, 34]"
+model,co-occurs,sigmoid,2,"[23, 26]"
+model,co-occurs,cell,2,"[34, 36]"
+steps,co-occurs,information,2,"[21, 22]"
+steps,co-occurs,output,2,[21]
+BPTT,co-occurs,factor,2,"[13, 14]"
+BPTT,co-occurs,nahi,2,"[13, 16]"
+Diagram,co-occurs,hidden,2,"[19, 30]"
+bada,co-occurs,cell,2,[34]
+bahut,co-occurs,alag,2,"[15, 16]"
+bahut,co-occurs,cell,2,"[15, 36]"
+cell,co-occurs,gate,2,"[33, 34]"
+alag,co-occurs,agar,2,[16]
+agar,co-occurs,liye,2,"[19, 32]"
+step,co-occurs,bada,2,"[19, 27]"
+step,co-occurs,network,2,"[19, 26]"
+alag,co-occurs,liye,2,[32]
+inputs,co-occurs,numbers,2,[22]
+inputs,co-occurs,purani,2,[22]
+model,co-occurs,gradients,2,"[19, 22]"
+model,co-occurs,agar,2,[16]
+model,co-occurs,bahut,2,"[16, 36]"
+model,co-occurs,dono,2,[16]
+model,co-occurs,hota,2,"[16, 19]"
+bahut,co-occurs,agar,2,"[16, 28]"
+Diagram,co-occurs,interview definition,2,"[14, 32]"
+RNN,co-occurs; is input to,word,2,"[4, 18]"
+GPU,co-occurs,explanation,1,[36]
+RNN,processes,Sequential Data,1,[4]
+RNN,produces,prediction,1,[4]
+RNN,processes,sequence step by step,1,[5]
+RNN,accepts,variable-length input,1,[5]
+RNN,uses,word order and context to decide meaning,1,[5]
+RNN,treats same as,ANN,1,[5]
+RNN,understands,Order,1,[5]
+forget,co-occurs,Q29,1,[31]
+gates,co-occurs,Q31,1,[32]
+gate,co-occurs,Q29,1,[31]
+gate,co-occurs,page,1,[32]
+gate,co-occurs,interview,1,[34]
+Q34,co-occurs,Google Translate,1,[35]
+RNN,uses,Wxh,1,[7]
+RNN,is an input to,b,1,[5]
+RNN,is an input to,a,1,[5]
+RNN,accepts variable,InputLength,1,[5]
+numbers,co-occurs,page,1,[32]
+numbers,co-occurs,gates,1,[25]
+numbers,co-occurs,forget,1,[25]
+RNN,co-occurs,Q12,1,[14]
+RNN,co-occurs,words,1,[17]
+RNN,co-occurs,size,1,[17]
+RNN,co-occurs,Rahul Delhi,1,[15]
+RNN,co-occurs,NN,1,[15]
+RNN,co-occurs,length,1,[15]
+RNN,co-occurs,bahut,1,[15]
+RNN,co-occurs,training,1,[14]
+RNN,co-occurs,Q19,1,[21]
+steps,co-occurs,size,1,[22]
+steps,co-occurs,inputs,1,[22]
+steps,co-occurs,hidden,1,[21]
+steps,co-occurs,words,1,[21]
+steps,co-occurs,update,1,[21]
+steps,co-occurs,sirf,1,[21]
+steps,co-occurs,karta,1,[21]
+model,co-occurs,interview,1,[34]
+model,co-occurs,bada,1,[34]
+model,co-occurs,hidden,1,[34]
+model,co-occurs,term,1,[26]
+model,co-occurs,FOLLOW,1,[26]
+model,co-occurs,training,1,[22]
+model,co-occurs,size,1,[22]
+model,co-occurs,purani,1,[22]
+model,co-occurs,numbers,1,[22]
+steps,co-occurs,interview definition,1,[20]
+steps,co-occurs,Diagram Page,1,[20]
+steps,co-occurs,term,1,[19]
+steps,co-occurs,hota,1,[19]
+steps,co-occurs,bada,1,[19]
+BPTT,co-occurs,bada,1,[14]
+BPTT,occurs in,vanishing gradient problem,1,[13]
+model,co-occurs,GPU,1,[36]
+model,co-occurs,explanation,1,[36]
+model,fails if,no new weights,1,[7]
+steps,co-occurs,sakta,1,[31]
+steps,co-occurs,purani,1,[31]
+steps,co-occurs,gates,1,[31]
+steps,co-occurs,gate,1,[31]
+steps,co-occurs,forget,1,[31]
+steps,co-occurs,training,1,[22]
+sequence,co-occurs,NLP,1,[35]
+gradients,are computed using,chain rule,1,[8]
+gradients,are summed before,weights updated,1,[8]
+loss,computes,forward pass,1,[8]
+BPTT,co-occurs,lstm interview,1,[24]
+BPTT,co-occurs,gate,1,[24]
+BPTT,co-occurs,cell state,1,[24]
+BPTT,co-occurs,training,1,[22]
+BPTT,co-occurs,size,1,[22]
+BPTT,co-occurs,inputs,1,[22]
+BPTT,co-occurs,peeche,1,[16]
+BPTT,co-occurs,length,1,[16]
+steps,co-occurs,bahut,1,[21]
+steps,co-occurs,Whh Factor,1,[20]
+steps,co-occurs,Q18,1,[20]
+steps,co-occurs,lstm interview,1,[20]
+sequence,co-occurs,FOLLOW,1,[21]
+sequence,co-occurs,factor,1,[21]
+sequence,co-occurs,length,1,[18]
+sequence,learned per position in,pattern,1,[7]
+gradients,co-occurs,sirf,1,[14]
+gradients,co-occurs,Q12,1,[14]
+gradients,co-occurs,karta,1,[14]
+gradients,co-occurs,ENGLISH,1,[14]
+gradients,co-occurs,factor,1,[14]
+steps,co-occurs,hain,1,[16]
+steps,co-occurs,alag,1,[16]
+steps,located,Delhi,1,[10]
+steps,computed after,cumulative product,1,[10]
+hidden size,has length of,vector,1,[9]
+vocabulary,size is,4,1,[7]
+sequence,co-occurs,Q34,1,[35]
+gradients,co-occurs,numbers,1,[25]
+gradients,co-occurs,naya,1,[25]
+gradients,co-occurs,Q20,1,[22]
+gradients,co-occurs,Whh Factor,1,[20]
+gradients,co-occurs,zyada,1,[19]
+gradients,co-occurs,yaad,1,[19]
+sequence,co-occurs,lstm interview,1,[35]
+sequence,co-occurs,interview definition,1,[35]
+sequence,co-occurs,hain,1,[35]
+sequence,co-occurs,Google Translate,1,[35]
+sequence,co-occurs,Diagram Page,1,[35]
+sequence,co-occurs,words,1,[21]
+sequence,co-occurs,steps,1,[21]
+sequence,co-occurs,output,1,[21]
+sequence,co-occurs,isliye,1,[21]
+sequence,co-occurs,gradient,1,[21]
+loss L_t,contributes to,total loss l,1,[8]
+Whh_new,by subtracting,lr x dl/dwhh,1,[8]
+dL/dWhh,equals sum of,"step 3, step 2, step 1",1,[8]
+step 1,has value,0.05,1,[8]
+step 2,has value,0.15,1,[8]
+step 3,has value,0.20,1,[8]
+0.80,updated from,Whh_new,1,[8]
+h3,feeds into,x3,1,[9]
+h2,feeds into,x2,1,[9]
+h2,computed from,L2,1,[8]
+h1,feeds into,x1,1,[9]
+h1,computed from,L1,1,[8]
+forward pass,produced by,h3,1,[8]
+forward pass,produced by,h2,1,[8]
+forward pass,produced by,h1,1,[8]
+gradients,co-occurs,GPU,1,[36]
+Parameters,co-occurs,explanation,1,[36]
+Parameters,co-occurs,bahut,1,[36]
+Parameters,co-occurs,output,1,[34]
+Parameters,co-occurs,interview,1,[34]
+Parameters,co-occurs,gate,1,[34]
+Parameters,co-occurs,simple,1,[32]
+Parameters,co-occurs,gates,1,[32]
+Parameters,co-occurs,zyada,1,[19]
+gradient,multiplied by,0.5,1,[13]
+gradient,is product of,jacobians,1,[13]
+gradient,approaches,zero,1,[10]
+gradient,vanishes due to,small multiplications,1,[10]
+hidden units,do not solve,vanishing gradients,1,[11]
+hidden units,increase length of,hidden state vector,1,[11]
+hidden units,is a,hyperparameter,1,[9]
+w,updated by,lr x grad,1,[8]
+Parameters,can vary in length,sequence,1,[7]
+Parameters,shared across,sequence steps,1,[7]
+"Weight matrices (Wxh, Whh, Why)",are part of,Parameters,1,[7]
+0.1,used for,learning rate,1,[8]
+0.7283,multiplied by,0.1,1,[6]
+h_t,computed from,y,1,[12]
+gradient,co-occurs,Q12,1,[14]
+gradient,co-occurs,ENGLISH,1,[14]
+Parameters,co-occurs,yaad,1,[19]
+Parameters,co-occurs,vanishing,1,[19]
+Parameters,co-occurs,FOLLOW,1,[19]
+Parameters,co-occurs,steps,1,[19]
+Parameters,co-occurs,hota,1,[19]
+Parameters,co-occurs,factor,1,[19]
+Parameters,co-occurs,karta,1,[36]
+Parameters,co-occurs,GPU,1,[36]
+loop,connects,h(t-1) to h(t),1,[6]
+tanh,co-occurs,liye,1,[30]
+tanh,co-occurs,hidden,1,[30]
+tanh,co-occurs,model,1,[26]
+tanh,co-occurs,information,1,[26]
+tanh,co-occurs,yaad,1,[25]
+tanh,co-occurs,purani,1,[25]
+gradient,co-occurs,Whh Factor,1,[20]
+gradient,co-occurs,Q18,1,[20]
+Parameters,co-occurs,agar,1,[19]
+Parameters,has,h,1,[11]
+Parameters,not fixed by,vanishing gradient,1,[11]
+Parameters,increase,training speed,1,[11]
+Parameters,raise risk of,overfitting,1,[11]
+Parameters,increase number of,hidden units,1,[11]
+Parameters,dimension of,hidden size,1,[7]
+tanh,co-occurs,lstm interview,1,[20]
+tanh,co-occurs,Diagram Page,1,[20]
+tanh,co-occurs,Wxh Whh,1,[18]
+gradient,co-occurs,GPU,1,[36]
+gradient,co-occurs,explanation,1,[36]
+gradient,co-occurs,cell,1,[36]
+gradient,co-occurs,Q29,1,[31]
+gradient,co-occurs,simple,1,[24]
+gradient,co-occurs,Long Short,1,[23]
+gradient,co-occurs,hidden,1,[21]
+gradient,co-occurs,update,1,[21]
+gradient,co-occurs,Q19,1,[21]
+h_t,equals,tanh(z),1,[12]
+h_t,maps hidden to output,Why,1,[12]
+z,computed from,h_(t-1),1,[12]
+z,computed from,inputs x_t,1,[12]
+tanh,applied to,z,1,[6]
+h(t),produces,z,1,[6]
+bh,added to,z,1,[6]
+Whh,maps hidden to hidden,h_t,1,[12]
+Whh,size defined by,Parameters,1,[11]
+Whh,has weight value,0.80,1,[8]
+Whh,multiplies,h(t-1),1,[6]
+Wxh,maps input to hidden,h_t,1,[12]
+Wxh,multiplies,x,1,[6]
+factor,co-occurs,agar,1,[19]
+factor,co-occurs,sakta,1,[14]
+factor,equals,(1 - h^2) * whh,1,[10]
+tanh,co-occurs,Q12,1,[14]
+tanh,co-occurs,ENGLISH,1,[14]
+tanh,co-occurs,Whh Factor,1,[20]
+tanh,co-occurs,Q18,1,[20]
+factor,co-occurs,gates,1,[24]
+factor,co-occurs,size,1,[22]
+factor,co-occurs,inputs,1,[22]
+factor,co-occurs,words,1,[21]
+factor,co-occurs,output,1,[21]
+factor,co-occurs,update,1,[21]
+factor,co-occurs,vanishing,1,[20]
+factor,co-occurs,Q18,1,[20]
+factor,co-occurs,lstm interview,1,[20]
+factor,co-occurs,term,1,[19]
+tanh,uses activation,h_t,1,[12]
+tanh,derivative at most,1,1,[10]
+tanh,computed by,h3,1,[9]
+tanh,computed by,h2,1,[9]
+tanh,computed by,h1,1,[9]
+tanh,applied to,1.0783,1,[6]
+words,co-occurs,zyada,1,[35]
+words,co-occurs,POS,1,[35]
+words,co-occurs,NLP,1,[35]
+words,co-occurs,NER,1,[35]
+words,co-occurs,length,1,[35]
+words,co-occurs,hain,1,[35]
+words,co-occurs,Google Translate,1,[35]
+words,co-occurs,output,1,[21]
+words,co-occurs,long,1,[21]
+words,co-occurs,isliye,1,[21]
+words,co-occurs,information,1,[21]
+words,co-occurs,FOLLOW,1,[21]
+words,co-occurs,vanishing,1,[17]
+words,co-occurs,size,1,[17]
+words,co-occurs,nahi,1,[17]
+vanishing gradient,causes,early inputs no learning signal,1,[10]
+training,co-occurs,jaata,1,[36]
+training,co-occurs,size,1,[22]
+training,co-occurs,inputs,1,[22]
+training,co-occurs,information,1,[22]
+training,co-occurs,vanishing,1,[20]
+training,co-occurs,term,1,[20]
+training,co-occurs,nahi,1,[14]
+training,co-occurs,isliye,1,[14]
+training,co-occurs,hain,1,[14]
+learning,improves,advanced architecture,1,[13]
+learning,affects,initialization,1,[13]
+learning,prevents,zero gradient,1,[13]
+step count,determines,factor impact,1,[10]
+factors,multiply over,step count,1,[10]
+topic,has associated,factors,1,[10]
+example sentence,illustrates,model behavior,1,[10]
+weight sharing,independent of,Sequence length,1,[7]
+weight sharing,reduces,Parameters,1,[7]
+weight sharing,uses same,"Weight matrices (Wxh, Whh, Why)",1,[7]
+weight sharing,applies to,time step,1,[7]
+ANN,produces,output y,1,[5]
+ANN,has,hidden layer,1,[5]
+ANN,uses,input x,1,[5]
+ANN,considers sentence order irrelevant for,Man,1,[5]
+output,applied to,softmax,1,[12]
+log scale,is plotted on,v,1,[11]
+total parameters,computed as,h x v + h x h + h + v x h + v,1,[11]
+h,increases,overfitting risk,1,[11]
+h,requires,compute,1,[11]
+validation score,chosen based on,h,1,[11]
+vanishing gradients,prevent improvement of,long-term memory,1,[11]
+overfitting,small size leads to,dataset,1,[11]
+network,co-occurs,model,1,[26]
+network,co-occurs,hain,1,[26]
+network,co-occurs,steps,1,[19]
+output,co-occurs,Wxh Whh,1,[18]
+output,co-occurs,Rahul Delhi,1,[15]
+output,co-occurs,NN,1,[15]
+output,co-occurs,Q13,1,[15]
+output,co-occurs,inputs,1,[15]
+earlier inputs,influence,later computations,1,[6]
+recurrent connection,influences,later computations,1,[6]
+recurrent connection,turns,feedforward network into rnn,1,[6]
+recurrent connection,is a,feedback link,1,[6]
+hidden layer,back into,recurrent connection,1,[6]
+RNN A,produces,output y,1,[5]
+RNN A,has,hidden layer,1,[5]
+RNN A,uses,input x,1,[5]
+output,co-occurs,bada,1,[34]
+output,co-occurs,term,1,[32]
+output,co-occurs,page,1,[32]
+output,co-occurs,Q31,1,[32]
+output,co-occurs,naya,1,[29]
+output,co-occurs,sakta,1,[23]
+output,co-occurs,Long Short,1,[23]
+ANN,considers sentence order irrelevant for,Dog,1,[5]
+ANN,ignores,word order,1,[5]
+ANN,takes,fixed-size input,1,[5]
+time steps,count of,3,1,[8]
+time steps,are propagated backwards through,gradients,1,[8]
+network,co-occurs,purani,1,[31]
+network,co-occurs,peeche,1,[31]
+network,co-occurs,isliye,1,[31]
+network,co-occurs,sigmoid,1,[26]
+network,co-occurs,sequence,1,[18]
+network,co-occurs,length,1,[18]
+network,co-occurs,Wxh Whh,1,[18]
+network,co-occurs,output,1,[18]
+network,co-occurs,alag,1,[18]
+truncated BPTT,helps mitigate,gradient decay,1,[13]
+weight update,computed as,learning rate × gradient,1,[13]
+early time steps,receive,almost zero gradient,1,[13]
+Jacobian,equals,(1 - h^2) x whh,1,[13]
+y,produces,softmax probabilities,1,[12]
+logits,converted to,probabilities,1,[12]
+classification,used in,probabilities,1,[12]
+softmax,produces,probabilities,1,[12]
+softmax,applied to,logits,1,[12]
+softmax,uses,classification,1,[12]
+output,co-occurs,interview,1,[34]
+network,learns from,words,1,[10]
+network,unrolls over,time steps,1,[4]
+time,co-occurs,zyada,1,[35]
+time,co-occurs,words,1,[35]
+time,co-occurs,POS,1,[35]
+time,co-occurs,NER,1,[35]
+time,co-occurs,length,1,[35]
+time,co-occurs,sequence,1,[35]
+time,co-occurs,Q34,1,[35]
+nahi,co-occurs,Q12,1,[14]
+nahi,co-occurs,ENGLISH,1,[14]
+nahi,co-occurs,length,1,[14]
+network,co-occurs,Parameters,1,[19]
+network,co-occurs,dono,1,[19]
+network,co-occurs,bada,1,[19]
+network,co-occurs,agar,1,[19]
+word,co-occurs,length,1,[35]
+word,co-occurs,hain,1,[35]
+word,co-occurs,Google Translate,1,[35]
+nahi,co-occurs,purani,1,[22]
+nahi,co-occurs,inputs,1,[22]
+nahi,co-occurs,term,1,[19]
+nahi,co-occurs,SECTION,1,[18]
+nahi,co-occurs,Q16,1,[18]
+nahi,co-occurs,FOLLOW,1,[18]
+nahi,co-occurs,vanishing,1,[17]
+nahi,co-occurs,size,1,[17]
+network,co-occurs,SECTION,1,[18]
+network,co-occurs,Q16,1,[18]
+network,co-occurs,lstm interview,1,[18]
+network,co-occurs,interview definition,1,[18]
+network,co-occurs,Diagram Page,1,[18]
+Diagram Page,co-occurs,length,1,[15]
+Diagram Page,co-occurs,bada,1,[14]
+nahi,co-occurs,explanation,1,[36]
+nahi,co-occurs,cell,1,[36]
+nahi,co-occurs,page,1,[32]
+nahi,co-occurs,gates,1,[23]
+time,co-occurs,lstm interview,1,[35]
+time,co-occurs,long,1,[35]
+time,co-occurs,interview definition,1,[35]
+time,co-occurs,Diagram Page,1,[35]
+time,represent,steps,1,[10]
+word,co-occurs,zyada,1,[35]
+word,co-occurs,time,1,[35]
+word,co-occurs,POS,1,[35]
+word,co-occurs,NLP,1,[35]
+word,co-occurs,NER,1,[35]
+word,co-occurs,sequence,1,[21]
+word,co-occurs,long,1,[21]
+word,co-occurs,isliye,1,[21]
+word,co-occurs,information,1,[21]
+word,co-occurs,gradient,1,[21]
+word,co-occurs,factor,1,[21]
+word,co-occurs,Wxh Whh,1,[18]
+word,co-occurs,network,1,[18]
+Diagram Page,co-occurs,Q20,1,[22]
+Diagram Page,co-occurs,Q19,1,[21]
+Diagram Page,co-occurs,vanishing,1,[20]
+Diagram Page,co-occurs,Q18,1,[20]
+Diagram Page,co-occurs,SECTION,1,[18]
+Diagram Page,co-occurs,Q16,1,[18]
+Diagram Page,co-occurs,FOLLOW,1,[18]
+Diagram Page,co-occurs,Q13,1,[15]
+step,co-occurs,Google Translate,1,[35]
+step,co-occurs,yaad,1,[26]
+Diagram Page,co-occurs,GPU,1,[36]
+Diagram Page,co-occurs,Q34,1,[35]
+Diagram Page,co-occurs,NLP,1,[35]
+Diagram Page,co-occurs,Google Translate,1,[35]
+Diagram Page,co-occurs,hidden,1,[34]
+Diagram Page,co-occurs,Q29,1,[31]
+Diagram Page,co-occurs,purani,1,[26]
+Diagram Page,co-occurs,Long Short,1,[23]
+word,co-occurs,sigmoid,1,[27]
+word,co-occurs,hota,1,[27]
+word,co-occurs,gate,1,[27]
+word,co-occurs,forget,1,[27]
+word,co-occurs,bada,1,[27]
+word,co-occurs,steps,1,[21]
+step,co-occurs,lstm interview,1,[20]
+step,co-occurs,interview definition,1,[20]
+step,co-occurs,Diagram Page,1,[20]
+step,co-occurs,Parameters,1,[19]
+step,co-occurs,size,1,[22]
+step,co-occurs,inputs,1,[22]
+step,co-occurs,sequence,1,[21]
+step,co-occurs,update,1,[21]
+step,co-occurs,Whh Factor,1,[20]
+word,co-occurs,sirf,1,[18]
+word,co-occurs,nahi,1,[18]
+word,co-occurs,karta,1,[18]
+word,updates with,notebook,1,[9]
+step,co-occurs,POS,1,[35]
+step,co-occurs,NLP,1,[35]
+step,co-occurs,NER,1,[35]
+sentence,has,Parameters,1,[7]
+prediction,predicts next,word,1,[4]
+Input,co-occurs,Parameters,1,[34]
+Input,co-occurs,interview,1,[34]
+Input,co-occurs,hidden,1,[34]
+Input,co-occurs,page,1,[32]
+Input,co-occurs,liye,1,[32]
+Input,co-occurs,agar,1,[32]
+Input,co-occurs,Q31,1,[32]
+hain,co-occurs,term,1,[26]
+hain,co-occurs,FOLLOW,1,[26]
+hain,co-occurs,yaad,1,[26]
+hain,co-occurs,inputs,1,[22]
+step,co-occurs,BPTT,1,[16]
+step,co-occurs,training,1,[14]
+step,co-occurs,Q18,1,[20]
+Input,co-occurs,SECTION,1,[18]
+Input,co-occurs,Q16,1,[18]
+Input,co-occurs,Rahul Delhi,1,[15]
+Input,co-occurs,NN,1,[15]
+Input,co-occurs,Q13,1,[15]
+interview definition,co-occurs,sakta,1,[14]
+interview definition,co-occurs,Q12,1,[14]
+hain,co-occurs,POS,1,[35]
+hain,co-occurs,NER,1,[35]
+hain,co-occurs,Q34,1,[35]
+hain,co-occurs,interview,1,[34]
+Input,co-occurs,sakta,1,[23]
+Input,co-occurs,Long Short,1,[23]
+Input,co-occurs,size,1,[22]
+Input,co-occurs,factor,1,[22]
+Input,co-occurs,sequence,1,[18]
+interview definition,co-occurs,purani,1,[26]
+interview definition,co-occurs,Long Short,1,[23]
+interview definition,co-occurs,Q20,1,[22]
+interview definition,co-occurs,Q19,1,[21]
+interview definition,co-occurs,vanishing,1,[20]
+interview definition,co-occurs,Q18,1,[20]
+interview definition,co-occurs,SECTION,1,[18]
+interview definition,co-occurs,Q16,1,[18]
+interview definition,co-occurs,FOLLOW,1,[18]
+interview definition,co-occurs,Q13,1,[15]
+interview definition,co-occurs,length,1,[15]
+interview definition,co-occurs,sirf,1,[14]
+Input,co-occurs,training,1,[14]
+Input,used in,computation,1,[9]
+Input,updates with,notebook,1,[9]
+Input,co-occurs,Wxh Whh,1,[18]
+Input,produces,prediction,1,[4]
+Input,is part of,sentence,1,[4]
+Memory,co-occurs,GPU,1,[36]
+Memory,co-occurs,page,1,[32]
+Memory,co-occurs,Q31,1,[32]
+Memory,co-occurs,ENGLISH,1,[32]
+Memory,co-occurs,Parameters,1,[32]
+Memory,co-occurs,cell,1,[32]
+Memory,co-occurs,network,1,[26]
+Memory,co-occurs,zyada,1,[26]
+interview definition,co-occurs,NLP,1,[35]
+interview definition,co-occurs,Google Translate,1,[35]
+interview definition,co-occurs,hidden,1,[34]
+interview definition,co-occurs,simple,1,[32]
+interview definition,co-occurs,Q31,1,[32]
+interview definition,co-occurs,Q29,1,[31]
+Memory,influences,prediction,1,[4]
+Memory,handles,Sequences,1,[4]
+lstm interview,co-occurs,Q18,1,[20]
+lstm interview,co-occurs,SECTION,1,[18]
+lstm interview,co-occurs,Q16,1,[18]
+lstm interview,co-occurs,FOLLOW,1,[18]
+lstm interview,co-occurs,Q13,1,[15]
+lstm interview,co-occurs,length,1,[15]
+interview definition,co-occurs,GPU,1,[36]
+interview definition,co-occurs,Q34,1,[35]
+Memory,co-occurs,sakta,1,[17]
+Memory,co-occurs,training,1,[22]
+Memory,co-occurs,steps,1,[22]
+Memory,co-occurs,Q20,1,[22]
+Memory,co-occurs,words,1,[17]
+Memory,co-occurs,vanishing,1,[17]
+Weights,co-occurs,sirf,1,[21]
+Weights,co-occurs,peeche,1,[21]
+Weights,co-occurs,karta,1,[21]
+Weights,co-occurs,jaata,1,[21]
+Weights,co-occurs,isliye,1,[21]
+lstm interview,co-occurs,hidden,1,[34]
+lstm interview,co-occurs,Q29,1,[31]
+lstm interview,co-occurs,purani,1,[26]
+lstm interview,co-occurs,Long Short,1,[23]
+lstm interview,co-occurs,Q20,1,[22]
+lstm interview,co-occurs,Q19,1,[21]
+lstm interview,co-occurs,vanishing,1,[20]
+Memory,represented as,vector,1,[9]
+Memory,creates,recurrent connection,1,[6]
+Memory,has,RNN A,1,[5]
+Memory,has no,ANN,1,[5]
+Weights,co-occurs,yaad,1,[19]
+Weights,co-occurs,long,1,[19]
+Weights,co-occurs,Wxh Whh,1,[18]
+Weights,co-occurs,word,1,[18]
+lstm interview,co-occurs,liye,1,[36]
+lstm interview,co-occurs,GPU,1,[36]
+lstm interview,co-occurs,Q34,1,[35]
+lstm interview,co-occurs,NLP,1,[35]
+lstm interview,co-occurs,Google Translate,1,[35]
+Weights,co-occurs,liye,1,[30]
+Weights,co-occurs,simple,1,[30]
+Weights,co-occurs,Memory,1,[30]
+Weights,co-occurs,hota,1,[30]
+Weights,co-occurs,gate,1,[30]
+Weights,co-occurs,forget,1,[30]
+Weights,co-occurs,update,1,[21]
+Weights,used by,assembly line worker,1,[7]
+Hidden State,co-occurs,zyada,1,[35]
+Hidden State,co-occurs,words,1,[35]
+Hidden State,co-occurs,time,1,[35]
+Hidden State,co-occurs,POS,1,[35]
+Hidden State,co-occurs,NLP,1,[35]
+Hidden State,co-occurs,NER,1,[35]
+hota,co-occurs,size,1,[22]
+hota,co-occurs,FOLLOW,1,[22]
+hota,co-occurs,Rahul Delhi,1,[15]
+hota,co-occurs,NN,1,[15]
+hota,co-occurs,ENGLISH,1,[15]
+hota,co-occurs,Q13,1,[15]
+Weights,co-occurs,bahut,1,[21]
+Weights,co-occurs,training,1,[20]
+Weights,co-occurs,zyada,1,[19]
+Hidden State,co-occurs,Wxh Whh,1,[18]
+Hidden State,co-occurs,SECTION,1,[18]
+Hidden State,co-occurs,Q16,1,[18]
+jaata,co-occurs,simple,1,[14]
+hota,co-occurs,Q29,1,[31]
+Hidden State,co-occurs,Google Translate,1,[35]
+Hidden State,co-occurs,term,1,[32]
+Hidden State,co-occurs,page,1,[32]
+Hidden State,co-occurs,Q31,1,[32]
+Hidden State,co-occurs,sigmoid,1,[29]
+Hidden State,co-occurs,Long Short,1,[23]
+Hidden State,co-occurs,size,1,[22]
+Hidden State,co-occurs,purani,1,[22]
+Weights,co-occurs,nahi,1,[13]
+Weights,co-occurs,BPTT,1,[13]
+Weights,are shared across,time steps,1,[8]
+jaata,co-occurs,gates,1,[24]
+jaata,co-occurs,forget,1,[24]
+jaata,co-occurs,size,1,[22]
+jaata,co-occurs,purani,1,[22]
+jaata,co-occurs,information,1,[22]
+jaata,co-occurs,FOLLOW,1,[22]
+jaata,co-occurs,update,1,[21]
+jaata,co-occurs,Q19,1,[21]
+Hidden State,co-occurs,Rahul Delhi,1,[15]
+Hidden State,co-occurs,NN,1,[15]
+Hidden State,co-occurs,cell,1,[15]
+Hidden State,co-occurs,Q20,1,[22]
+Hidden State,co-occurs,update,1,[21]
+Hidden State,co-occurs,factor,1,[21]
+Hidden State,co-occurs,Q19,1,[21]
+Hidden State,co-occurs,sequence,1,[18]
+Hidden State,co-occurs,sakta,1,[14]
+Hidden State,co-occurs,Q12,1,[14]
+Hidden State,co-occurs,bada,1,[14]
+Hidden State,multiplied by,Why,1,[12]
+Hidden State,overwrites,previous information,1,[10]
+peeche,co-occurs,dono,1,[16]
+peeche,co-occurs,alag,1,[16]
+peeche,co-occurs,agar,1,[16]
+peeche,co-occurs,sakta,1,[14]
+peeche,co-occurs,length,1,[14]
+peeche,co-occurs,bada,1,[14]
+jaata,co-occurs,GPU,1,[36]
+jaata,co-occurs,explanation,1,[36]
+jaata,co-occurs,cell,1,[36]
+jaata,co-occurs,sigmoid,1,[27]
+jaata,co-occurs,naya,1,[27]
+bada,co-occurs,cell state,1,[27]
+bada,co-occurs,term,1,[19]
+bada,co-occurs,liye,1,[19]
+bada,co-occurs,agar,1,[19]
+bada,co-occurs,Q12,1,[14]
+bada,co-occurs,ENGLISH,1,[14]
+bada,co-occurs,length,1,[14]
+update,co-occurs,sirf,1,[21]
+update,co-occurs,karta,1,[21]
+update,co-occurs,isliye,1,[21]
+update,co-occurs,bahut,1,[21]
+peeche,co-occurs,purani,1,[31]
+peeche,co-occurs,liye,1,[31]
+peeche,co-occurs,Q29,1,[31]
+peeche,co-occurs,update,1,[21]
+peeche,co-occurs,Q19,1,[21]
+Hidden State,overwritten at every step,loss of old information,1,[10]
+Hidden State,size of,hidden units,1,[9]
+Hidden State,computed from,previous hidden state,1,[9]
+Hidden State,changes at,time step,1,[7]
+Hidden State,sends,recurrent connection,1,[6]
+Diagram,co-occurs,training,1,[36]
+Diagram,co-occurs,GPU,1,[36]
+Diagram,co-occurs,explanation,1,[36]
+Diagram,co-occurs,time,1,[35]
+Diagram,co-occurs,POS,1,[35]
+Diagram,co-occurs,NLP,1,[35]
+Diagram,co-occurs,NER,1,[35]
+bada,co-occurs,alag,1,[34]
+bada,co-occurs,forget,1,[27]
+bada,co-occurs,numbers,1,[27]
+bada,co-occurs,naya,1,[27]
+Diagram,co-occurs,NN,1,[15]
+Diagram,co-occurs,Q12,1,[14]
+bahut,co-occurs,dono,1,[16]
+bahut,co-occurs,Rahul Delhi,1,[15]
+bahut,co-occurs,NN,1,[15]
+bahut,co-occurs,ENGLISH,1,[15]
+bahut,co-occurs,sakta,1,[14]
+bada,co-occurs,isliye,1,[34]
+bada,co-occurs,interview,1,[34]
+Diagram,co-occurs,Wxh Whh,1,[18]
+Diagram,co-occurs,Google Translate,1,[35]
+Diagram,co-occurs,Q31,1,[32]
+Diagram,co-occurs,inputs,1,[22]
+Diagram,co-occurs,sequence,1,[21]
+Diagram,co-occurs,update,1,[21]
+Diagram,co-occurs,Whh Factor,1,[20]
+Diagram,illustrates,Wxh,1,[7]
+Diagram,include,Questions,1,[1]
+Example,co-occurs,explanation,1,[36]
+Example,co-occurs,words,1,[35]
+Example,co-occurs,POS,1,[35]
+Example,co-occurs,NER,1,[35]
+Example,co-occurs,sequence,1,[35]
+Example,co-occurs,Q34,1,[35]
+Example,co-occurs,interview,1,[34]
+Example,co-occurs,hidden,1,[34]
+bahut,co-occurs,explanation,1,[36]
+bahut,co-occurs,sigmoid,1,[28]
+bahut,co-occurs,purani,1,[25]
+bahut,co-occurs,naya,1,[25]
+bahut,co-occurs,gates,1,[25]
+Diagram,co-occurs,Rahul Delhi,1,[15]
+vanishing,co-occurs,long,1,[19]
+vanishing,co-occurs,hidden,1,[19]
+sirf,co-occurs,page,1,[32]
+sirf,co-occurs,gates,1,[29]
+sirf,co-occurs,Rahul Delhi,1,[15]
+sirf,co-occurs,NN,1,[15]
+sirf,co-occurs,cell,1,[15]
+sirf,co-occurs,Q12,1,[14]
+Example,co-occurs,page,1,[32]
+Example,co-occurs,Q29,1,[31]
+Example,co-occurs,yaad,1,[26]
+Example,co-occurs,Long Short,1,[23]
+Example,co-occurs,Q20,1,[22]
+Example,co-occurs,update,1,[21]
+Diagram,represents,hidden units,1,[11]
+Diagram,shows,parameters vs hidden units,1,[11]
+Example,co-occurs,Q18,1,[20]
+Example,co-occurs,term,1,[19]
+Example,co-occurs,SECTION,1,[18]
+Example,co-occurs,Q16,1,[18]
+Example,co-occurs,FOLLOW,1,[18]
+karta,co-occurs,length,1,[14]
+vanishing,co-occurs,sakta,1,[31]
+vanishing,co-occurs,purani,1,[31]
+vanishing,co-occurs,liye,1,[31]
+vanishing,co-occurs,gates,1,[31]
+vanishing,co-occurs,gate,1,[31]
+vanishing,co-occurs,forget,1,[31]
+vanishing,co-occurs,Whh Factor,1,[20]
+vanishing,co-occurs,Q18,1,[20]
+vanishing,co-occurs,zyada,1,[19]
+vanishing,co-occurs,yaad,1,[19]
+karta,co-occurs,dono,1,[27]
+karta,co-occurs,zyada,1,[26]
+karta,co-occurs,yaad,1,[26]
+karta,co-occurs,gates,1,[23]
+karta,co-occurs,inputs,1,[22]
+karta,co-occurs,Q19,1,[21]
+karta,co-occurs,alag,1,[18]
+karta,co-occurs,Q12,1,[14]
+karta,co-occurs,ENGLISH,1,[14]
+Example,co-occurs,Rahul Delhi,1,[15]
+Example,co-occurs,NN,1,[15]
+Example,co-occurs,ENGLISH,1,[15]
+Example,co-occurs,Q13,1,[15]
+Example,co-occurs,training,1,[14]
+Example,co-occurs,Q19,1,[21]
+Example,co-occurs,vanishing,1,[20]
+length,co-occurs,size,1,[22]
+length,co-occurs,purani,1,[22]
+length,co-occurs,numbers,1,[22]
+length,co-occurs,FOLLOW,1,[22]
+length,co-occurs,isliye,1,[16]
+length,co-occurs,dono,1,[16]
+length,co-occurs,agar,1,[16]
+length,co-occurs,Rahul Delhi,1,[15]
+length,co-occurs,NN,1,[15]
+length,co-occurs,ENGLISH,1,[15]
+length,co-occurs,Q13,1,[15]
+length,co-occurs,sakta,1,[14]
+karta,co-occurs,GPU,1,[36]
+karta,co-occurs,explanation,1,[36]
+karta,co-occurs,cell,1,[36]
+karta,co-occurs,page,1,[32]
+Hinglish Explanation,co-occurs,time,1,[35]
+Hinglish Explanation,co-occurs,sequence,1,[35]
+Hinglish Explanation,co-occurs,Q34,1,[35]
+Hinglish Explanation,co-occurs,NLP,1,[35]
+Hinglish Explanation,co-occurs,Google Translate,1,[35]
+Hinglish Explanation,co-occurs,Parameters,1,[34]
+Hinglish Explanation,co-occurs,interview,1,[34]
+Hinglish Explanation,co-occurs,hidden,1,[34]
+Hinglish Explanation,co-occurs,sigmoid,1,[33]
+Hinglish Explanation,co-occurs,sakta,1,[33]
+sakta,co-occurs,ENGLISH,1,[14]
+length,co-occurs,zyada,1,[35]
+length,co-occurs,POS,1,[35]
+length,co-occurs,NLP,1,[35]
+length,co-occurs,NER,1,[35]
+length,co-occurs,Google Translate,1,[35]
+Hinglish Explanation,co-occurs,Q29,1,[31]
+Hinglish Explanation,co-occurs,Long Short,1,[23]
+Hinglish Explanation,co-occurs,Q20,1,[22]
+Hinglish Explanation,co-occurs,Q19,1,[21]
+Q12,co-occurs,long,1,[14]
+Q12,co-occurs,ENGLISH,1,[14]
+sakta,co-occurs,naya,1,[33]
+sakta,co-occurs,dono,1,[33]
+sakta,co-occurs,agar,1,[33]
+sakta,co-occurs,purani,1,[31]
+sakta,co-occurs,FOLLOW,1,[31]
+sakta,co-occurs,information,1,[23]
+sakta,co-occurs,cell state,1,[23]
+sakta,co-occurs,Q12,1,[14]
+Example,include,Questions,1,[1]
+Hinglish Explanation,co-occurs,GPU,1,[36]
+Hinglish Explanation,co-occurs,Q18,1,[20]
+Hinglish Explanation,co-occurs,word,1,[18]
+Hinglish Explanation,co-occurs,SECTION,1,[18]
+Hinglish Explanation,co-occurs,Q16,1,[18]
+Hinglish Explanation,co-occurs,FOLLOW,1,[18]
+Hinglish Explanation,co-occurs,Q13,1,[15]
+ENGLISH,co-occurs,simple,1,[32]
+ENGLISH,co-occurs,Q31,1,[32]
+ENGLISH,co-occurs,information,1,[32]
+ENGLISH,co-occurs,gates,1,[32]
+ENGLISH,co-occurs,cell state,1,[32]
+ENGLISH,co-occurs,Rahul Delhi,1,[15]
+ENGLISH,co-occurs,NN,1,[15]
+ENGLISH,co-occurs,cell,1,[15]
+ENGLISH,co-occurs,alag,1,[15]
+Hinglish Explanation,co-occurs,page,1,[32]
+English Definition,co-occurs,vanishing,1,[20]
+long,co-occurs,Q29,1,[31]
+long,co-occurs,naya,1,[25]
+long,co-occurs,Q19,1,[21]
+long,co-occurs,zyada,1,[19]
+Hinglish Explanation,include,Questions,1,[1]
+English Definition,co-occurs,GPU,1,[36]
+English Definition,co-occurs,time,1,[35]
+English Definition,co-occurs,sequence,1,[35]
+English Definition,co-occurs,Q34,1,[35]
+English Definition,co-occurs,NLP,1,[35]
+English Definition,co-occurs,Google Translate,1,[35]
+Hinglish Explanation,co-occurs,length,1,[15]
+Hinglish Explanation,co-occurs,training,1,[14]
+Hinglish Explanation,co-occurs,vanishing,1,[20]
+Hinglish Explanation,co-occurs,steps,1,[20]
+English Definition,co-occurs,network,1,[18]
+English Definition,co-occurs,FOLLOW,1,[18]
+English Definition,co-occurs,Q13,1,[15]
+isliye,co-occurs,Q20,1,[22]
+isliye,co-occurs,FOLLOW,1,[21]
+long,co-occurs,explanation,1,[36]
+long,co-occurs,Q34,1,[35]
+long,co-occurs,NLP,1,[35]
+long,co-occurs,Google Translate,1,[35]
+long,co-occurs,Q31,1,[32]
+English Definition,co-occurs,hidden,1,[34]
+English Definition,co-occurs,Q29,1,[31]
+English Definition,co-occurs,purani,1,[26]
+English Definition,co-occurs,Long Short,1,[23]
+English Definition,co-occurs,Q20,1,[22]
+English Definition,co-occurs,Q19,1,[21]
+simple,co-occurs,liye,1,[32]
+simple,co-occurs,dono,1,[32]
+simple,co-occurs,cell,1,[32]
+simple,co-occurs,naya,1,[29]
+simple,co-occurs,purani,1,[24]
+isliye,co-occurs,interview,1,[34]
+isliye,co-occurs,hidden,1,[34]
+isliye,co-occurs,simple,1,[32]
+isliye,co-occurs,numbers,1,[22]
+English Definition,co-occurs,length,1,[15]
+English Definition,co-occurs,tanh,1,[20]
+English Definition,co-occurs,steps,1,[20]
+English Definition,co-occurs,step,1,[20]
+English Definition,co-occurs,Q18,1,[20]
+English Definition,co-occurs,SECTION,1,[18]
+English Definition,co-occurs,Q16,1,[18]
+Interview Handbook,co-occurs,time,1,[35]
+Interview Handbook,co-occurs,sequence,1,[35]
+Interview Handbook,co-occurs,Q34,1,[35]
+Interview Handbook,co-occurs,NLP,1,[35]
+Interview Handbook,co-occurs,Google Translate,1,[35]
+Interview Handbook,co-occurs,hidden,1,[34]
+Interview Handbook,co-occurs,Q29,1,[31]
+Interview Handbook,co-occurs,purani,1,[26]
+cell,co-occurs,Rahul Delhi,1,[15]
+cell,co-occurs,NN,1,[15]
+cell,co-occurs,inputs,1,[15]
+Q13,co-occurs,inputs,1,[15]
+Q13,co-occurs,cell,1,[15]
+Q13,co-occurs,alag,1,[15]
+simple,co-occurs,Q31,1,[32]
+simple,co-occurs,information,1,[32]
+Interview Handbook,co-occurs,steps,1,[20]
+Interview Handbook,co-occurs,step,1,[20]
+Interview Handbook,co-occurs,Q18,1,[20]
+alag,co-occurs,Wxh Whh,1,[18]
+alag,co-occurs,FOLLOW,1,[18]
+alag,co-occurs,Rahul Delhi,1,[15]
+alag,co-occurs,NN,1,[15]
+alag,co-occurs,inputs,1,[15]
+cell,co-occurs,GPU,1,[36]
+cell,co-occurs,explanation,1,[36]
+cell,co-occurs,interview,1,[34]
+cell,co-occurs,naya,1,[33]
+cell,co-occurs,information,1,[33]
+English Definition,co-occurs,bada,1,[14]
+English Definition,include,Questions,1,[1]
+Interview Handbook,co-occurs,GPU,1,[36]
+Interview Handbook,co-occurs,FOLLOW,1,[18]
+Interview Handbook,co-occurs,Q13,1,[15]
+Interview Handbook,co-occurs,length,1,[15]
+inputs,co-occurs,FOLLOW,1,[22]
+inputs,co-occurs,naya,1,[22]
+inputs,co-occurs,Q20,1,[22]
+alag,co-occurs,interview,1,[34]
+alag,co-occurs,hidden,1,[34]
+alag,co-occurs,sigmoid,1,[30]
+alag,co-occurs,naya,1,[23]
+alag,co-occurs,information,1,[23]
+Interview Handbook,co-occurs,Long Short,1,[23]
+Interview Handbook,co-occurs,Q20,1,[22]
+Interview Handbook,co-occurs,Q19,1,[21]
+Interview Handbook,co-occurs,vanishing,1,[20]
+Interview Handbook,co-occurs,tanh,1,[20]
+size,co-occurs,yaad,1,[19]
+size,co-occurs,term,1,[19]
+dono,co-occurs,forget,1,[24]
+dono,co-occurs,term,1,[19]
+agar,co-occurs,gates,1,[32]
+agar,co-occurs,page,1,[32]
+agar,co-occurs,zyada,1,[26]
+agar,co-occurs,yaad,1,[26]
+agar,co-occurs,purani,1,[26]
+agar,co-occurs,information,1,[26]
+agar,co-occurs,forget,1,[26]
+NN,co-occurs,Rahul Delhi,1,[15]
+Interview Handbook,co-occurs,bada,1,[14]
+Interview Handbook,co-occurs,SECTION,1,[18]
+Interview Handbook,co-occurs,Q16,1,[18]
+Interview Handbook,co-occurs,network,1,[18]
+Interview Handbook,contains,Questions,1,[1]
+LSTM,co-occurs,training,1,[36]
+LSTM,co-occurs,GPU,1,[36]
+LSTM,co-occurs,explanation,1,[36]
+LSTM,co-occurs,zyada,1,[35]
+LSTM,co-occurs,words,1,[35]
+LSTM,co-occurs,word,1,[35]
+LSTM,co-occurs,time,1,[35]
+LSTM,co-occurs,POS,1,[35]
+LSTM,co-occurs,NLP,1,[35]
+LSTM,co-occurs,NER,1,[35]
+LSTM,co-occurs,length,1,[35]
+LSTM,co-occurs,Google Translate,1,[35]
+LSTM,co-occurs,interview,1,[34]
+LSTM,co-occurs,term,1,[32]
+size,co-occurs,zyada,1,[19]
+liye,co-occurs,information,1,[36]
+liye,co-occurs,page,1,[32]
+liye,co-occurs,numbers,1,[32]
+liye,co-occurs,FOLLOW,1,[31]
+liye,co-occurs,sigmoid,1,[30]
+liye,co-occurs,hidden,1,[30]
+term,co-occurs,gates,1,[32]
+term,co-occurs,information,1,[26]
+term,co-occurs,gate,1,[26]
+term,co-occurs,purani,1,[25]
+term,co-occurs,naya,1,[25]
+term,co-occurs,zyada,1,[19]
+term,co-occurs,hidden,1,[19]
+term,co-occurs,liye,1,[19]
+size,co-occurs,purani,1,[22]
+size,co-occurs,numbers,1,[22]
+LSTM,co-occurs,agar,1,[32]
+LSTM,co-occurs,Q31,1,[32]
+LSTM,co-occurs,interview definition,1,[32]
+LSTM,co-occurs,ENGLISH,1,[32]
+LSTM,co-occurs,vanishing,1,[31]
+LSTM,co-occurs,steps,1,[31]
+LSTM,co-occurs,FOLLOW,1,[31]
+LSTM,co-occurs,peeche,1,[31]
+LSTM,co-occurs,network,1,[31]
+LSTM,co-occurs,Weights,1,[30]
+LSTM,co-occurs,hidden,1,[30]
+LSTM,co-occurs,sirf,1,[29]
+FOLLOW,co-occurs,Q16,1,[18]
+SECTION,co-occurs,Q16,1,[18]
+SECTION,co-occurs,FOLLOW,1,[18]
+liye,co-occurs,explanation,1,[36]
+RNN,co-occurs,Google Translate,1,[35]
+RNN,co-occurs,interview,1,[34]
+RNN,co-occurs,Q31,1,[32]
+RNN,co-occurs,dono,1,[32]
+RNN,co-occurs,naya,1,[29]
+information,co-occurs,Q20,1,[22]
+FOLLOW,co-occurs,gates,1,[31]
+FOLLOW,co-occurs,sigmoid,1,[26]
+FOLLOW,co-occurs,cell state,1,[26]
+FOLLOW,co-occurs,numbers,1,[22]
+FOLLOW,co-occurs,Whh Factor,1,[20]
+FOLLOW,co-occurs,zyada,1,[19]
+FOLLOW,co-occurs,yaad,1,[19]
+FOLLOW,co-occurs,hidden,1,[19]
+FOLLOW,co-occurs,Wxh Whh,1,[18]
+LSTM,co-occurs,numbers,1,[25]
+zyada,co-occurs,naya,1,[26]
+zyada,co-occurs,gate,1,[26]
+zyada,co-occurs,forget,1,[26]
+zyada,co-occurs,hidden,1,[19]
+yaad,co-occurs,gate,1,[26]
+yaad,co-occurs,cell state,1,[25]
+yaad,co-occurs,hidden,1,[19]
+information,co-occurs,GPU,1,[36]
+information,co-occurs,Q31,1,[32]
+information,co-occurs,zyada,1,[26]
+information,co-occurs,yaad,1,[26]
+LSTM,uses,weight sharing,1,[7]
+RNN,co-occurs,time,1,[35]
+RNN,co-occurs,sequence,1,[35]
+RNN,co-occurs,Q34,1,[35]
+RNN,co-occurs,NLP,1,[35]
+RNN,co-occurs,peeche,1,[21]
+RNN,co-occurs,Q18,1,[20]
+RNN,co-occurs,factor,1,[20]
+RNN,co-occurs,Wxh Whh,1,[18]
+RNN,co-occurs,SECTION,1,[18]
+RNN,co-occurs,Q16,1,[18]
+hidden,co-occurs,gates,1,[34]
+hidden,co-occurs,forget,1,[34]
+hidden,co-occurs,sigmoid,1,[30]
+hidden,co-occurs,cell state,1,[30]
+zyada,co-occurs,POS,1,[35]
+zyada,co-occurs,NLP,1,[35]
+zyada,co-occurs,NER,1,[35]
+zyada,co-occurs,Google Translate,1,[35]
+zyada,co-occurs,sigmoid,1,[26]
+zyada,co-occurs,purani,1,[26]
+Q34,co-occurs,NLP,1,[35]
+cell state,co-occurs,page,1,[32]
+cell state,co-occurs,Q31,1,[32]
+cell state,co-occurs,Q29,1,[31]
+Long Short,co-occurs,gates,1,[23]
+Long Short,co-occurs,forget,1,[23]
+Long Short,co-occurs,cell state,1,[23]
+RNN,fails to capture,long-range dependencies,1,[13]
+RNN,is weight matrix of,Whh,1,[13]
+RNN,suffers from,vanishing gradient problem,1,[13]
+RNN,uses,h_(t-1),1,[12]
+RNN,uses,x_t,1,[12]
+RNN,computes,h_t,1,[12]
+RNN,fails at,long-term dependencies,1,[10]
+RNN,is unrolled over,time steps,1,[8]
+RNN,is training algorithm for,BPTT,1,[8]
+model,depends on,recent words,1,[13]
+model,decreases slowly,loss,1,[13]
+model,regularized by,early stopping,1,[11]
+model,regularized by,dropout,1,[11]
+model,increases,memory vector,1,[11]
+model,fails to learn,connection,1,[10]
+model,co-occurs,naya,1,[22]
+model,co-occurs,Q20,1,[22]
+model,co-occurs,sirf,1,[17]
+model,co-occurs,peeche,1,[16]
+model,co-occurs,length,1,[16]
+NER,co-occurs,POS,1,[35]
+Google Translate,co-occurs,POS,1,[35]
+Google Translate,co-occurs,NER,1,[35]
+NLP,co-occurs,POS,1,[35]
+NLP,co-occurs,NER,1,[35]

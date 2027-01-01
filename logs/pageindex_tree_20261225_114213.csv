@@ -1,0 +1,40 @@
+id,level,title,pages,summary
+1,0,SECTION A: YOUR 8 REQUESTED QUESTIONS,4-11,It explains that a Recurrent Neural Network processes sequential data by maintai
+2,1,Q1. What is an RNN?,4-4,It explains that a Recurrent Neural Network processes sequential data by maintai
+3,1,Q2. Why do we use an RNN instead of an ANN?,5-5,"Explains that unlike fixed‑size, memory‑less ANNs, RNNs process sequences step‑b"
+4,1,Q3. What is a recurrent connection?,6-6,Explains that a recurrent connection feeds the previous hidden state back into t
+5,1,Q4. What is weight sharing in an RNN?,7-7,"Explains that RNNs use the same weight matrices and biases at every time step, r"
+6,1,Q5. What is BPTT?,8-8,"It explains how BPTT trains RNNs by unrolling the network over time, computing l"
+7,1,Q6. What is a hidden state?,9-9,"It explains that the hidden state is a vector summarizing all past inputs, updat"
+8,1,Q7. Why does a simple RNN fail at long-term depend,10-10,Explains that vanishing gradients and overwriting of a fixed‑size hidden state c
+9,1,Q8. What happens if we increase the number of hidd,11-11,"Explains how more hidden units lengthen the hidden state, increase parameters, s"
+10,0,SECTION B: INTERVIEW QUESTIONS FROM YOUR PDF,12-17,"It explains the standard RNN equations, provides a step‑by‑step numeric example,"
+11,1,Q9. Write the RNN equations.,12-12,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+12,1,Q10. Explain the vanishing gradient problem in an ,13-13,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+13,1,Q11. What is the exploding gradient problem and ho,14-14,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+14,1,Q12. Why is tanh used in an RNN instead of ReLU?,14-14,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+15,1,Q13. What are the types of RNN architectures?,15-15,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+16,1,Q14. What is truncated BPTT?,16-16,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+17,1,Q15. What are the limitations of an RNN?,17-17,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+18,0,SECTION C: CONCEPTUAL QUESTIONS WITH FOLLOW-UPS,18-22,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+19,1,"Q16. If the weights are the same at every step, ho",18-18,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+20,1,Q17. Does increasing the hidden state size always ,19-19,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+21,1,"Q18. Is vanishing gradient caused only by Whh, or ",20-20,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+22,1,Q19. In a many-to-one RNN the loss is only at the ,21-21,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+23,1,Q20. Is the memory of an RNN theoretically infinit,22-22,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+24,0,SECTION D: LSTM (LONG SHORT-TERM MEMORY),23-36,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+25,1,Q21. What is an LSTM?,23-23,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+26,1,Q22. Why do we need an LSTM when we already have a,24-24,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+27,1,Q23. What is the cell state in an LSTM?,25-25,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+28,1,Q24. What is the forget gate?,26-26,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+29,1,Q25. What is the input gate?,27-27,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+30,1,Q26. What is the output gate?,28-28,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+31,1,Q27. Write the LSTM equations.,29-29,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+32,1,Q28. Walk through one LSTM time step with numbers.,30-30,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+33,1,Q29. How does an LSTM solve the vanishing gradient,31-31,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+34,1,Q30. What is the difference between an RNN and an ,32-32,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+35,1,Q31. What is the difference between the hidden sta,32-32,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+36,1,Q32. Why does an LSTM use sigmoid for the gates an,33-33,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+37,1,Q33. How many parameters does an LSTM have?,34-34,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+38,1,Q34. What are the applications of LSTM?,35-35,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra
+39,1,Q35. What are the limitations of LSTM?,36-36,RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra

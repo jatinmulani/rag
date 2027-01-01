@@ -1,0 +1,93 @@
+[2026-12-25 11:42:13,936] INFO -pageindex -Tree ban raha hai: 39 nodes (PDF bookmarks). LLM se summary likhne mein thoda time lagta hai...
+[2026-12-25 11:42:17,486] INFO -pageindex -  node 1/39 done (3.5s)
+[2026-12-25 11:42:18,275] INFO -pageindex -  node 2/39 done (0.8s)
+[2026-12-25 11:42:19,049] INFO -pageindex -  node 3/39 done (0.8s)
+[2026-12-25 11:42:19,745] INFO -pageindex -  node 4/39 done (0.7s)
+[2026-12-25 11:42:27,288] INFO -pageindex -  node 5/39 done (7.5s)
+[2026-12-25 11:42:34,313] INFO -pageindex -  node 6/39 done (7.0s)
+[2026-12-25 11:42:41,658] INFO -pageindex -  node 7/39 done (7.3s)
+[2026-12-25 11:42:48,636] INFO -pageindex -  node 8/39 done (7.0s)
+[2026-12-25 11:42:56,038] INFO -pageindex -  node 9/39 done (7.4s)
+[2026-12-25 11:43:04,695] INFO -pageindex -  node 10/39 done (8.7s)
+[2026-12-25 11:43:04,696] INFO -pageindex -  node 11/39 done (0.0s)
+[2026-12-25 11:43:04,696] INFO -pageindex -  node 12/39 done (0.0s)
+[2026-12-25 11:43:04,696] INFO -pageindex -  node 13/39 done (0.0s)
+[2026-12-25 11:43:04,697] INFO -pageindex -  node 14/39 done (0.0s)
+[2026-12-25 11:43:04,697] INFO -pageindex -  node 15/39 done (0.0s)
+[2026-12-25 11:43:04,697] INFO -pageindex -  node 16/39 done (0.0s)
+[2026-12-25 11:43:04,700] INFO -pageindex -  node 17/39 done (0.0s)
+[2026-12-25 11:43:04,701] INFO -pageindex -  node 18/39 done (0.0s)
+[2026-12-25 11:43:04,703] INFO -pageindex -  node 19/39 done (0.0s)
+[2026-12-25 11:43:04,703] INFO -pageindex -  node 20/39 done (0.0s)
+[2026-12-25 11:43:04,704] INFO -pageindex -  node 21/39 done (0.0s)
+[2026-12-25 11:43:04,704] INFO -pageindex -  node 22/39 done (0.0s)
+[2026-12-25 11:43:04,704] INFO -pageindex -  node 23/39 done (0.0s)
+[2026-12-25 11:43:04,705] INFO -pageindex -  node 24/39 done (0.0s)
+[2026-12-25 11:43:04,705] INFO -pageindex -  node 25/39 done (0.0s)
+[2026-12-25 11:43:04,706] INFO -pageindex -  node 26/39 done (0.0s)
+[2026-12-25 11:43:04,706] INFO -pageindex -  node 27/39 done (0.0s)
+[2026-12-25 11:43:04,707] INFO -pageindex -  node 28/39 done (0.0s)
+[2026-12-25 11:43:04,713] INFO -pageindex -  node 29/39 done (0.0s)
+[2026-12-25 11:43:04,714] INFO -pageindex -  node 30/39 done (0.0s)
+[2026-12-25 11:43:04,715] INFO -pageindex -  node 31/39 done (0.0s)
+[2026-12-25 11:43:04,715] INFO -pageindex -  node 32/39 done (0.0s)
+[2026-12-25 11:43:04,716] INFO -pageindex -  node 33/39 done (0.0s)
+[2026-12-25 11:43:04,716] INFO -pageindex -  node 34/39 done (0.0s)
+[2026-12-25 11:43:04,716] INFO -pageindex -  node 35/39 done (0.0s)
+[2026-12-25 11:43:04,716] INFO -pageindex -  node 36/39 done (0.0s)
+[2026-12-25 11:43:04,716] INFO -pageindex -  node 37/39 done (0.0s)
+[2026-12-25 11:43:04,717] INFO -pageindex -  node 38/39 done (0.0s)
+[2026-12-25 11:43:04,717] INFO -pageindex -  node 39/39 done (0.0s)
+[2026-12-25 11:43:04,786] INFO -pageindex -rm.pdf | 36 pages | tree from PDF bookmarks: 39 nodes in 50.8s | mode: LLM reasoning (vectorless)
+DOCUMENT TREE
+|   id |   level | title                                              | pages   | summary                                                                          |
+|-----:|--------:|:---------------------------------------------------|:--------|:---------------------------------------------------------------------------------|
+|    1 |       0 | SECTION A: YOUR 8 REQUESTED QUESTIONS              | 4-11    | It explains that a Recurrent Neural Network processes sequential data by maintai |
+|    2 |       1 | Q1. What is an RNN?                                | 4-4     | It explains that a Recurrent Neural Network processes sequential data by maintai |
+|    3 |       1 | Q2. Why do we use an RNN instead of an ANN?        | 5-5     | Explains that unlike fixed‑size, memory‑less ANNs, RNNs process sequences step‑b |
+|    4 |       1 | Q3. What is a recurrent connection?                | 6-6     | Explains that a recurrent connection feeds the previous hidden state back into t |
+|    5 |       1 | Q4. What is weight sharing in an RNN?              | 7-7     | Explains that RNNs use the same weight matrices and biases at every time step, r |
+|    6 |       1 | Q5. What is BPTT?                                  | 8-8     | It explains how BPTT trains RNNs by unrolling the network over time, computing l |
+|    7 |       1 | Q6. What is a hidden state?                        | 9-9     | It explains that the hidden state is a vector summarizing all past inputs, updat |
+|    8 |       1 | Q7. Why does a simple RNN fail at long-term depend | 10-10   | Explains that vanishing gradients and overwriting of a fixed‑size hidden state c |
+|    9 |       1 | Q8. What happens if we increase the number of hidd | 11-11   | Explains how more hidden units lengthen the hidden state, increase parameters, s |
+|   10 |       0 | SECTION B: INTERVIEW QUESTIONS FROM YOUR PDF       | 12-17   | It explains the standard RNN equations, provides a step‑by‑step numeric example, |
+|   11 |       1 | Q9. Write the RNN equations.                       | 12-12   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   12 |       1 | Q10. Explain the vanishing gradient problem in an  | 13-13   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   13 |       1 | Q11. What is the exploding gradient problem and ho | 14-14   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   14 |       1 | Q12. Why is tanh used in an RNN instead of ReLU?   | 14-14   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   15 |       1 | Q13. What are the types of RNN architectures?      | 15-15   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   16 |       1 | Q14. What is truncated BPTT?                       | 16-16   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   17 |       1 | Q15. What are the limitations of an RNN?           | 17-17   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   18 |       0 | SECTION C: CONCEPTUAL QUESTIONS WITH FOLLOW-UPS    | 18-22   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   19 |       1 | Q16. If the weights are the same at every step, ho | 18-18   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   20 |       1 | Q17. Does increasing the hidden state size always  | 19-19   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   21 |       1 | Q18. Is vanishing gradient caused only by Whh, or  | 20-20   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   22 |       1 | Q19. In a many-to-one RNN the loss is only at the  | 21-21   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   23 |       1 | Q20. Is the memory of an RNN theoretically infinit | 22-22   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   24 |       0 | SECTION D: LSTM (LONG SHORT-TERM MEMORY)           | 23-36   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   25 |       1 | Q21. What is an LSTM?                              | 23-23   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   26 |       1 | Q22. Why do we need an LSTM when we already have a | 24-24   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   27 |       1 | Q23. What is the cell state in an LSTM?            | 25-25   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   28 |       1 | Q24. What is the forget gate?                      | 26-26   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   29 |       1 | Q25. What is the input gate?                       | 27-27   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   30 |       1 | Q26. What is the output gate?                      | 28-28   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   31 |       1 | Q27. Write the LSTM equations.                     | 29-29   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   32 |       1 | Q28. Walk through one LSTM time step with numbers. | 30-30   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   33 |       1 | Q29. How does an LSTM solve the vanishing gradient | 31-31   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   34 |       1 | Q30. What is the difference between an RNN and an  | 32-32   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   35 |       1 | Q31. What is the difference between the hidden sta | 32-32   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   36 |       1 | Q32. Why does an LSTM use sigmoid for the gates an | 33-33   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   37 |       1 | Q33. How many parameters does an LSTM have?        | 34-34   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   38 |       1 | Q34. What are the applications of LSTM?            | 35-35   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+|   39 |       1 | Q35. What are the limitations of LSTM?             | 36-36   | RNN + LSTM Interview Handbook - English definition | Hinglish | Example | Diagra |
+[2026-12-25 11:43:29,156] INFO -pageindex -Q: what is BPTT? | LLM tree reasoning | 1756 ms
+REASONING: The question asks for the definition of BPTT, which is covered in node 6.
+SELECTED NODES
+|   id | title             | pages   |
+|-----:|:------------------|:--------|
+|    6 | Q5. What is BPTT? | 8-8     |
+PAGES READ: [8]
+
+ANSWER
+BPTT (Backpropagation Through Time) is the training algorithm for recurrent neural networks (RNNs). It works by unrolling the network over the \(T\) time steps, computing the total loss during the forward pass, and then propagating gradients backwards through every time step using the chain rule. Because the weights are shared across time steps, the gradients from all steps are summed before the weights are updated. (Page 8)

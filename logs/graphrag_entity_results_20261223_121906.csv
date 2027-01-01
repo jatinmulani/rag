@@ -1,0 +1,23 @@
+entity,type,role,entity_score,chunks,pages,best_chunk,query
+RNN,NEURAL NETWORK,seed,1.0,60,"[1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+LSTM,NEURAL NETWORK,seed,1.0,25,"[1, 7, 8, 10, 11, 12, 13, 23, 24, 25, 29, 30, 31, 32, 34, 35, 36]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+Why,WEIGHTMATRIX,seed,1.0,2,[12],p12: RNN + LSTM Interview Handbook - English definition,Why do we need an LSTM when we already have an RNN
+RNN A,NEURALNETWORK,seed,0.8,1,[5],"p5: 1) ANN agar values ka sum ya average le, to dono k",Why do we need an LSTM when we already have an RNN
+Diagram,CONTENT,neighbor,0.25,41,"[1, 7, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]",p29: Phir cell state update hota hai: purana x forget +,Why do we need an LSTM when we already have an RNN
+Hidden State,STATE,neighbor,0.25,39,"[4, 5, 6, 7, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 30, 32, 35]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+h_t,HIDDENSTATE,neighbor,0.25,3,"[6, 12]",p12: RNN + LSTM Interview Handbook - English definition,Why do we need an LSTM when we already have an RNN
+Memory,PROPERTY,neighbor,0.2,37,"[4, 5, 6, 9, 12, 16, 17, 18, 19, 22, 23, 24, 25, 26, 30, 32, 36]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+input x,INPUT,neighbor,0.2,1,[5],"p5: 1) ANN agar values ka sum ya average le, to dono k",Why do we need an LSTM when we already have an RNN
+hidden layer,LAYER,neighbor,0.2,2,"[5, 6]",p6: RNN + LSTM Interview Handbook - English definition,Why do we need an LSTM when we already have an RNN
+output y,OUTPUT,neighbor,0.2,1,[5],"p5: 1) ANN agar values ka sum ya average le, to dono k",Why do we need an LSTM when we already have an RNN
+cell state,TERM,neighbor,0.196,27,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+gates,TERM,neighbor,0.196,17,"[23, 24, 25, 29, 30, 31, 32, 33, 34]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+Example,CONTENT,neighbor,0.183,50,"[1, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+Input,DATA,neighbor,0.15,31,"[4, 9, 12, 14, 15, 18, 22, 23, 25, 27, 29, 30, 32, 34]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+gate,TERM,neighbor,0.143,27,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+long,TERM,neighbor,0.133,27,"[14, 16, 17, 19, 21, 22, 24, 25, 26, 31, 32, 35, 36]",p32: ~10 steps; LSTM ~100 steps tak behtar (practical r,Why do we need an LSTM when we already have an RNN
+gradient,CONCEPT,neighbor,0.125,38,"[10, 13, 14, 16, 17, 19, 20, 21, 22, 23, 24, 31, 36]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+hain,TERM,neighbor,0.125,30,"[14, 16, 17, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35]",p23: Schmidhuber in 1997 to fix the vanishing gradient ,Why do we need an LSTM when we already have an RNN
+forget,TERM,neighbor,0.125,20,"[23, 24, 25, 26, 27, 28, 29, 30, 31, 34]",p29: Phir cell state update hota hai: purana x forget +,Why do we need an LSTM when we already have an RNN
+interview definition,TERM,neighbor,0.1,25,"[14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]",p32: ~10 steps; LSTM ~100 steps tak behtar (practical r,Why do we need an LSTM when we already have an RNN
+nahi,TERM,neighbor,0.1,23,"[13, 14, 16, 17, 18, 19, 22, 23, 28, 32, 33, 36]","p23: all afternoon, ___ hungry.' Sahi word 'are' hai, k",Why do we need an LSTM when we already have an RNN

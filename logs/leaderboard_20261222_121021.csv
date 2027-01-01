@@ -1,0 +1,4 @@
+method,labeled_queries,hit@3,MRR
+Baseline (dense HNSW),1,1.0,1.0
+Hybrid (BM25+dense+rerank),1,1.0,1.0
+HyDE,1,0.0,0.0

@@ -1,0 +1,34 @@
+[2026-12-22 11:47:07,777] 160 faiss.loader -INFO -Loading faiss with AVX2 support.
+[2026-12-22 11:47:07,777] 166 faiss.loader -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+[2026-12-22 11:47:07,777] 186 faiss.loader -INFO -Loading faiss.
+[2026-12-22 11:47:07,818] 189 faiss.loader -INFO -Successfully loaded faiss.
+[2026-12-22 11:47:11,521] 56 ask_pdf -INFO -rm.pdf: 127 chunks, embeddings=TF-IDF
+[2026-12-22 11:47:12,518] 62 ask_pdf -WARNING -scann skipped: No module named 'scann'
+[2026-12-22 11:47:25,702] 82 ask_pdf -INFO -HNSW (faiss)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.2091 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |      2 |  0.2088 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      3 |      2 |  0.1926 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |
+[2026-12-22 11:47:25,711] 82 ask_pdf -INFO -IVF (nlist=3, nprobe=1)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |      2 |  0.1646 | . . . . . . . . . . . . . 19Q17. Does increasing the hidden state size |
+| what is rnn |      2 |     32 |  0.1437 | ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee |
+| what is rnn |      3 |      2 |  0.1396 | . . . . . . . . . . . . . . . . 23Q21. What is an LSTM? . . . . . . .  |
+[2026-12-22 11:47:25,725] 82 ask_pdf -INFO -DiskANN (Vamana fallback, in RAM)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.2091 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |      2 |  0.2088 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is rnn |      3 |      2 |  0.1926 | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |
+[2026-12-22 11:47:25,732] 87 ask_pdf -INFO -SUMMARY
+| index                             |   latency_ms |   recall@3 |
+|:----------------------------------|-------------:|-----------:|
+| HNSW (faiss)                      |        0.331 |          1 |
+| IVF (nlist=3, nprobe=1)           |        0.169 |          0 |
+| DiskANN (Vamana fallback, in RAM) |        5.268 |          1 |
+[2026-12-22 11:47:25,733] 89 ask_pdf -INFO -Q: what is rnn
+Sabse relevant hissa (page 15):
+5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder phir decoder). DIAGRAM One-to-One x RNN y One-to-Many x RNN ... RNN y1, y2, y3 Many-to-One x1, x2, x3 RNN ... RNN y (last step) Many-to-Many x1, x2, x3 RNN ... RNN y1, y2, y3

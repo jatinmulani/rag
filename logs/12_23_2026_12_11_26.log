@@ -1,0 +1,15 @@
+[2026-12-23 12:13:02,349] 223 sentence_transformers.base.model -INFO -No device provided, using cpu
+[2026-12-23 12:13:03,202] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+[2026-12-23 12:13:03,245] 1252 sentence_transformers.base.model -INFO -Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+[2026-12-23 12:13:05,078] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-12-23 12:13:05,531] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[2026-12-23 12:13:06,011] 1085 httpx2 -INFO -HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+[2026-12-23 12:13:15,985] 223 sentence_transformers.base.model -INFO -No device provided, using cpu
+[2026-12-23 12:13:16,477] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3 "HTTP/1.1 200 OK"
+[2026-12-23 12:13:16,819] 1085 httpx2 -INFO -HTTP Request: HEAD https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/modules.json "HTTP/1.1 404 Not Found"
+[2026-12-23 12:13:16,823] 1241 sentence_transformers.base.model -INFO -No modules.json found for BAAI/bge-reranker-v2-m3, initializing a new CrossEncoder model.
+[2026-12-23 12:13:17,120] 1085 httpx2 -INFO -HTTP Request: HEAD https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-12-23 12:13:17,451] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/resolve-cache/models/BAAI/bge-reranker-v2-m3/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/config.json?%2FBAAI%2Fbge-reranker-v2-m3%2Fresolve%2F953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e%2Fconfig.json=&etag=%229f62673cb00ec41dcec8947b9ed16f6f2eb23ba2%22 "HTTP/1.1 200 OK"
+[2026-12-23 12:13:17,852] 1085 httpx2 -INFO -HTTP Request: HEAD https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/adapter_config.json "HTTP/1.1 404 Not Found"
+[2026-12-23 12:13:18,193] 1085 httpx2 -INFO -HTTP Request: HEAD https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/model.safetensors "HTTP/1.1 200 OK"
+[2026-12-23 12:13:18,625] 1085 httpx2 -INFO -HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3/xet-read-token/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e "HTTP/1.1 200 OK"

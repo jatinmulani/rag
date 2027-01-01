@@ -1,0 +1,14 @@
+[2026-12-23 12:11:47,153] 89 mcp_agent -INFO -Connected servers/tools
+| server       | tool            | description                                                            |
+|:-------------|:----------------|:-----------------------------------------------------------------------|
+| rag_indexes  | load_pdf        | Load a PDF and build HNSW/IVF/DiskANN/ScaNN indexes over it.           |
+| rag_indexes  | list_indexes    | Show which vector indexes are available for the loaded PDF.            |
+| rag_indexes  | search_index    | Top-3 chunks from the PDF using one index: hnsw, ivf, diskann or scann |
+| rag_advanced | load_pdf        | Load a PDF (builds the dense index, BM25 and reranker).                |
+| rag_advanced | search_hyde     | HyDE search: an LLM writes a hypothetical answer, which is embedded to |
+| rag_advanced | search_hybrid   | Hybrid search: BM25 + dense fused with RRF, then reranked.             |
+| rag_advanced | compare_methods | Run Baseline, HyDE and Hybrid on one query and compare. Pass correct_p |
+| rag_logs     | list_logs       | List the files in logs/ (newest first).                                |
+| rag_logs     | read_log        | Read the last lines of one file from logs/ (give just the file name).  |
+| rag_logs     | get_leaderboard | Baseline vs HyDE vs Hybrid leaderboard built from the labeled compare_ |
+[2026-12-23 12:12:30,650] 1085 httpx2 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

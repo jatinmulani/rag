@@ -1,0 +1,9 @@
+[2026-12-22 11:55:20,114] INFO -hyde -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=fallback: top chunk as pseudo-passage (no LLM key)
+[2026-12-22 11:55:30,140] INFO -hyde -Pseudo-passage for 'what is rnn':
+5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder phir decoder). DIAGRAM One-to-One x RNN y One-to-Many x RNN RNN y1, y2, y3 Many-to-One x1, x2, x3 RNN RNN y (last step) Many-to-Many x1, x2, x3 RNN RNN y1, y2, y3
+[2026-12-22 11:55:30,160] INFO -hyde -HyDE
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.7824 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |     15 |  0.3532 | se input-output ka pattern alag hota hai. Ek image se caption (one-to- |
+| what is rnn |      3 |      7 |  0.2967 | ka sentence ho ya 500 ka, parameters 40 hi rehte hain. 3) Agar har ste |

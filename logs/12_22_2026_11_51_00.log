@@ -1,0 +1,36 @@
+[2026-12-22 11:51:00,301] 160 faiss.loader -INFO -Loading faiss with AVX2 support.
+[2026-12-22 11:51:00,302] 166 faiss.loader -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+[2026-12-22 11:51:00,302] 186 faiss.loader -INFO -Loading faiss.
+[2026-12-22 11:51:00,334] 189 faiss.loader -INFO -Successfully loaded faiss.
+[2026-12-22 11:51:06,548] 27 ask_pdf -INFO -Page 2 skipped (contents page)
+[2026-12-22 11:51:06,551] 27 ask_pdf -INFO -Page 3 skipped (contents page)
+[2026-12-22 11:51:08,156] 60 ask_pdf -INFO -C:\Users\User\OneDrive\Desktop\rag indexes\rm.pdf: 108 chunks, embeddings=TF-IDF
+[2026-12-22 11:51:08,909] 66 ask_pdf -WARNING -scann skipped: No module named 'scann'
+[2026-12-22 11:51:13,096] 86 ask_pdf -INFO -HNSW (faiss)
+| query        |   rank |   page |   score | chunk                                                                  |
+|:-------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is lstm |      1 |     31 |  0.1764 | LSTM (forget gate 0.9): 0.9^50 = 0.005. Is liye LSTM 50 step purani ch |
+| what is lstm |      2 |     32 |  0.176  | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is lstm |      3 |     34 |  0.1693 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 11:51:13,106] 86 ask_pdf -INFO -IVF (nlist=2, nprobe=1)
+| query        |   rank |   page |   score | chunk                                                                  |
+|:-------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is lstm |      1 |     32 |  0.176  | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is lstm |      2 |     34 |  0.1693 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is lstm |      3 |     32 |  0.163  | ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee |
+[2026-12-22 11:51:13,115] 86 ask_pdf -INFO -DiskANN (Vamana fallback, in RAM)
+| query        |   rank |   page |   score | chunk                                                                  |
+|:-------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is lstm |      1 |     31 |  0.1764 | LSTM (forget gate 0.9): 0.9^50 = 0.005. Is liye LSTM 50 step purani ch |
+| what is lstm |      2 |     32 |  0.176  | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+| what is lstm |      3 |     34 |  0.1693 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 11:51:13,121] 91 ask_pdf -INFO -SUMMARY
+| index                             |   latency_ms |   recall@3 |
+|:----------------------------------|-------------:|-----------:|
+| HNSW (faiss)                      |        0.39  |      1     |
+| IVF (nlist=2, nprobe=1)           |        0.119 |      0.667 |
+| DiskANN (Vamana fallback, in RAM) |        3.867 |      1     |
+[2026-12-22 11:51:13,123] 93 ask_pdf -INFO -Q: what is lstm
+Sabse relevant hissa (page 31):
+LSTM (forget gate 0.9): 0.9^50 = 0.005. Is liye LSTM 50 step purani cheez seekh sakta hai jab forget gate high ho. DIAGRAM Gradient after 20 steps (log scale) 9.5e-7 RNN f=0.5 0.122 LSTM f=0.9 0.818 LSTM f=0.99 FOLLOW-UP QUESTIONS Does an LSTM completely remove vanishing gradients? Answer: No. It greatly reduces the problem, but if the forget gates are small the gradient still shrinks. LSTMs can also suffer from exploding gradients, so gradient clipping is still used.

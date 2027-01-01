@@ -1,0 +1,2 @@
+step,server,tool,args,ok,ms,result_chars,query
+1,rag_indexes,load_pdf,"{""path"": ""./pdfs/your_pdf.pdf""}",False,56,29,what is rnn?

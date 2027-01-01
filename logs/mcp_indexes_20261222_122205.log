@@ -1,0 +1,6 @@
+[2026-12-22 12:23:19,143] INFO -indexes -HNSW (faiss) | RNN
+|   rank |   page |   score | text                                                                   |
+|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+|      1 |      4 |  0.572  | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+|      2 |     17 |  0.5007 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+|      3 |     24 |  0.4901 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |

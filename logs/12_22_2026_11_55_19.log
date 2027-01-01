@@ -1,0 +1,25 @@
+[2026-12-22 11:55:20,114] 104 hyde -INFO -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=fallback: top chunk as pseudo-passage (no LLM key)
+[2026-12-22 11:55:20,115] 104 hybrid -INFO -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=fallback: top chunk as pseudo-passage (no LLM key)
+[2026-12-22 11:55:20,115] 104 compare -INFO -rm.pdf | 108 chunks | embeddings=TF-IDF | reranker=no reranker (RRF only) | HyDE=fallback: top chunk as pseudo-passage (no LLM key)
+[2026-12-22 11:55:30,140] 131 hyde -INFO -Pseudo-passage for 'what is rnn':
+5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder phir decoder). DIAGRAM One-to-One x RNN y One-to-Many x RNN RNN y1, y2, y3 Many-to-One x1, x2, x3 RNN RNN y (last step) Many-to-Many x1, x2, x3 RNN RNN y1, y2, y3
+[2026-12-22 11:55:30,160] 163 hyde -INFO -HyDE
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.7824 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |     15 |  0.3532 | se input-output ka pattern alag hota hai. Ek image se caption (one-to- |
+| what is rnn |      3 |      7 |  0.2967 | ka sentence ho ya 500 ka, parameters 40 hi rehte hain. 3) Agar har ste |
+[2026-12-22 11:55:30,166] 163 hybrid -INFO -Hybrid (BM25+dense+rerank)
+| query       |   rank |   page |   score | chunk                                                                  |
+|:------------|-------:|-------:|--------:|:-----------------------------------------------------------------------|
+| what is rnn |      1 |     15 |  0.0328 | 5) Many-to-Many different: 'How are you' -> 'Aap kaise ho' (encoder ph |
+| what is rnn |      2 |     32 |  0.0323 | ek loop + gates + alag memory belt hai. RNN chhoti memory ke liye thee |
+| what is rnn |      3 |     32 |  0.0315 | RNN + LSTM Interview Handbook - English definition | Hinglish | Exampl |
+[2026-12-22 11:55:30,177] 175 compare -INFO -Q: what is rnn (sahi page: unknown)
+| method                     | top3_pages   |   latency_ms | correct_page_rank   |
+|:---------------------------|:-------------|-------------:|:--------------------|
+| Baseline (dense HNSW)      | [15, 32, 32] |         0.98 | -                   |
+| HyDE                       | [15, 15, 7]  |         5.08 | -                   |
+| Hybrid (BM25+dense+rerank) | [15, 32, 32] |         2.68 | -                   |
+HyDE vs Hybrid overlap: 1/3 chunks
+[2026-12-22 12:02:46,355] 203 compare -INFO -Koi sahi-page label nahi diya, isliye winner tay nahi ho sakta.
